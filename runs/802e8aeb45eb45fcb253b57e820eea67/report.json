@@ -1,0 +1,81 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [
+        {
+          "start": "2022-08-18 18:45:06",
+          "end": "2022-08-18 18:46:53",
+          "delay_s": 6.59208574402146,
+          "no_attack": 100,
+          "insufficient": 4
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 5,
+      "clean_samples": 64,
+      "attack_samples": 108,
+      "unjustified_no_attack": 100,
+      "insufficient": 12,
+      "mae": [
+        0.07880765761566151,
+        3.8750316478587963,
+        59.85018205054013
+      ]
+    },
+    "persistence": {
+      "windows": [
+        {
+          "start": "2022-08-18 18:45:06",
+          "end": "2022-08-18 18:46:53",
+          "delay_s": 6.59208574402146,
+          "no_attack": 100,
+          "insufficient": 4
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 4,
+      "clean_samples": 64,
+      "attack_samples": 108,
+      "unjustified_no_attack": 100,
+      "insufficient": 12,
+      "mae": [
+        0.010585937499999898,
+        3.0,
+        46.858024691358025
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9883040935672515,
+      "joint_satisfaction": 0.9883040935672515,
+      "observability": 0.9941860465116279,
+      "eligible_samples": 172,
+      "observable_samples": 171
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9941860465116279,
+      "joint_satisfaction": 0.9941860465116279,
+      "observability": 1.0,
+      "eligible_samples": 172,
+      "observable_samples": 172
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9941520467836257,
+      "joint_satisfaction": 0.9941520467836257,
+      "observability": 0.9941860465116279,
+      "eligible_samples": 172,
+      "observable_samples": 171
+    }
+  },
+  "packets": {
+    "accepted": 516,
+    "late": 6
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "run": "a7fc7715a48c4f2b82c0bf1f77e42050",
+  "version": "HAI 23.05",
+  "sha256": {
+    ".data/hai-23.05/hai-test2.csv": "b2b8dd295aefd87e39260fe43cb4c73ee86d6264b0ac4b0761e7efb0c2b545c3",
+    ".data/hai-23.05/label-test2.csv": "8090c44981176e39b0f01a7126a80248ac0b93355c00f9db4d4e2f2106452b92"
+  },
+  "code": {
+    "mqtt_link.py": "8ec1834943a56996c770d8385b12c61d2fffa36f0ed0f1825dcfd758f1bc200d",
+    "replay.py": "7b04528a6e3a2ee149181f39649683a7018c17593b3c98adea4d20ea042eb347",
+    "twin.py": "4d3e999528b4147bec06accf3be9b6324f5dbce509400175fc69bba5780cb5ff",
+    "evaluate.py": "5a4f0262deb858a4aed2f8f0b404888c67ac3bbb771e273dffb299e4e756f6a1",
+    "experiments.py": "d35bcf08a472c7d07f7553e74318df9024e1300ab17d415ee42ca4afd8ab7cc6",
+    "windows.py": "cfab01ecdf57ff37e1e9e0b4b05c34c9d95f75a4f6c6475917561f198e98d86f",
+    "gateway.py": "688ba19df351fe6db0aefcff3260a2379fb63d8d14268f82c58aca055210b07a",
+    "firmware/P1/P1.ino": "01385c44404076d5462fe140ae5a347a8e4ef299cf63d1a2f8c58e73e8b35fea",
+    "firmware/P2/P2.ino": "2d20034faee885b868f593a3e1a3552e0c26e8f2fc33b5af8d9b766e0dffaec0",
+    "firmware/P3/P3.ino": "a04fde5e89bbfe436f9d572cebc69a99a9fbd79b4fe4b91cf143783c49e03e6d",
+    "firmware/node.h": "a88ec0bb13af53ba099764c61fcba3b91afbdf1b43b91a7bf31382c13bc8b38c",
+    "requirements.txt": "9382672878c08517990163d112614db1be42927c2342f49b20d6180a972fedc3"
+  },
+  "tags": {
+    "P1": "P1_TIT01",
+    "P2": "P2_SIT01",
+    "P3": "P3_LIT01"
+  },
+  "limits": [
+    0.25,
+    25,
+    200
+  ],
+  "checkpoint": "amazon/chronos-t5-tiny@29d808298f1a62493e7b9a5e08529d0d930fa189",
+  "chips": {
+    "P1": "fakeP1",
+    "P2": "fakeP2",
+    "P3": "fakeP3"
+  },
+  "phase": 0.5,
+  "grace": 2,
+  "rows": 133,
+  "start_epoch_ns": 1797441318665104087,
+  "outputs": [
+    "packets.jsonl",
+    "states.jsonl",
+    "report.json"
+  ]
+}

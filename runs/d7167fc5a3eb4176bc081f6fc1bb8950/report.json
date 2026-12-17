@@ -1,0 +1,81 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [
+        {
+          "start": "2022-08-17 12:25:05",
+          "end": "2022-08-17 12:26:33",
+          "delay_s": 20.601885088020936,
+          "no_attack": 85,
+          "insufficient": 2
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 89,
+      "unjustified_no_attack": 85,
+      "insufficient": 10,
+      "mae": [
+        0.0813371779990029,
+        2.629858910620629,
+        60.73229212194056
+      ]
+    },
+    "persistence": {
+      "windows": [
+        {
+          "start": "2022-08-17 12:25:05",
+          "end": "2022-08-17 12:26:33",
+          "delay_s": 20.601885088020936,
+          "no_attack": 86,
+          "insufficient": 2
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 89,
+      "unjustified_no_attack": 86,
+      "insufficient": 10,
+      "mae": [
+        0.010244335664335903,
+        0.5454545454545454,
+        37.60839160839161
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.993421052631579,
+      "joint_satisfaction": 0.993421052631579,
+      "observability": 0.9934640522875817,
+      "eligible_samples": 153,
+      "observable_samples": 152
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9934640522875817,
+      "joint_satisfaction": 0.9934640522875817,
+      "observability": 1.0,
+      "eligible_samples": 153,
+      "observable_samples": 153
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.993421052631579,
+      "joint_satisfaction": 0.993421052631579,
+      "observability": 0.9934640522875817,
+      "eligible_samples": 153,
+      "observable_samples": 152
+    }
+  },
+  "packets": {
+    "accepted": 459,
+    "late": 5
+  }
+}

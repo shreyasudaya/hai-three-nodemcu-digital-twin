@@ -1,0 +1,12 @@
+[Unit]
+Description=HAI persistent gateway
+After=hai-broker.service
+Requires=hai-broker.service
+[Service]
+Type=simple
+WorkingDirectory=%h/hai-gateway
+ExecStart=%h/hai-gateway/.venv/bin/python %h/hai-gateway/gateway.py
+Restart=on-failure
+RestartSec=3
+[Install]
+WantedBy=default.target

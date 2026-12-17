@@ -1,0 +1,81 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [
+        {
+          "start": "2022-08-17 20:12:03",
+          "end": "2022-08-17 20:20:28",
+          "delay_s": 189.75495179978316,
+          "no_attack": 414,
+          "insufficient": 82
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 506,
+      "unjustified_no_attack": 414,
+      "insufficient": 94,
+      "mae": [
+        0.08608999230982341,
+        2.550412037333504,
+        61.86918148535565
+      ]
+    },
+    "persistence": {
+      "windows": [
+        {
+          "start": "2022-08-17 20:12:03",
+          "end": "2022-08-17 20:20:28",
+          "delay_s": 189.75495179978316,
+          "no_attack": 415,
+          "insufficient": 82
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 506,
+      "unjustified_no_attack": 415,
+      "insufficient": 94,
+      "mae": [
+        0.008546991701244733,
+        0.6557377049180327,
+        39.12761506276151
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9070175438596492,
+      "joint_satisfaction": 0.9070175438596492,
+      "observability": 1.0,
+      "eligible_samples": 570,
+      "observable_samples": 570
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9140350877192982,
+      "joint_satisfaction": 0.9140350877192982,
+      "observability": 1.0,
+      "eligible_samples": 570,
+      "observable_samples": 570
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9017543859649123,
+      "joint_satisfaction": 0.9017543859649123,
+      "observability": 1.0,
+      "eligible_samples": 570,
+      "observable_samples": 570
+    }
+  },
+  "packets": {
+    "accepted": 1710,
+    "late": 158
+  }
+}

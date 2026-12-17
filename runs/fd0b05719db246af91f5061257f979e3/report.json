@@ -1,0 +1,82 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [
+        {
+          "start": "2022-08-12 16:25:04",
+          "end": "2022-08-12 16:29:01",
+          "delay_s": 39.66718968003988,
+          "no_attack": 229,
+          "insufficient": 4
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 7,
+      "clean_samples": 262,
+      "attack_samples": 238,
+      "unjustified_no_attack": 229,
+      "insufficient": 12,
+      "mae": [
+        0.07111488854580195,
+        2.264670575251345,
+        52.696745325307376
+      ]
+    },
+    "persistence": {
+      "windows": [
+        {
+          "start": "2022-08-12 16:25:04",
+          "end": "2022-08-12 16:29:01",
+          "delay_s": 39.66718968003988,
+          "no_attack": 230,
+          "insufficient": 4
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 4,
+      "clean_samples": 262,
+      "attack_samples": 238,
+      "unjustified_no_attack": 230,
+      "insufficient": 12,
+      "mae": [
+        0.010350389344262271,
+        0.8155737704918032,
+        39.10450819672131
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9959919839679359,
+      "joint_satisfaction": 0.9959919839679359,
+      "observability": 0.998,
+      "eligible_samples": 500,
+      "observable_samples": 499
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.996,
+      "joint_satisfaction": 0.996,
+      "observability": 1.0,
+      "eligible_samples": 500,
+      "observable_samples": 500
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9959919839679359,
+      "joint_satisfaction": 0.9959919839679359,
+      "observability": 0.998,
+      "eligible_samples": 500,
+      "observable_samples": 499
+    }
+  },
+  "packets": {
+    "accepted": 1500,
+    "duplicate": 1500,
+    "late": 28
+  }
+}

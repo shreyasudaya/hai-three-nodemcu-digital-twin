@@ -1,0 +1,81 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [
+        {
+          "start": "2022-08-12 22:47:01",
+          "end": "2022-08-12 22:57:05",
+          "delay_s": 40.59443321614526,
+          "no_attack": 570,
+          "insufficient": 19
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 605,
+      "unjustified_no_attack": 570,
+      "insufficient": 29,
+      "mae": [
+        0.06506958085287468,
+        2.4887265142001547,
+        55.79861907958984
+      ]
+    },
+    "persistence": {
+      "windows": [
+        {
+          "start": "2022-08-12 22:47:01",
+          "end": "2022-08-12 22:57:05",
+          "delay_s": 125.5948894561734,
+          "no_attack": 579,
+          "insufficient": 19
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 605,
+      "unjustified_no_attack": 579,
+      "insufficient": 29,
+      "mae": [
+        0.01044021671826612,
+        0.7604327666151468,
+        37.0296875
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9880239520958084,
+      "joint_satisfaction": 0.9880239520958084,
+      "observability": 0.9985052316890882,
+      "eligible_samples": 669,
+      "observable_samples": 668
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9895366218236173,
+      "joint_satisfaction": 0.9895366218236173,
+      "observability": 1.0,
+      "eligible_samples": 669,
+      "observable_samples": 669
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9835329341317365,
+      "joint_satisfaction": 0.9835329341317365,
+      "observability": 0.9985052316890882,
+      "eligible_samples": 669,
+      "observable_samples": 668
+    }
+  },
+  "packets": {
+    "accepted": 2007,
+    "late": 28
+  }
+}

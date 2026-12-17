@@ -1,0 +1,81 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [
+        {
+          "start": "2022-08-17 18:16:04",
+          "end": "2022-08-17 18:18:31",
+          "delay_s": 71.77874834991235,
+          "no_attack": 96,
+          "insufficient": 51
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 148,
+      "unjustified_no_attack": 96,
+      "insufficient": 67,
+      "mae": [
+        0.10064816193258368,
+        2.4327324761284723,
+        41.19575388418079
+      ]
+    },
+    "persistence": {
+      "windows": [
+        {
+          "start": "2022-08-17 18:16:04",
+          "end": "2022-08-17 18:18:31",
+          "delay_s": null,
+          "no_attack": 97,
+          "insufficient": 51
+        }
+      ],
+      "missed": 1,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 148,
+      "unjustified_no_attack": 97,
+      "insufficient": 67,
+      "mae": [
+        0.01135889655172424,
+        0.7166666666666667,
+        37.24293785310734
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "unqualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.7547169811320755,
+      "joint_satisfaction": 0.7547169811320755,
+      "observability": 1.0,
+      "eligible_samples": 212,
+      "observable_samples": 212
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9339622641509434,
+      "joint_satisfaction": 0.9339622641509434,
+      "observability": 1.0,
+      "eligible_samples": 212,
+      "observable_samples": 212
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9198113207547169,
+      "joint_satisfaction": 0.9198113207547169,
+      "observability": 1.0,
+      "eligible_samples": 212,
+      "observable_samples": 212
+    }
+  },
+  "packets": {
+    "accepted": 636,
+    "late": 85
+  }
+}

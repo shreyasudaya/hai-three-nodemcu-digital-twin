@@ -1,0 +1,81 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [
+        {
+          "start": "2022-08-12 18:32:17",
+          "end": "2022-08-12 18:34:53",
+          "delay_s": 17.76663254998857,
+          "no_attack": 143,
+          "insufficient": 11
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 157,
+      "unjustified_no_attack": 143,
+      "insufficient": 35,
+      "mae": [
+        0.07352519145431907,
+        2.3526850561400754,
+        46.73653997189153
+      ]
+    },
+    "persistence": {
+      "windows": [
+        {
+          "start": "2022-08-12 18:32:17",
+          "end": "2022-08-12 18:34:53",
+          "delay_s": 17.76663254998857,
+          "no_attack": 145,
+          "insufficient": 11
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 157,
+      "unjustified_no_attack": 145,
+      "insufficient": 35,
+      "mae": [
+        0.01051601036269468,
+        0.6381909547738693,
+        33.523809523809526
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9411764705882353,
+      "joint_satisfaction": 0.9411764705882353,
+      "observability": 1.0,
+      "eligible_samples": 221,
+      "observable_samples": 221
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9592760180995475,
+      "joint_satisfaction": 0.9592760180995475,
+      "observability": 1.0,
+      "eligible_samples": 221,
+      "observable_samples": 221
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9321266968325792,
+      "joint_satisfaction": 0.9321266968325792,
+      "observability": 1.0,
+      "eligible_samples": 221,
+      "observable_samples": 221
+    }
+  },
+  "packets": {
+    "accepted": 663,
+    "late": 38
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [
+        {
+          "start": "2022-08-18 14:58:52",
+          "end": "2022-08-18 15:00:14",
+          "delay_s": null,
+          "no_attack": 59,
+          "insufficient": 24
+        }
+      ],
+      "missed": 1,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 83,
+      "unjustified_no_attack": 59,
+      "insufficient": 39,
+      "mae": [
+        0.016911736170217517,
+        2.6193726685670047,
+        24.83648907696759
+      ]
+    },
+    "persistence": {
+      "windows": [
+        {
+          "start": "2022-08-18 14:58:52",
+          "end": "2022-08-18 15:00:14",
+          "delay_s": null,
+          "no_attack": 59,
+          "insufficient": 24
+        }
+      ],
+      "missed": 1,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 83,
+      "unjustified_no_attack": 59,
+      "insufficient": 39,
+      "mae": [
+        0.010079816513761703,
+        0.6936936936936937,
+        13.944444444444445
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.8095238095238095,
+      "joint_satisfaction": 0.8095238095238095,
+      "observability": 1.0,
+      "eligible_samples": 147,
+      "observable_samples": 147
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.8163265306122449,
+      "joint_satisfaction": 0.8163265306122449,
+      "observability": 1.0,
+      "eligible_samples": 147,
+      "observable_samples": 147
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 0.9319727891156463,
+      "freshness_satisfaction": 0.8027210884353742,
+      "joint_satisfaction": 0.8027210884353742,
+      "observability": 1.0,
+      "eligible_samples": 147,
+      "observable_samples": 147
+    }
+  },
+  "packets": {
+    "accepted": 369,
+    "late": 12,
+    "missing": 72
+  }
+}

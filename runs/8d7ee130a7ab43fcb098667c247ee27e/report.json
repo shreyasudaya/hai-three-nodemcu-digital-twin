@@ -1,0 +1,81 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [
+        {
+          "start": "2022-08-19 05:14:02",
+          "end": "2022-08-19 05:16:35",
+          "delay_s": null,
+          "no_attack": 149,
+          "insufficient": 5
+        }
+      ],
+      "missed": 1,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 154,
+      "unjustified_no_attack": 149,
+      "insufficient": 15,
+      "mae": [
+        0.044399707837151074,
+        3.3521382258488583,
+        19.77142183651478
+      ]
+    },
+    "persistence": {
+      "windows": [
+        {
+          "start": "2022-08-19 05:14:02",
+          "end": "2022-08-19 05:16:35",
+          "delay_s": null,
+          "no_attack": 149,
+          "insufficient": 5
+        }
+      ],
+      "missed": 1,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 154,
+      "unjustified_no_attack": 149,
+      "insufficient": 15,
+      "mae": [
+        0.009703834951456047,
+        2.144230769230769,
+        13.35960591133005
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9907834101382489,
+      "joint_satisfaction": 0.9907834101382489,
+      "observability": 0.9954128440366973,
+      "eligible_samples": 218,
+      "observable_samples": 217
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9954128440366973,
+      "joint_satisfaction": 0.9954128440366973,
+      "observability": 1.0,
+      "eligible_samples": 218,
+      "observable_samples": 218
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9815668202764977,
+      "joint_satisfaction": 0.9815668202764977,
+      "observability": 0.9954128440366973,
+      "eligible_samples": 218,
+      "observable_samples": 217
+    }
+  },
+  "packets": {
+    "accepted": 654,
+    "late": 9
+  }
+}

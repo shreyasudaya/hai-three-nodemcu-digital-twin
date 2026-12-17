@@ -1,0 +1,900 @@
+{"status": "sent", "station": "P1", "seq": 0, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|0|2022-08-17 06:20:01|29.21143", "sent": 0.0007487519178539515}
+{"status": "sent", "station": "P2", "seq": 0, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|0|2022-08-17 06:20:01|820.0", "sent": 0.0009762959089130163}
+{"status": "sent", "station": "P3", "seq": 0, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|0|2022-08-17 06:20:01|8327.0", "sent": 0.0011278078891336918}
+{"status": "accepted", "station": "P2", "seq": 0, "arrival": 0.3397660639602691, "available": 0.3433890959713608, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|0|2022-08-17 06:20:01|820.0"}
+{"status": "sent", "station": "P1", "seq": 1, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|1|2022-08-17 06:20:02|29.22668", "sent": 1.0014052879996598}
+{"status": "sent", "station": "P2", "seq": 1, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|1|2022-08-17 06:20:02|818.0", "sent": 1.0023304640781134}
+{"status": "sent", "station": "P3", "seq": 1, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|1|2022-08-17 06:20:02|8312.0", "sent": 1.0030198879539967}
+{"status": "accepted", "station": "P1", "seq": 0, "arrival": 0.664747656090185, "available": 1.0032812559511513, "late": true, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|0|2022-08-17 06:20:01|29.21143"}
+{"status": "accepted", "station": "P3", "seq": 0, "arrival": 0.6654768320731819, "available": 1.0035883199889213, "late": true, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|0|2022-08-17 06:20:01|8327.0"}
+{"status": "accepted", "station": "P2", "seq": 1, "arrival": 1.3330451759975404, "available": 1.3353689040523022, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|1|2022-08-17 06:20:02|818.0"}
+{"status": "accepted", "station": "P1", "seq": 1, "arrival": 1.334692639997229, "available": 1.336070375982672, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|1|2022-08-17 06:20:02|29.22668"}
+{"status": "accepted", "station": "P3", "seq": 1, "arrival": 1.3374153838958591, "available": 1.343316544080153, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|1|2022-08-17 06:20:02|8312.0"}
+{"status": "sent", "station": "P1", "seq": 2, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|2|2022-08-17 06:20:03|29.22668", "sent": 2.0019208800513297}
+{"status": "sent", "station": "P2", "seq": 2, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|2|2022-08-17 06:20:03|818.0", "sent": 2.0027593919076025}
+{"status": "sent", "station": "P3", "seq": 2, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|2|2022-08-17 06:20:03|8312.0", "sent": 2.0033357520587742}
+{"status": "accepted", "station": "P2", "seq": 2, "arrival": 2.355757687939331, "available": 2.3602031760383397, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|2|2022-08-17 06:20:03|818.0"}
+{"status": "accepted", "station": "P1", "seq": 2, "arrival": 2.356581584084779, "available": 2.3612519518937916, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|2|2022-08-17 06:20:03|29.22668"}
+{"status": "accepted", "station": "P3", "seq": 2, "arrival": 2.357079792069271, "available": 2.361804712098092, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|2|2022-08-17 06:20:03|8312.0"}
+{"status": "sent", "station": "P1", "seq": 3, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|3|2022-08-17 06:20:04|29.24194", "sent": 3.0032507278956473}
+{"status": "sent", "station": "P2", "seq": 3, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|3|2022-08-17 06:20:04|819.0", "sent": 3.0047845039516687}
+{"status": "sent", "station": "P3", "seq": 3, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|3|2022-08-17 06:20:04|8312.0", "sent": 3.00602168799378}
+{"status": "accepted", "station": "P2", "seq": 3, "arrival": 3.3475227679591626, "available": 3.3483812080230564, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|3|2022-08-17 06:20:04|819.0"}
+{"status": "accepted", "station": "P1", "seq": 3, "arrival": 3.349907567957416, "available": 3.3561620640102774, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|3|2022-08-17 06:20:04|29.24194"}
+{"status": "accepted", "station": "P3", "seq": 3, "arrival": 3.3512648560572416, "available": 3.356633624061942, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|3|2022-08-17 06:20:04|8312.0"}
+{"status": "sent", "station": "P1", "seq": 4, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|4|2022-08-17 06:20:05|29.22668", "sent": 4.00235646404326}
+{"status": "sent", "station": "P2", "seq": 4, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|4|2022-08-17 06:20:05|819.0", "sent": 4.003602663986385}
+{"status": "sent", "station": "P3", "seq": 4, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|4|2022-08-17 06:20:05|8311.0", "sent": 4.004715167917311}
+{"status": "accepted", "station": "P2", "seq": 4, "arrival": 4.338868872029707, "available": 4.341684736078605, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|4|2022-08-17 06:20:05|819.0"}
+{"status": "accepted", "station": "P1", "seq": 4, "arrival": 4.339973672060296, "available": 4.342235391959548, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|4|2022-08-17 06:20:05|29.22668"}
+{"status": "accepted", "station": "P3", "seq": 4, "arrival": 4.341090400004759, "available": 4.34275488788262, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|4|2022-08-17 06:20:05|8311.0"}
+{"status": "sent", "station": "P1", "seq": 5, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|5|2022-08-17 06:20:06|29.24194", "sent": 5.001924976008013}
+{"status": "sent", "station": "P2", "seq": 5, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|5|2022-08-17 06:20:06|818.0", "sent": 5.003115759929642}
+{"status": "sent", "station": "P3", "seq": 5, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|5|2022-08-17 06:20:06|8309.0", "sent": 5.003918271977454}
+{"status": "accepted", "station": "P2", "seq": 5, "arrival": 5.331237871898338, "available": 5.335075400071219, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|5|2022-08-17 06:20:06|818.0"}
+{"status": "accepted", "station": "P1", "seq": 5, "arrival": 5.332567351870239, "available": 5.335927752079442, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|5|2022-08-17 06:20:06|29.24194"}
+{"status": "accepted", "station": "P3", "seq": 5, "arrival": 5.333900864003226, "available": 5.33618259197101, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|5|2022-08-17 06:20:06|8309.0"}
+{"status": "sent", "station": "P1", "seq": 6, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|6|2022-08-17 06:20:07|29.2572", "sent": 6.0021229919511825}
+{"status": "sent", "station": "P2", "seq": 6, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|6|2022-08-17 06:20:07|818.0", "sent": 6.002828032011166}
+{"status": "sent", "station": "P3", "seq": 6, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|6|2022-08-17 06:20:07|8309.0", "sent": 6.003171663964167}
+{"status": "accepted", "station": "P2", "seq": 6, "arrival": 6.355266472091898, "available": 6.3559914319776, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|6|2022-08-17 06:20:07|818.0"}
+{"status": "accepted", "station": "P3", "seq": 6, "arrival": 6.357140240026638, "available": 6.363716607913375, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|6|2022-08-17 06:20:07|8309.0"}
+{"status": "accepted", "station": "P1", "seq": 6, "arrival": 6.357717032078654, "available": 6.363993616076186, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|6|2022-08-17 06:20:07|29.2572"}
+{"status": "sent", "station": "P1", "seq": 7, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|7|2022-08-17 06:20:08|29.24194", "sent": 7.001687455922365}
+{"status": "sent", "station": "P2", "seq": 7, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|7|2022-08-17 06:20:08|819.0", "sent": 7.0022654719650745}
+{"status": "sent", "station": "P3", "seq": 7, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|7|2022-08-17 06:20:08|8311.0", "sent": 7.0026054319459945}
+{"status": "accepted", "station": "P2", "seq": 7, "arrival": 7.3469019760377705, "available": 7.35315544786863, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|7|2022-08-17 06:20:08|819.0"}
+{"status": "accepted", "station": "P1", "seq": 7, "arrival": 7.347564432071522, "available": 7.3535933759994805, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|7|2022-08-17 06:20:08|29.24194"}
+{"status": "accepted", "station": "P3", "seq": 7, "arrival": 7.348080080002546, "available": 7.353975863894448, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|7|2022-08-17 06:20:08|8311.0"}
+{"status": "sent", "station": "P1", "seq": 8, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|8|2022-08-17 06:20:09|29.2572", "sent": 8.001833280082792}
+{"status": "sent", "station": "P2", "seq": 8, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|8|2022-08-17 06:20:09|819.0", "sent": 8.00239295209758}
+{"status": "sent", "station": "P3", "seq": 8, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|8|2022-08-17 06:20:09|8311.0", "sent": 8.002729839878157}
+{"status": "accepted", "station": "P2", "seq": 8, "arrival": 8.338615800021216, "available": 8.340555287897587, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|8|2022-08-17 06:20:09|819.0"}
+{"status": "accepted", "station": "P3", "seq": 8, "arrival": 8.339448760030791, "available": 8.34127888805233, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|8|2022-08-17 06:20:09|8311.0"}
+{"status": "accepted", "station": "P1", "seq": 8, "arrival": 8.341904151951894, "available": 8.34856419195421, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|8|2022-08-17 06:20:09|29.2572"}
+{"status": "sent", "station": "P1", "seq": 9, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|9|2022-08-17 06:20:10|29.2572", "sent": 9.002006703987718}
+{"status": "sent", "station": "P2", "seq": 9, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|9|2022-08-17 06:20:10|818.0", "sent": 9.00271854409948}
+{"status": "sent", "station": "P3", "seq": 9, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|9|2022-08-17 06:20:10|8312.0", "sent": 9.003084199968725}
+{"status": "accepted", "station": "P2", "seq": 9, "arrival": 9.33015576004982, "available": 9.334618207998574, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|9|2022-08-17 06:20:10|818.0"}
+{"status": "accepted", "station": "P3", "seq": 9, "arrival": 9.331173047889024, "available": 9.335218911990523, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|9|2022-08-17 06:20:10|8312.0"}
+{"status": "accepted", "station": "P1", "seq": 9, "arrival": 9.332202543970197, "available": 9.33545431192033, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|9|2022-08-17 06:20:10|29.2572"}
+{"status": "sent", "station": "P1", "seq": 10, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|10|2022-08-17 06:20:11|29.2572", "sent": 10.001877455972135}
+{"status": "sent", "station": "P2", "seq": 10, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|10|2022-08-17 06:20:11|817.0", "sent": 10.002391383983195}
+{"status": "sent", "station": "P3", "seq": 10, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|10|2022-08-17 06:20:11|8312.0", "sent": 10.00273276004009}
+{"status": "accepted", "station": "P2", "seq": 10, "arrival": 10.35491252806969, "available": 10.359876839909703, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|10|2022-08-17 06:20:11|817.0"}
+{"status": "accepted", "station": "P1", "seq": 10, "arrival": 10.355673695914447, "available": 10.360276360064745, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|10|2022-08-17 06:20:11|29.2572"}
+{"status": "accepted", "station": "P3", "seq": 10, "arrival": 10.356225792085752, "available": 10.360469695879146, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|10|2022-08-17 06:20:11|8312.0"}
+{"status": "sent", "station": "P1", "seq": 11, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|11|2022-08-17 06:20:12|29.2572", "sent": 11.001930303871632}
+{"status": "sent", "station": "P2", "seq": 11, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|11|2022-08-17 06:20:12|818.0", "sent": 11.002481840085238}
+{"status": "sent", "station": "P3", "seq": 11, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|11|2022-08-17 06:20:12|8312.0", "sent": 11.002822407986969}
+{"status": "accepted", "station": "P2", "seq": 11, "arrival": 11.34715840802528, "available": 11.347763888072222, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|11|2022-08-17 06:20:12|818.0"}
+{"status": "accepted", "station": "P1", "seq": 11, "arrival": 11.349111143965274, "available": 11.355433271965012, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|11|2022-08-17 06:20:12|29.2572"}
+{"status": "accepted", "station": "P3", "seq": 11, "arrival": 11.3497127040755, "available": 11.355699239997193, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|11|2022-08-17 06:20:12|8312.0"}
+{"status": "sent", "station": "P1", "seq": 12, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|12|2022-08-17 06:20:13|29.2572", "sent": 12.001865207916126}
+{"status": "sent", "station": "P2", "seq": 12, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|12|2022-08-17 06:20:13|818.0", "sent": 12.002487648045644}
+{"status": "sent", "station": "P3", "seq": 12, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|12|2022-08-17 06:20:13|8312.0", "sent": 12.00281560793519}
+{"status": "accepted", "station": "P2", "seq": 12, "arrival": 12.338400943903252, "available": 12.339820320019498, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|12|2022-08-17 06:20:13|818.0"}
+{"status": "accepted", "station": "P3", "seq": 12, "arrival": 12.339133040048182, "available": 12.340419464046136, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|12|2022-08-17 06:20:13|8312.0"}
+{"status": "accepted", "station": "P1", "seq": 12, "arrival": 12.342843800084665, "available": 12.34762715199031, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|12|2022-08-17 06:20:13|29.2572"}
+{"status": "sent", "station": "P1", "seq": 13, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|13|2022-08-17 06:20:14|29.2572", "sent": 13.00182824791409}
+{"status": "sent", "station": "P2", "seq": 13, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|13|2022-08-17 06:20:14|818.0", "sent": 13.002375639975071}
+{"status": "sent", "station": "P3", "seq": 13, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|13|2022-08-17 06:20:14|8312.0", "sent": 13.002711239969358}
+{"status": "accepted", "station": "P2", "seq": 13, "arrival": 13.330907271942124, "available": 13.332608423894271, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|13|2022-08-17 06:20:14|818.0"}
+{"status": "accepted", "station": "P1", "seq": 13, "arrival": 13.33169009606354, "available": 13.3330044480972, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|13|2022-08-17 06:20:14|29.2572"}
+{"status": "accepted", "station": "P3", "seq": 13, "arrival": 13.332227119943127, "available": 13.333184711867943, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|13|2022-08-17 06:20:14|8312.0"}
+{"status": "sent", "station": "P1", "seq": 14, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|14|2022-08-17 06:20:15|29.27246", "sent": 14.001988759962842}
+{"status": "sent", "station": "P2", "seq": 14, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|14|2022-08-17 06:20:15|818.0", "sent": 14.002591911936179}
+{"status": "sent", "station": "P3", "seq": 14, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|14|2022-08-17 06:20:15|8311.0", "sent": 14.002930304035544}
+{"status": "accepted", "station": "P2", "seq": 14, "arrival": 14.355436007957906, "available": 14.35990042402409, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|14|2022-08-17 06:20:15|818.0"}
+{"status": "accepted", "station": "P1", "seq": 14, "arrival": 14.356702856021002, "available": 14.360331191914156, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|14|2022-08-17 06:20:15|29.27246"}
+{"status": "accepted", "station": "P3", "seq": 14, "arrival": 14.357919351896271, "available": 14.360526999924332, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|14|2022-08-17 06:20:15|8311.0"}
+{"status": "sent", "station": "P1", "seq": 15, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|15|2022-08-17 06:20:16|29.27246", "sent": 15.001916223904118}
+{"status": "sent", "station": "P2", "seq": 15, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|15|2022-08-17 06:20:16|818.0", "sent": 15.002456048037857}
+{"status": "sent", "station": "P3", "seq": 15, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|15|2022-08-17 06:20:16|8311.0", "sent": 15.002796920016408}
+{"status": "accepted", "station": "P2", "seq": 15, "arrival": 15.347470263950527, "available": 15.353171143913642, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|15|2022-08-17 06:20:16|818.0"}
+{"status": "accepted", "station": "P3", "seq": 15, "arrival": 15.348738279892132, "available": 15.35357423988171, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|15|2022-08-17 06:20:16|8311.0"}
+{"status": "accepted", "station": "P1", "seq": 15, "arrival": 15.350034232018515, "available": 15.353752959985286, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|15|2022-08-17 06:20:16|29.27246"}
+{"status": "sent", "station": "P1", "seq": 16, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|16|2022-08-17 06:20:17|29.27246", "sent": 16.0019263678696}
+{"status": "sent", "station": "P2", "seq": 16, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|16|2022-08-17 06:20:17|818.0", "sent": 16.002446967875585}
+{"status": "sent", "station": "P3", "seq": 16, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|16|2022-08-17 06:20:17|8311.0", "sent": 16.002781823975965}
+{"status": "accepted", "station": "P2", "seq": 16, "arrival": 16.33835835987702, "available": 16.339391760062426, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|16|2022-08-17 06:20:17|818.0"}
+{"status": "accepted", "station": "P1", "seq": 16, "arrival": 16.33899293607101, "available": 16.339779519941658, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|16|2022-08-17 06:20:17|29.27246"}
+{"status": "accepted", "station": "P3", "seq": 16, "arrival": 16.3404105999507, "available": 16.34693162399344, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|16|2022-08-17 06:20:17|8311.0"}
+{"status": "sent", "station": "P1", "seq": 17, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|17|2022-08-17 06:20:18|29.30297", "sent": 17.001837176037952}
+{"status": "sent", "station": "P2", "seq": 17, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|17|2022-08-17 06:20:18|818.0", "sent": 17.002424055943266}
+{"status": "sent", "station": "P3", "seq": 17, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|17|2022-08-17 06:20:18|8311.0", "sent": 17.002759095979854}
+{"status": "accepted", "station": "P2", "seq": 17, "arrival": 17.33130295202136, "available": 17.333030136069283, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|17|2022-08-17 06:20:18|818.0"}
+{"status": "accepted", "station": "P1", "seq": 17, "arrival": 17.332465471932665, "available": 17.333539791870862, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|17|2022-08-17 06:20:18|29.30297"}
+{"status": "accepted", "station": "P3", "seq": 17, "arrival": 17.33502062386833, "available": 17.340732272015885, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|17|2022-08-17 06:20:18|8311.0"}
+{"status": "sent", "station": "P1", "seq": 18, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|18|2022-08-17 06:20:19|29.28771", "sent": 18.001889128005132}
+{"status": "sent", "station": "P2", "seq": 18, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|18|2022-08-17 06:20:19|818.0", "sent": 18.00255546392873}
+{"status": "sent", "station": "P3", "seq": 18, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|18|2022-08-17 06:20:19|8309.0", "sent": 18.002913943957537}
+{"status": "accepted", "station": "P2", "seq": 18, "arrival": 18.35470792790875, "available": 18.359911784064025, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|18|2022-08-17 06:20:19|818.0"}
+{"status": "accepted", "station": "P1", "seq": 18, "arrival": 18.35582778393291, "available": 18.360603503882885, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|18|2022-08-17 06:20:19|29.28771"}
+{"status": "accepted", "station": "P3", "seq": 18, "arrival": 18.356976063922048, "available": 18.360876312013716, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|18|2022-08-17 06:20:19|8309.0"}
+{"status": "sent", "station": "P1", "seq": 19, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|19|2022-08-17 06:20:20|29.30297", "sent": 19.00202005589381}
+{"status": "sent", "station": "P2", "seq": 19, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|19|2022-08-17 06:20:20|818.0", "sent": 19.00273503200151}
+{"status": "sent", "station": "P3", "seq": 19, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|19|2022-08-17 06:20:20|8312.0", "sent": 19.003128064097837}
+{"status": "accepted", "station": "P2", "seq": 19, "arrival": 19.347197447903454, "available": 19.35086492006667, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|19|2022-08-17 06:20:20|818.0"}
+{"status": "accepted", "station": "P3", "seq": 19, "arrival": 19.348272640025243, "available": 19.351747479988262, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|19|2022-08-17 06:20:20|8312.0"}
+{"status": "accepted", "station": "P1", "seq": 19, "arrival": 19.349366456037387, "available": 19.352295872056857, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|19|2022-08-17 06:20:20|29.30297"}
+{"status": "sent", "station": "P1", "seq": 20, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|20|2022-08-17 06:20:21|29.30297", "sent": 20.002100280020386}
+{"status": "sent", "station": "P2", "seq": 20, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|20|2022-08-17 06:20:21|818.0", "sent": 20.002787728095427}
+{"status": "sent", "station": "P3", "seq": 20, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|20|2022-08-17 06:20:21|8312.0", "sent": 20.00316240801476}
+{"status": "accepted", "station": "P2", "seq": 20, "arrival": 20.338492152048275, "available": 20.340412544086576, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|20|2022-08-17 06:20:21|818.0"}
+{"status": "accepted", "station": "P1", "seq": 20, "arrival": 20.339325015898794, "available": 20.340842599980533, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|20|2022-08-17 06:20:21|29.30297"}
+{"status": "accepted", "station": "P3", "seq": 20, "arrival": 20.339887375943363, "available": 20.341124552069232, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|20|2022-08-17 06:20:21|8312.0"}
+{"status": "sent", "station": "P1", "seq": 21, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|21|2022-08-17 06:20:22|29.30297", "sent": 21.002004303969443}
+{"status": "sent", "station": "P2", "seq": 21, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|21|2022-08-17 06:20:22|818.0", "sent": 21.00259278388694}
+{"status": "sent", "station": "P3", "seq": 21, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|21|2022-08-17 06:20:22|8312.0", "sent": 21.002965088002384}
+{"status": "accepted", "station": "P2", "seq": 21, "arrival": 21.330201935954392, "available": 21.330846359953284, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|21|2022-08-17 06:20:22|818.0"}
+{"status": "accepted", "station": "P3", "seq": 21, "arrival": 21.33239515987225, "available": 21.339032927993685, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|21|2022-08-17 06:20:22|8312.0"}
+{"status": "accepted", "station": "P1", "seq": 21, "arrival": 21.332905927905813, "available": 21.339683911995962, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|21|2022-08-17 06:20:22|29.30297"}
+{"status": "sent", "station": "P1", "seq": 22, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|22|2022-08-17 06:20:23|29.30297", "sent": 22.002018495928496}
+{"status": "sent", "station": "P2", "seq": 22, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|22|2022-08-17 06:20:23|818.0", "sent": 22.002709120046347}
+{"status": "sent", "station": "P3", "seq": 22, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|22|2022-08-17 06:20:23|8312.0", "sent": 22.00309741590172}
+{"status": "accepted", "station": "P2", "seq": 22, "arrival": 22.353703656001016, "available": 22.354915912030265, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|22|2022-08-17 06:20:23|818.0"}
+{"status": "accepted", "station": "P1", "seq": 22, "arrival": 22.35452942387201, "available": 22.35561226401478, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|22|2022-08-17 06:20:23|29.30297"}
+{"status": "accepted", "station": "P3", "seq": 22, "arrival": 22.356306311907247, "available": 22.362838743953034, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|22|2022-08-17 06:20:23|8312.0"}
+{"status": "sent", "station": "P1", "seq": 23, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|23|2022-08-17 06:20:24|29.31824", "sent": 23.00203809607774}
+{"status": "sent", "station": "P2", "seq": 23, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|23|2022-08-17 06:20:24|818.0", "sent": 23.00266571994871}
+{"status": "sent", "station": "P3", "seq": 23, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|23|2022-08-17 06:20:24|8311.0", "sent": 23.003001136006787}
+{"status": "accepted", "station": "P2", "seq": 23, "arrival": 23.34579315991141, "available": 23.34698772802949, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|23|2022-08-17 06:20:24|818.0"}
+{"status": "accepted", "station": "P1", "seq": 23, "arrival": 23.346659736009315, "available": 23.34748581587337, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|23|2022-08-17 06:20:24|29.31824"}
+{"status": "accepted", "station": "P3", "seq": 23, "arrival": 23.348176375962794, "available": 23.35464523988776, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|23|2022-08-17 06:20:24|8311.0"}
+{"status": "sent", "station": "P1", "seq": 24, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|24|2022-08-17 06:20:25|29.30297", "sent": 24.002097335876897}
+{"status": "sent", "station": "P2", "seq": 24, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|24|2022-08-17 06:20:25|817.0", "sent": 24.00284918397665}
+{"status": "sent", "station": "P3", "seq": 24, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|24|2022-08-17 06:20:25|8309.0", "sent": 24.0032443520613}
+{"status": "accepted", "station": "P2", "seq": 24, "arrival": 24.338185431901366, "available": 24.341079911915585, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|24|2022-08-17 06:20:25|817.0"}
+{"status": "accepted", "station": "P3", "seq": 24, "arrival": 24.33889380004257, "available": 24.34167647198774, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|24|2022-08-17 06:20:25|8309.0"}
+{"status": "accepted", "station": "P1", "seq": 24, "arrival": 24.3394022078719, "available": 24.341898551909253, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|24|2022-08-17 06:20:25|29.30297"}
+{"status": "sent", "station": "P1", "seq": 25, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|25|2022-08-17 06:20:26|29.31824", "sent": 25.002003823872656}
+{"status": "sent", "station": "P2", "seq": 25, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|25|2022-08-17 06:20:26|818.0", "sent": 25.002544360002503}
+{"status": "sent", "station": "P3", "seq": 25, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|25|2022-08-17 06:20:26|8309.0", "sent": 25.002882439875975}
+{"status": "accepted", "station": "P2", "seq": 25, "arrival": 25.36160744004883, "available": 25.36296002403833, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|25|2022-08-17 06:20:26|818.0"}
+{"status": "accepted", "station": "P1", "seq": 25, "arrival": 25.36228120001033, "available": 25.36364062409848, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|25|2022-08-17 06:20:26|29.31824"}
+{"status": "accepted", "station": "P3", "seq": 25, "arrival": 25.364437096053734, "available": 25.37089515198022, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|25|2022-08-17 06:20:26|8309.0"}
+{"status": "sent", "station": "P1", "seq": 26, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|26|2022-08-17 06:20:27|29.31824", "sent": 26.00194223993458}
+{"status": "sent", "station": "P2", "seq": 26, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|26|2022-08-17 06:20:27|817.0", "sent": 26.002471456071362}
+{"status": "sent", "station": "P3", "seq": 26, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|26|2022-08-17 06:20:27|8311.0", "sent": 26.002807975979522}
+{"status": "accepted", "station": "P2", "seq": 26, "arrival": 26.35338586405851, "available": 26.359933343948796, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|26|2022-08-17 06:20:27|817.0"}
+{"status": "accepted", "station": "P1", "seq": 26, "arrival": 26.354139623930678, "available": 26.360333975870162, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|26|2022-08-17 06:20:27|29.31824"}
+{"status": "accepted", "station": "P3", "seq": 26, "arrival": 26.355123383924365, "available": 26.36053655203432, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|26|2022-08-17 06:20:27|8311.0"}
+{"status": "sent", "station": "P1", "seq": 27, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|27|2022-08-17 06:20:28|29.33349", "sent": 27.001911375904456}
+{"status": "sent", "station": "P2", "seq": 27, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|27|2022-08-17 06:20:28|817.0", "sent": 27.002467735903338}
+{"status": "sent", "station": "P3", "seq": 27, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|27|2022-08-17 06:20:28|8311.0", "sent": 27.002826375886798}
+{"status": "accepted", "station": "P2", "seq": 27, "arrival": 27.34533995995298, "available": 27.34701461601071, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|27|2022-08-17 06:20:28|817.0"}
+{"status": "accepted", "station": "P1", "seq": 27, "arrival": 27.34632421587594, "available": 27.347394264070317, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|27|2022-08-17 06:20:28|29.33349"}
+{"status": "accepted", "station": "P3", "seq": 27, "arrival": 27.348009831970558, "available": 27.354529184056446, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|27|2022-08-17 06:20:28|8311.0"}
+{"status": "sent", "station": "P1", "seq": 28, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|28|2022-08-17 06:20:29|29.33349", "sent": 28.00184453604743}
+{"status": "sent", "station": "P2", "seq": 28, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|28|2022-08-17 06:20:29|816.0", "sent": 28.002384967869148}
+{"status": "sent", "station": "P3", "seq": 28, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|28|2022-08-17 06:20:29|8312.0", "sent": 28.00271714408882}
+{"status": "accepted", "station": "P2", "seq": 28, "arrival": 28.337969983927906, "available": 28.339490711921826, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|28|2022-08-17 06:20:29|816.0"}
+{"status": "accepted", "station": "P1", "seq": 28, "arrival": 28.33862715191208, "available": 28.339875664096326, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|28|2022-08-17 06:20:29|29.33349"}
+{"status": "accepted", "station": "P3", "seq": 28, "arrival": 28.33911344804801, "available": 28.340082383947447, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|28|2022-08-17 06:20:29|8312.0"}
+{"status": "sent", "station": "P1", "seq": 29, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|29|2022-08-17 06:20:30|29.33349", "sent": 29.00192391197197}
+{"status": "sent", "station": "P2", "seq": 29, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|29|2022-08-17 06:20:30|816.0", "sent": 29.002446480095387}
+{"status": "sent", "station": "P3", "seq": 29, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|29|2022-08-17 06:20:30|8312.0", "sent": 29.002808752004057}
+{"status": "accepted", "station": "P2", "seq": 29, "arrival": 29.361423440044746, "available": 29.36661832802929, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|29|2022-08-17 06:20:30|816.0"}
+{"status": "accepted", "station": "P1", "seq": 29, "arrival": 29.36238912004046, "available": 29.367037591990083, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|29|2022-08-17 06:20:30|29.33349"}
+{"status": "accepted", "station": "P3", "seq": 29, "arrival": 29.363367384066805, "available": 29.367224911926314, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|29|2022-08-17 06:20:30|8312.0"}
+{"status": "sent", "station": "P1", "seq": 30, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|30|2022-08-17 06:20:31|29.34875", "sent": 30.002027176087722}
+{"status": "sent", "station": "P2", "seq": 30, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|30|2022-08-17 06:20:31|817.0", "sent": 30.00255641597323}
+{"status": "sent", "station": "P3", "seq": 30, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|30|2022-08-17 06:20:31|8312.0", "sent": 30.00288574397564}
+{"status": "accepted", "station": "P2", "seq": 30, "arrival": 30.35345703200437, "available": 30.35988915199414, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|30|2022-08-17 06:20:31|817.0"}
+{"status": "accepted", "station": "P1", "seq": 30, "arrival": 30.354118976043537, "available": 30.36037570401095, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|30|2022-08-17 06:20:31|29.34875"}
+{"status": "accepted", "station": "P3", "seq": 30, "arrival": 30.35513402405195, "available": 30.36056242394261, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|30|2022-08-17 06:20:31|8312.0"}
+{"status": "sent", "station": "P1", "seq": 31, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|31|2022-08-17 06:20:32|29.34875", "sent": 31.00184360006824}
+{"status": "sent", "station": "P2", "seq": 31, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|31|2022-08-17 06:20:32|817.0", "sent": 31.002394672017545}
+{"status": "sent", "station": "P3", "seq": 31, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|31|2022-08-17 06:20:32|8312.0", "sent": 31.00278947991319}
+{"status": "accepted", "station": "P2", "seq": 31, "arrival": 31.3467261120677, "available": 31.347420752048492, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|31|2022-08-17 06:20:32|817.0"}
+{"status": "accepted", "station": "P1", "seq": 31, "arrival": 31.34911710396409, "available": 31.35513796005398, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|31|2022-08-17 06:20:32|29.34875"}
+{"status": "accepted", "station": "P3", "seq": 31, "arrival": 31.35049368790351, "available": 31.355396528029814, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|31|2022-08-17 06:20:32|8312.0"}
+{"status": "sent", "station": "P1", "seq": 32, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|32|2022-08-17 06:20:33|29.34875", "sent": 32.00194973591715}
+{"status": "sent", "station": "P2", "seq": 32, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|32|2022-08-17 06:20:33|818.0", "sent": 32.002524744020775}
+{"status": "sent", "station": "P3", "seq": 32, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|32|2022-08-17 06:20:33|8312.0", "sent": 32.00288139190525}
+{"status": "accepted", "station": "P2", "seq": 32, "arrival": 32.33773416792974, "available": 32.339282895904034, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|32|2022-08-17 06:20:33|818.0"}
+{"status": "accepted", "station": "P1", "seq": 32, "arrival": 32.338454375974834, "available": 32.3397006560117, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|32|2022-08-17 06:20:33|29.34875"}
+{"status": "accepted", "station": "P3", "seq": 32, "arrival": 32.33894715202041, "available": 32.33990495209582, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|32|2022-08-17 06:20:33|8312.0"}
+{"status": "sent", "station": "P1", "seq": 33, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|33|2022-08-17 06:20:34|29.36401", "sent": 33.001863655867055}
+{"status": "sent", "station": "P2", "seq": 33, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|33|2022-08-17 06:20:34|818.0", "sent": 33.00240123202093}
+{"status": "sent", "station": "P3", "seq": 33, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|33|2022-08-17 06:20:34|8311.0", "sent": 33.00276017608121}
+{"status": "accepted", "station": "P2", "seq": 33, "arrival": 33.36123636807315, "available": 33.36660547205247, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|33|2022-08-17 06:20:34|818.0"}
+{"status": "accepted", "station": "P3", "seq": 33, "arrival": 33.3621842560824, "available": 33.36700702388771, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|33|2022-08-17 06:20:34|8311.0"}
+{"status": "accepted", "station": "P1", "seq": 33, "arrival": 33.36313146399334, "available": 33.36718416004442, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|33|2022-08-17 06:20:34|29.36401"}
+{"status": "sent", "station": "P1", "seq": 34, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|34|2022-08-17 06:20:35|29.34875", "sent": 34.00174940796569}
+{"status": "sent", "station": "P2", "seq": 34, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|34|2022-08-17 06:20:35|817.0", "sent": 34.00237759994343}
+{"status": "sent", "station": "P3", "seq": 34, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|34|2022-08-17 06:20:35|8311.0", "sent": 34.00271532009356}
+{"status": "accepted", "station": "P2", "seq": 34, "arrival": 34.35337914386764, "available": 34.35392852802761, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|34|2022-08-17 06:20:35|817.0"}
+{"status": "accepted", "station": "P1", "seq": 34, "arrival": 34.35476264799945, "available": 34.36134821595624, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|34|2022-08-17 06:20:35|29.34875"}
+{"status": "accepted", "station": "P3", "seq": 34, "arrival": 34.35527168796398, "available": 34.361581752076745, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|34|2022-08-17 06:20:35|8311.0"}
+{"status": "sent", "station": "P1", "seq": 35, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|35|2022-08-17 06:20:36|29.36401", "sent": 35.00225248001516}
+{"status": "sent", "station": "P2", "seq": 35, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|35|2022-08-17 06:20:36|817.0", "sent": 35.003050663974136}
+{"status": "sent", "station": "P3", "seq": 35, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|35|2022-08-17 06:20:36|8311.0", "sent": 35.00345634389669}
+{"status": "accepted", "station": "P2", "seq": 35, "arrival": 35.345691320020705, "available": 35.34895084798336, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|35|2022-08-17 06:20:36|817.0"}
+{"status": "accepted", "station": "P1", "seq": 35, "arrival": 35.34634213591926, "available": 35.34960838407278, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|35|2022-08-17 06:20:36|29.36401"}
+{"status": "accepted", "station": "P3", "seq": 35, "arrival": 35.346830263966694, "available": 35.349851296050474, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|35|2022-08-17 06:20:36|8311.0"}
+{"status": "sent", "station": "P1", "seq": 36, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|36|2022-08-17 06:20:37|29.37927", "sent": 36.00200562388636}
+{"status": "sent", "station": "P2", "seq": 36, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|36|2022-08-17 06:20:37|817.0", "sent": 36.00262893596664}
+{"status": "sent", "station": "P3", "seq": 36, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|36|2022-08-17 06:20:37|8311.0", "sent": 36.00300544803031}
+{"status": "accepted", "station": "P2", "seq": 36, "arrival": 36.337432079948485, "available": 36.3392635518685, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|36|2022-08-17 06:20:37|817.0"}
+{"status": "accepted", "station": "P3", "seq": 36, "arrival": 36.33815343189053, "available": 36.33972276793793, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|36|2022-08-17 06:20:37|8311.0"}
+{"status": "accepted", "station": "P1", "seq": 36, "arrival": 36.33863646397367, "available": 36.339912111870944, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|36|2022-08-17 06:20:37|29.37927"}
+{"status": "sent", "station": "P1", "seq": 37, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|37|2022-08-17 06:20:38|29.36401", "sent": 37.00184779195115}
+{"status": "sent", "station": "P2", "seq": 37, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|37|2022-08-17 06:20:38|818.0", "sent": 37.002458231989294}
+{"status": "sent", "station": "P3", "seq": 37, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|37|2022-08-17 06:20:38|8311.0", "sent": 37.00280015193857}
+{"status": "accepted", "station": "P2", "seq": 37, "arrival": 37.36100455187261, "available": 37.36661379202269, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|37|2022-08-17 06:20:38|818.0"}
+{"status": "accepted", "station": "P3", "seq": 37, "arrival": 37.36184312799014, "available": 37.3669846879784, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|37|2022-08-17 06:20:38|8311.0"}
+{"status": "accepted", "station": "P1", "seq": 37, "arrival": 37.36296168807894, "available": 37.36716954386793, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|37|2022-08-17 06:20:38|29.36401"}
+{"status": "sent", "station": "P1", "seq": 38, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|38|2022-08-17 06:20:39|29.37927", "sent": 38.00189351197332}
+{"status": "sent", "station": "P2", "seq": 38, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|38|2022-08-17 06:20:39|819.0", "sent": 38.002447311999276}
+{"status": "sent", "station": "P3", "seq": 38, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|38|2022-08-17 06:20:39|8311.0", "sent": 38.00290904007852}
+{"status": "accepted", "station": "P2", "seq": 38, "arrival": 38.35286843194626, "available": 38.35327163198963, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|38|2022-08-17 06:20:39|819.0"}
+{"status": "accepted", "station": "P1", "seq": 38, "arrival": 38.354093936039135, "available": 38.36062654387206, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|38|2022-08-17 06:20:39|29.37927"}
+{"status": "accepted", "station": "P3", "seq": 38, "arrival": 38.35509564797394, "available": 38.36084353597835, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|38|2022-08-17 06:20:39|8311.0"}
+{"status": "sent", "station": "P1", "seq": 39, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|39|2022-08-17 06:20:40|29.37927", "sent": 39.00189997605048}
+{"status": "sent", "station": "P2", "seq": 39, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|39|2022-08-17 06:20:40|818.0", "sent": 39.00246300804429}
+{"status": "sent", "station": "P3", "seq": 39, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|39|2022-08-17 06:20:40|8312.0", "sent": 39.00282157608308}
+{"status": "accepted", "station": "P2", "seq": 39, "arrival": 39.345594479935244, "available": 39.346122591989115, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|39|2022-08-17 06:20:40|818.0"}
+{"status": "accepted", "station": "P1", "seq": 39, "arrival": 39.34838299197145, "available": 39.35345079191029, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|39|2022-08-17 06:20:40|29.37927"}
+{"status": "accepted", "station": "P3", "seq": 39, "arrival": 39.35007590404712, "available": 39.35367376008071, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|39|2022-08-17 06:20:40|8312.0"}
+{"status": "sent", "station": "P1", "seq": 40, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|40|2022-08-17 06:20:41|29.39452", "sent": 40.002053615869954}
+{"status": "sent", "station": "P2", "seq": 40, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|40|2022-08-17 06:20:41|818.0", "sent": 40.002673120005056}
+{"status": "sent", "station": "P3", "seq": 40, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|40|2022-08-17 06:20:41|8312.0", "sent": 40.00302137597464}
+{"status": "accepted", "station": "P2", "seq": 40, "arrival": 40.33780772006139, "available": 40.34096831991337, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|40|2022-08-17 06:20:41|818.0"}
+{"status": "accepted", "station": "P3", "seq": 40, "arrival": 40.33849272807129, "available": 40.341675664065406, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|40|2022-08-17 06:20:41|8312.0"}
+{"status": "accepted", "station": "P1", "seq": 40, "arrival": 40.33942644787021, "available": 40.341905559878796, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|40|2022-08-17 06:20:41|29.39452"}
+{"status": "sent", "station": "P1", "seq": 41, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|41|2022-08-17 06:20:42|29.37927", "sent": 41.0020218079444}
+{"status": "sent", "station": "P2", "seq": 41, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|41|2022-08-17 06:20:42|819.0", "sent": 41.00265774386935}
+{"status": "sent", "station": "P3", "seq": 41, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|41|2022-08-17 06:20:42|8312.0", "sent": 41.00299917603843}
+{"status": "accepted", "station": "P2", "seq": 41, "arrival": 41.360792024061084, "available": 41.361141935922205, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|41|2022-08-17 06:20:42|819.0"}
+{"status": "accepted", "station": "P1", "seq": 41, "arrival": 41.36195636796765, "available": 41.36851704795845, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|41|2022-08-17 06:20:42|29.37927"}
+{"status": "accepted", "station": "P3", "seq": 41, "arrival": 41.36294528003782, "available": 41.36873131990433, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|41|2022-08-17 06:20:42|8312.0"}
+{"status": "sent", "station": "P1", "seq": 42, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|42|2022-08-17 06:20:43|29.39452", "sent": 42.00191525602713}
+{"status": "sent", "station": "P2", "seq": 42, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|42|2022-08-17 06:20:43|819.0", "sent": 42.002441904041916}
+{"status": "sent", "station": "P3", "seq": 42, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|42|2022-08-17 06:20:43|8311.0", "sent": 42.002803151961416}
+{"status": "accepted", "station": "P2", "seq": 42, "arrival": 42.352839855942875, "available": 42.35325639997609, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|42|2022-08-17 06:20:43|819.0"}
+{"status": "accepted", "station": "P1", "seq": 42, "arrival": 42.354071056004614, "available": 42.36063619190827, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|42|2022-08-17 06:20:43|29.39452"}
+{"status": "accepted", "station": "P3", "seq": 42, "arrival": 42.35449075209908, "available": 42.360877295956016, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|42|2022-08-17 06:20:43|8311.0"}
+{"status": "sent", "station": "P1", "seq": 43, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|43|2022-08-17 06:20:44|29.40979", "sent": 43.00185129605234}
+{"status": "sent", "station": "P2", "seq": 43, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|43|2022-08-17 06:20:44|817.0", "sent": 43.00245777587406}
+{"status": "sent", "station": "P3", "seq": 43, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|43|2022-08-17 06:20:44|8311.0", "sent": 43.00279807206243}
+{"status": "accepted", "station": "P2", "seq": 43, "arrival": 43.34503143187612, "available": 43.34687706409022, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|43|2022-08-17 06:20:44|817.0"}
+{"status": "accepted", "station": "P1", "seq": 43, "arrival": 43.34582896786742, "available": 43.34743521595374, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|43|2022-08-17 06:20:44|29.40979"}
+{"status": "accepted", "station": "P3", "seq": 43, "arrival": 43.34628246398643, "available": 43.34765211190097, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|43|2022-08-17 06:20:44|8311.0"}
+{"status": "sent", "station": "P1", "seq": 44, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|44|2022-08-17 06:20:45|29.39452", "sent": 44.00180516787805}
+{"status": "sent", "station": "P2", "seq": 44, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|44|2022-08-17 06:20:45|817.0", "sent": 44.00234448793344}
+{"status": "sent", "station": "P3", "seq": 44, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|44|2022-08-17 06:20:45|8311.0", "sent": 44.00268594408408}
+{"status": "accepted", "station": "P2", "seq": 44, "arrival": 44.33674688800238, "available": 44.33927592798136, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|44|2022-08-17 06:20:45|817.0"}
+{"status": "accepted", "station": "P1", "seq": 44, "arrival": 44.33749728789553, "available": 44.339685512008145, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|44|2022-08-17 06:20:45|29.39452"}
+{"status": "accepted", "station": "P3", "seq": 44, "arrival": 44.338464552070946, "available": 44.33989047189243, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|44|2022-08-17 06:20:45|8311.0"}
+{"status": "sent", "station": "P1", "seq": 45, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|45|2022-08-17 06:20:46|29.40979", "sent": 45.001808976056054}
+{"status": "sent", "station": "P2", "seq": 45, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|45|2022-08-17 06:20:46|817.0", "sent": 45.00236369599588}
+{"status": "sent", "station": "P3", "seq": 45, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|45|2022-08-17 06:20:46|8311.0", "sent": 45.00270160008222}
+{"status": "accepted", "station": "P2", "seq": 45, "arrival": 45.360522279981524, "available": 45.366616871906444, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|45|2022-08-17 06:20:46|817.0"}
+{"status": "accepted", "station": "P1", "seq": 45, "arrival": 45.361534639960155, "available": 45.36700454400852, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|45|2022-08-17 06:20:46|29.40979"}
+{"status": "accepted", "station": "P3", "seq": 45, "arrival": 45.3625057360623, "available": 45.36721672001295, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|45|2022-08-17 06:20:46|8311.0"}
+{"status": "sent", "station": "P1", "seq": 46, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|46|2022-08-17 06:20:47|29.40979", "sent": 46.00180433597416}
+{"status": "sent", "station": "P2", "seq": 46, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|46|2022-08-17 06:20:47|817.0", "sent": 46.00235654390417}
+{"status": "sent", "station": "P3", "seq": 46, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|46|2022-08-17 06:20:47|8311.0", "sent": 46.00268792803399}
+{"status": "accepted", "station": "P2", "seq": 46, "arrival": 46.35242558387108, "available": 46.35295901587233, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|46|2022-08-17 06:20:47|817.0"}
+{"status": "accepted", "station": "P3", "seq": 46, "arrival": 46.35385111998767, "available": 46.36038388009183, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|46|2022-08-17 06:20:47|8311.0"}
+{"status": "accepted", "station": "P1", "seq": 46, "arrival": 46.354828231967986, "available": 46.36060477606952, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|46|2022-08-17 06:20:47|29.40979"}
+{"status": "sent", "station": "P1", "seq": 47, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|47|2022-08-17 06:20:48|29.42505", "sent": 47.001939160050824}
+{"status": "sent", "station": "P2", "seq": 47, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|47|2022-08-17 06:20:48|818.0", "sent": 47.00255826395005}
+{"status": "sent", "station": "P3", "seq": 47, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|47|2022-08-17 06:20:48|8311.0", "sent": 47.002897032070905}
+{"status": "accepted", "station": "P2", "seq": 47, "arrival": 47.34438455989584, "available": 47.34727635188028, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|47|2022-08-17 06:20:48|818.0"}
+{"status": "accepted", "station": "P1", "seq": 47, "arrival": 47.345238375943154, "available": 47.34767403197475, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|47|2022-08-17 06:20:48|29.42505"}
+{"status": "accepted", "station": "P3", "seq": 47, "arrival": 47.346372223924845, "available": 47.34786864789203, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|47|2022-08-17 06:20:48|8311.0"}
+{"status": "sent", "station": "P1", "seq": 48, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|48|2022-08-17 06:20:49|29.42505", "sent": 48.00177573598921}
+{"status": "sent", "station": "P2", "seq": 48, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|48|2022-08-17 06:20:49|818.0", "sent": 48.00228984002024}
+{"status": "sent", "station": "P3", "seq": 48, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|48|2022-08-17 06:20:49|8311.0", "sent": 48.00263372808695}
+{"status": "accepted", "station": "P2", "seq": 48, "arrival": 48.368455359945074, "available": 48.37348352000117, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|48|2022-08-17 06:20:49|818.0"}
+{"status": "accepted", "station": "P1", "seq": 48, "arrival": 48.36927066394128, "available": 48.37388876802288, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|48|2022-08-17 06:20:49|29.42505"}
+{"status": "accepted", "station": "P3", "seq": 48, "arrival": 48.37024607206695, "available": 48.37407983187586, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|48|2022-08-17 06:20:49|8311.0"}
+{"status": "sent", "station": "P1", "seq": 49, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|49|2022-08-17 06:20:50|29.42505", "sent": 49.00209269602783}
+{"status": "sent", "station": "P2", "seq": 49, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|49|2022-08-17 06:20:50|820.0", "sent": 49.00277859997004}
+{"status": "sent", "station": "P3", "seq": 49, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|49|2022-08-17 06:20:50|8312.0", "sent": 49.00316414400004}
+{"status": "accepted", "station": "P2", "seq": 49, "arrival": 49.360277415951714, "available": 49.361032431945205, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|49|2022-08-17 06:20:50|820.0"}
+{"status": "accepted", "station": "P1", "seq": 49, "arrival": 49.36221398389898, "available": 49.36881089606322, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|49|2022-08-17 06:20:50|29.42505"}
+{"status": "accepted", "station": "P3", "seq": 49, "arrival": 49.36322371196002, "available": 49.369177287910134, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|49|2022-08-17 06:20:50|8312.0"}
+{"status": "sent", "station": "P1", "seq": 50, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|50|2022-08-17 06:20:51|29.42505", "sent": 50.00201691198163}
+{"status": "sent", "station": "P2", "seq": 50, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|50|2022-08-17 06:20:51|820.0", "sent": 50.00271492800675}
+{"status": "sent", "station": "P3", "seq": 50, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|50|2022-08-17 06:20:51|8312.0", "sent": 50.00310895196162}
+{"status": "accepted", "station": "P2", "seq": 50, "arrival": 50.35688487999141, "available": 50.36103487201035, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|50|2022-08-17 06:20:51|820.0"}
+{"status": "accepted", "station": "P3", "seq": 50, "arrival": 50.35774129605852, "available": 50.36172175197862, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|50|2022-08-17 06:20:51|8312.0"}
+{"status": "accepted", "station": "P1", "seq": 50, "arrival": 50.35873412806541, "available": 50.36194733600132, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|50|2022-08-17 06:20:51|29.42505"}
+{"status": "sent", "station": "P1", "seq": 51, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|51|2022-08-17 06:20:52|29.44031", "sent": 51.001900864066556}
+{"status": "sent", "station": "P2", "seq": 51, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|51|2022-08-17 06:20:52|818.0", "sent": 51.002445568097755}
+{"status": "sent", "station": "P3", "seq": 51, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|51|2022-08-17 06:20:52|8312.0", "sent": 51.00280687189661}
+{"status": "accepted", "station": "P2", "seq": 51, "arrival": 51.34424801589921, "available": 51.34784098388627, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|51|2022-08-17 06:20:52|818.0"}
+{"status": "accepted", "station": "P3", "seq": 51, "arrival": 51.345141736092046, "available": 51.34851277596317, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|51|2022-08-17 06:20:52|8312.0"}
+{"status": "accepted", "station": "P1", "seq": 51, "arrival": 51.34604522399604, "available": 51.348759768065065, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|51|2022-08-17 06:20:52|29.44031"}
+{"status": "sent", "station": "P1", "seq": 52, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|52|2022-08-17 06:20:53|29.42505", "sent": 52.00183721608482}
+{"status": "sent", "station": "P2", "seq": 52, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|52|2022-08-17 06:20:53|818.0", "sent": 52.00247152801603}
+{"status": "sent", "station": "P3", "seq": 52, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|52|2022-08-17 06:20:53|8312.0", "sent": 52.002852791920304}
+{"status": "accepted", "station": "P2", "seq": 52, "arrival": 52.33624865603633, "available": 52.33921932801604, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|52|2022-08-17 06:20:53|818.0"}
+{"status": "accepted", "station": "P1", "seq": 52, "arrival": 52.33703507203609, "available": 52.33973653591238, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|52|2022-08-17 06:20:53|29.42505"}
+{"status": "accepted", "station": "P3", "seq": 52, "arrival": 52.38992015994154, "available": 52.39515756792389, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|52|2022-08-17 06:20:53|8312.0"}
+{"status": "sent", "station": "P1", "seq": 53, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|53|2022-08-17 06:20:54|29.42505", "sent": 53.00189571199007}
+{"status": "sent", "station": "P2", "seq": 53, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|53|2022-08-17 06:20:54|817.0", "sent": 53.00248034391552}
+{"status": "sent", "station": "P3", "seq": 53, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|53|2022-08-17 06:20:54|8311.0", "sent": 53.00281148799695}
+{"status": "accepted", "station": "P2", "seq": 53, "arrival": 53.360115888062865, "available": 53.36659582401626, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|53|2022-08-17 06:20:54|817.0"}
+{"status": "accepted", "station": "P3", "seq": 53, "arrival": 53.360874528065324, "available": 53.36714364006184, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|53|2022-08-17 06:20:54|8311.0"}
+{"status": "accepted", "station": "P1", "seq": 53, "arrival": 53.36179472808726, "available": 53.36731878388673, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|53|2022-08-17 06:20:54|29.42505"}
+{"status": "sent", "station": "P1", "seq": 54, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|54|2022-08-17 06:20:55|29.42505", "sent": 54.002070632064715}
+{"status": "sent", "station": "P2", "seq": 54, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|54|2022-08-17 06:20:55|817.0", "sent": 54.00265437597409}
+{"status": "sent", "station": "P3", "seq": 54, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|54|2022-08-17 06:20:55|8309.0", "sent": 54.00301559199579}
+{"status": "accepted", "station": "P2", "seq": 54, "arrival": 54.35226460802369, "available": 54.35303369606845, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|54|2022-08-17 06:20:55|817.0"}
+{"status": "accepted", "station": "P1", "seq": 54, "arrival": 54.35384422400966, "available": 54.36040548002347, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|54|2022-08-17 06:20:55|29.42505"}
+{"status": "accepted", "station": "P3", "seq": 54, "arrival": 54.354802863905206, "available": 54.36062115198001, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|54|2022-08-17 06:20:55|8309.0"}
+{"status": "sent", "station": "P1", "seq": 55, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|55|2022-08-17 06:20:56|29.44031", "sent": 55.00188552797772}
+{"status": "sent", "station": "P2", "seq": 55, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|55|2022-08-17 06:20:56|818.0", "sent": 55.002408175962046}
+{"status": "sent", "station": "P3", "seq": 55, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|55|2022-08-17 06:20:56|8311.0", "sent": 55.00275753601454}
+{"status": "accepted", "station": "P2", "seq": 55, "arrival": 55.34405079996213, "available": 55.346378616057336, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|55|2022-08-17 06:20:56|818.0"}
+{"status": "accepted", "station": "P1", "seq": 55, "arrival": 55.345067807938904, "available": 55.346806335961446, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|55|2022-08-17 06:20:56|29.44031"}
+{"status": "accepted", "station": "P3", "seq": 55, "arrival": 55.34602697589435, "available": 55.34699753602035, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|55|2022-08-17 06:20:56|8311.0"}
+{"status": "sent", "station": "P1", "seq": 56, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|56|2022-08-17 06:20:57|29.45556", "sent": 56.00181020796299}
+{"status": "sent", "station": "P2", "seq": 56, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|56|2022-08-17 06:20:57|819.0", "sent": 56.00239287992008}
+{"status": "sent", "station": "P3", "seq": 56, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|56|2022-08-17 06:20:57|8311.0", "sent": 56.00278574391268}
+{"status": "accepted", "station": "P2", "seq": 56, "arrival": 56.33608961594291, "available": 56.339285919908434, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|56|2022-08-17 06:20:57|819.0"}
+{"status": "accepted", "station": "P3", "seq": 56, "arrival": 56.33699511992745, "available": 56.339660936035216, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|56|2022-08-17 06:20:57|8311.0"}
+{"status": "accepted", "station": "P1", "seq": 56, "arrival": 56.33789024804719, "available": 56.33985152002424, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|56|2022-08-17 06:20:57|29.45556"}
+{"status": "sent", "station": "P1", "seq": 57, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|57|2022-08-17 06:20:58|29.45556", "sent": 57.001956559950486}
+{"status": "sent", "station": "P2", "seq": 57, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|57|2022-08-17 06:20:58|818.0", "sent": 57.002574055921286}
+{"status": "sent", "station": "P3", "seq": 57, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|57|2022-08-17 06:20:58|8312.0", "sent": 57.002944951877}
+{"status": "accepted", "station": "P2", "seq": 57, "arrival": 57.36059331987053, "available": 57.36661915201694, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|57|2022-08-17 06:20:58|818.0"}
+{"status": "accepted", "station": "P3", "seq": 57, "arrival": 57.36136232805438, "available": 57.36707895202562, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|57|2022-08-17 06:20:58|8312.0"}
+{"status": "accepted", "station": "P1", "seq": 57, "arrival": 57.36189167201519, "available": 57.36726681608707, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|57|2022-08-17 06:20:58|29.45556"}
+{"status": "sent", "station": "P1", "seq": 58, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|58|2022-08-17 06:20:59|29.45556", "sent": 58.00190852000378}
+{"status": "sent", "station": "P2", "seq": 58, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|58|2022-08-17 06:20:59|818.0", "sent": 58.00249531189911}
+{"status": "sent", "station": "P3", "seq": 58, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|58|2022-08-17 06:20:59|8312.0", "sent": 58.0028328159824}
+{"status": "accepted", "station": "P2", "seq": 58, "arrival": 58.35236182389781, "available": 58.35342031996697, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|58|2022-08-17 06:20:59|818.0"}
+{"status": "accepted", "station": "P1", "seq": 58, "arrival": 58.353030120022595, "available": 58.35378102399409, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|58|2022-08-17 06:20:59|29.45556"}
+{"status": "accepted", "station": "P3", "seq": 58, "arrival": 58.35444257594645, "available": 58.36090626404621, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|58|2022-08-17 06:20:59|8312.0"}
+{"status": "sent", "station": "P1", "seq": 59, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|59|2022-08-17 06:21:00|29.47082", "sent": 59.00183440791443}
+{"status": "sent", "station": "P2", "seq": 59, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|59|2022-08-17 06:21:00|818.0", "sent": 59.002426096005365}
+{"status": "sent", "station": "P3", "seq": 59, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|59|2022-08-17 06:21:00|8312.0", "sent": 59.002780880080536}
+{"status": "accepted", "station": "P2", "seq": 59, "arrival": 59.34477585600689, "available": 59.34729988803156, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|59|2022-08-17 06:21:00|818.0"}
+{"status": "accepted", "station": "P3", "seq": 59, "arrival": 59.34566748002544, "available": 59.34802608797327, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|59|2022-08-17 06:21:00|8312.0"}
+{"status": "accepted", "station": "P1", "seq": 59, "arrival": 59.346262383973226, "available": 59.348264784086496, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|59|2022-08-17 06:21:00|29.47082"}
+{"status": "sent", "station": "P1", "seq": 60, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|60|2022-08-17 06:21:01|29.45556", "sent": 60.00183228799142}
+{"status": "sent", "station": "P2", "seq": 60, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|60|2022-08-17 06:21:01|819.0", "sent": 60.00242407992482}
+{"status": "sent", "station": "P3", "seq": 60, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|60|2022-08-17 06:21:01|8312.0", "sent": 60.00277003203519}
+{"status": "accepted", "station": "P2", "seq": 60, "arrival": 60.337137263966724, "available": 60.34041365608573, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|60|2022-08-17 06:21:01|819.0"}
+{"status": "accepted", "station": "P1", "seq": 60, "arrival": 60.33792632003315, "available": 60.34087588801049, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|60|2022-08-17 06:21:01|29.45556"}
+{"status": "accepted", "station": "P3", "seq": 60, "arrival": 60.33847348787822, "available": 60.34108136803843, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|60|2022-08-17 06:21:01|8312.0"}
+{"status": "sent", "station": "P1", "seq": 61, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|61|2022-08-17 06:21:02|29.47082", "sent": 61.0018022719305}
+{"status": "sent", "station": "P2", "seq": 61, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|61|2022-08-17 06:21:02|818.0", "sent": 61.00233726389706}
+{"status": "sent", "station": "P3", "seq": 61, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|61|2022-08-17 06:21:02|8312.0", "sent": 61.00275638396852}
+{"status": "accepted", "station": "P2", "seq": 61, "arrival": 61.36050495994277, "available": 61.36661432799883, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|61|2022-08-17 06:21:02|818.0"}
+{"status": "accepted", "station": "P3", "seq": 61, "arrival": 61.36124385590665, "available": 61.366992528084666, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|61|2022-08-17 06:21:02|8312.0"}
+{"status": "accepted", "station": "P1", "seq": 61, "arrival": 61.361811232054606, "available": 61.36717620003037, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|61|2022-08-17 06:21:02|29.47082"}
+{"status": "sent", "station": "P1", "seq": 62, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|62|2022-08-17 06:21:03|29.48608", "sent": 62.001985671930015}
+{"status": "sent", "station": "P2", "seq": 62, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|62|2022-08-17 06:21:03|818.0", "sent": 62.00252801598981}
+{"status": "sent", "station": "P3", "seq": 62, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|62|2022-08-17 06:21:03|8311.0", "sent": 62.00286468002014}
+{"status": "accepted", "station": "P2", "seq": 62, "arrival": 62.35210482403636, "available": 62.353244623867795, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|62|2022-08-17 06:21:03|818.0"}
+{"status": "accepted", "station": "P1", "seq": 62, "arrival": 62.352836112026125, "available": 62.353618239983916, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|62|2022-08-17 06:21:03|29.48608"}
+{"status": "accepted", "station": "P3", "seq": 62, "arrival": 62.35430225590244, "available": 62.36076298402622, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|62|2022-08-17 06:21:03|8311.0"}
+{"status": "sent", "station": "P1", "seq": 63, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|63|2022-08-17 06:21:04|29.48608", "sent": 63.0018103918992}
+{"status": "sent", "station": "P2", "seq": 63, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|63|2022-08-17 06:21:04|818.0", "sent": 63.00233340007253}
+{"status": "sent", "station": "P3", "seq": 63, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|63|2022-08-17 06:21:04|8311.0", "sent": 63.002666912041605}
+{"status": "accepted", "station": "P2", "seq": 63, "arrival": 63.34417400788516, "available": 63.34612175193615, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|63|2022-08-17 06:21:04|818.0"}
+{"status": "accepted", "station": "P3", "seq": 63, "arrival": 63.34492160798982, "available": 63.34648721595295, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|63|2022-08-17 06:21:04|8311.0"}
+{"status": "accepted", "station": "P1", "seq": 63, "arrival": 63.34551053587347, "available": 63.34667311189696, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|63|2022-08-17 06:21:04|29.48608"}
+{"status": "sent", "station": "P1", "seq": 64, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|64|2022-08-17 06:21:05|29.47082", "sent": 64.00222818390466}
+{"status": "sent", "station": "P2", "seq": 64, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|64|2022-08-17 06:21:05|819.0", "sent": 64.0029732559342}
+{"status": "sent", "station": "P3", "seq": 64, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|64|2022-08-17 06:21:05|8320.0", "sent": 64.00333175994456}
+{"status": "accepted", "station": "P2", "seq": 64, "arrival": 64.33615757594816, "available": 64.34043232002296, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|64|2022-08-17 06:21:05|819.0"}
+{"status": "accepted", "station": "P3", "seq": 64, "arrival": 64.33685371209867, "available": 64.34109686408192, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|64|2022-08-17 06:21:05|8320.0"}
+{"status": "accepted", "station": "P1", "seq": 64, "arrival": 64.33736797608435, "available": 64.34139385609888, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|64|2022-08-17 06:21:05|29.47082"}
+{"status": "sent", "station": "P1", "seq": 65, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|65|2022-08-17 06:21:06|29.48608", "sent": 65.00218218402006}
+{"status": "sent", "station": "P2", "seq": 65, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|65|2022-08-17 06:21:06|819.0", "sent": 65.00294480798766}
+{"status": "sent", "station": "P3", "seq": 65, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|65|2022-08-17 06:21:06|8311.0", "sent": 65.00330736790784}
+{"status": "accepted", "station": "P2", "seq": 65, "arrival": 65.36003196798265, "available": 65.36331944004633, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|65|2022-08-17 06:21:06|819.0"}
+{"status": "accepted", "station": "P3", "seq": 65, "arrival": 65.36071475199424, "available": 65.36403466388583, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|65|2022-08-17 06:21:06|8311.0"}
+{"status": "accepted", "station": "P1", "seq": 65, "arrival": 65.36121723987162, "available": 65.3642675599549, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|65|2022-08-17 06:21:06|29.48608"}
+{"status": "sent", "station": "P1", "seq": 66, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|66|2022-08-17 06:21:07|29.48608", "sent": 66.00199971208349}
+{"status": "sent", "station": "P2", "seq": 66, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|66|2022-08-17 06:21:07|818.0", "sent": 66.00269983988255}
+{"status": "sent", "station": "P3", "seq": 66, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|66|2022-08-17 06:21:07|8309.0", "sent": 66.00305091193877}
+{"status": "accepted", "station": "P2", "seq": 66, "arrival": 66.35209640790708, "available": 66.35432595992461, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|66|2022-08-17 06:21:07|818.0"}
+{"status": "accepted", "station": "P3", "seq": 66, "arrival": 66.35273759206757, "available": 66.35506396787241, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|66|2022-08-17 06:21:07|8309.0"}
+{"status": "accepted", "station": "P1", "seq": 66, "arrival": 66.3532252239529, "available": 66.35528723988682, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|66|2022-08-17 06:21:07|29.48608"}
+{"status": "sent", "station": "P1", "seq": 67, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|67|2022-08-17 06:21:08|29.50134", "sent": 67.00189815997146}
+{"status": "sent", "station": "P2", "seq": 67, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|67|2022-08-17 06:21:08|819.0", "sent": 67.00248596793972}
+{"status": "sent", "station": "P3", "seq": 67, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|67|2022-08-17 06:21:08|8309.0", "sent": 67.00283893593587}
+{"status": "accepted", "station": "P2", "seq": 67, "arrival": 67.34432373591699, "available": 67.34614080004394, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|67|2022-08-17 06:21:08|819.0"}
+{"status": "accepted", "station": "P3", "seq": 67, "arrival": 67.34510359191336, "available": 67.34665604005568, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|67|2022-08-17 06:21:08|8309.0"}
+{"status": "accepted", "station": "P1", "seq": 67, "arrival": 67.34566404786892, "available": 67.34685896802694, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|67|2022-08-17 06:21:08|29.50134"}
+{"status": "sent", "station": "P1", "seq": 68, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|68|2022-08-17 06:21:09|29.53186", "sent": 68.00180209591053}
+{"status": "sent", "station": "P2", "seq": 68, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|68|2022-08-17 06:21:09|819.0", "sent": 68.0023458560463}
+{"status": "sent", "station": "P3", "seq": 68, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|68|2022-08-17 06:21:09|8312.0", "sent": 68.00265840790235}
+{"status": "accepted", "station": "P2", "seq": 68, "arrival": 68.33560888795182, "available": 68.33927464787848, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|68|2022-08-17 06:21:09|819.0"}
+{"status": "accepted", "station": "P1", "seq": 68, "arrival": 68.33623790391721, "available": 68.3396706879139, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|68|2022-08-17 06:21:09|29.53186"}
+{"status": "accepted", "station": "P3", "seq": 68, "arrival": 68.33718810393475, "available": 68.33986315992661, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|68|2022-08-17 06:21:09|8312.0"}
+{"status": "sent", "station": "P1", "seq": 69, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|69|2022-08-17 06:21:10|29.50134", "sent": 69.00174001604319}
+{"status": "sent", "station": "P2", "seq": 69, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|69|2022-08-17 06:21:10|818.0", "sent": 69.00232702400535}
+{"status": "sent", "station": "P3", "seq": 69, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|69|2022-08-17 06:21:10|8312.0", "sent": 69.00263688806444}
+{"status": "accepted", "station": "P2", "seq": 69, "arrival": 69.36004755995236, "available": 69.36128632794134, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|69|2022-08-17 06:21:10|818.0"}
+{"status": "accepted", "station": "P3", "seq": 69, "arrival": 69.3608441199176, "available": 69.36169646400958, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|69|2022-08-17 06:21:10|8312.0"}
+{"status": "accepted", "station": "P1", "seq": 69, "arrival": 69.36234262399375, "available": 69.36884095193818, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|69|2022-08-17 06:21:10|29.50134"}
+{"status": "sent", "station": "P1", "seq": 70, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|70|2022-08-17 06:21:11|29.54712", "sent": 70.00184987997636}
+{"status": "sent", "station": "P2", "seq": 70, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|70|2022-08-17 06:21:11|817.0", "sent": 70.00241362396628}
+{"status": "sent", "station": "P3", "seq": 70, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|70|2022-08-17 06:21:11|8312.0", "sent": 70.00277043203823}
+{"status": "accepted", "station": "P2", "seq": 70, "arrival": 70.3520539200399, "available": 70.35326028009877, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|70|2022-08-17 06:21:11|817.0"}
+{"status": "accepted", "station": "P3", "seq": 70, "arrival": 70.35273619997315, "available": 70.3536765598692, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|70|2022-08-17 06:21:11|8312.0"}
+{"status": "accepted", "station": "P1", "seq": 70, "arrival": 70.35421248804778, "available": 70.36085279192775, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|70|2022-08-17 06:21:11|29.54712"}
+{"status": "sent", "station": "P1", "seq": 71, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|71|2022-08-17 06:21:12|29.5166", "sent": 71.00192859186791}
+{"status": "sent", "station": "P2", "seq": 71, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|71|2022-08-17 06:21:12|820.0", "sent": 71.00243407208472}
+{"status": "sent", "station": "P3", "seq": 71, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|71|2022-08-17 06:21:12|8181.0", "sent": 71.00280419993214}
+{"status": "accepted", "station": "P2", "seq": 71, "arrival": 71.34400684805587, "available": 71.34610075200908, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|71|2022-08-17 06:21:12|820.0"}
+{"status": "accepted", "station": "P1", "seq": 71, "arrival": 71.34475678391755, "available": 71.34654492000118, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|71|2022-08-17 06:21:12|29.5166"}
+{"status": "accepted", "station": "P3", "seq": 71, "arrival": 71.3453585759271, "available": 71.34673209604807, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|71|2022-08-17 06:21:12|8181.0"}
+{"status": "sent", "station": "P1", "seq": 72, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|72|2022-08-17 06:21:13|29.53186", "sent": 72.0018186159432}
+{"status": "sent", "station": "P2", "seq": 72, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|72|2022-08-17 06:21:13|820.0", "sent": 72.00235895207152}
+{"status": "sent", "station": "P3", "seq": 72, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|72|2022-08-17 06:21:13|8119.0", "sent": 72.00269904802553}
+{"status": "accepted", "station": "P2", "seq": 72, "arrival": 72.33563549607061, "available": 72.33927256800234, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|72|2022-08-17 06:21:13|820.0"}
+{"status": "accepted", "station": "P1", "seq": 72, "arrival": 72.33634119993076, "available": 72.33965520793572, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|72|2022-08-17 06:21:13|29.53186"}
+{"status": "accepted", "station": "P3", "seq": 72, "arrival": 72.3372740240302, "available": 72.33983583189547, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|72|2022-08-17 06:21:13|8119.0"}
+{"status": "sent", "station": "P1", "seq": 73, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|73|2022-08-17 06:21:14|29.53186", "sent": 73.00173981604166}
+{"status": "sent", "station": "P2", "seq": 73, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|73|2022-08-17 06:21:14|820.0", "sent": 73.00236029596999}
+{"status": "sent", "station": "P3", "seq": 73, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|73|2022-08-17 06:21:14|8090.0", "sent": 73.00272339209914}
+{"status": "accepted", "station": "P2", "seq": 73, "arrival": 73.35935807204805, "available": 73.36169643187895, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|73|2022-08-17 06:21:14|820.0"}
+{"status": "accepted", "station": "P3", "seq": 73, "arrival": 73.36010026396252, "available": 73.36240380001254, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|73|2022-08-17 06:21:14|8090.0"}
+{"status": "accepted", "station": "P1", "seq": 73, "arrival": 73.36127927992493, "available": 73.36265245592222, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|73|2022-08-17 06:21:14|29.53186"}
+{"status": "sent", "station": "P1", "seq": 74, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|74|2022-08-17 06:21:15|29.54712", "sent": 74.00207233591937}
+{"status": "sent", "station": "P2", "seq": 74, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|74|2022-08-17 06:21:15|820.0", "sent": 74.00270531186834}
+{"status": "sent", "station": "P3", "seq": 74, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|74|2022-08-17 06:21:15|8130.0", "sent": 74.00304356799461}
+{"status": "accepted", "station": "P2", "seq": 74, "arrival": 74.3510574719403, "available": 74.35413951193914, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|74|2022-08-17 06:21:15|820.0"}
+{"status": "accepted", "station": "P1", "seq": 74, "arrival": 74.35195668786764, "available": 74.35453737596981, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|74|2022-08-17 06:21:15|29.54712"}
+{"status": "accepted", "station": "P3", "seq": 74, "arrival": 74.35293988790363, "available": 74.35472794389352, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|74|2022-08-17 06:21:15|8130.0"}
+{"status": "sent", "station": "P1", "seq": 75, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|75|2022-08-17 06:21:16|29.53186", "sent": 75.0018453199882}
+{"status": "sent", "station": "P2", "seq": 75, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|75|2022-08-17 06:21:16|819.0", "sent": 75.00246516801417}
+{"status": "sent", "station": "P3", "seq": 75, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|75|2022-08-17 06:21:16|8322.0", "sent": 75.00283099990338}
+{"status": "accepted", "station": "P2", "seq": 75, "arrival": 75.34301940002479, "available": 75.34613492805511, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|75|2022-08-17 06:21:16|819.0"}
+{"status": "accepted", "station": "P3", "seq": 75, "arrival": 75.34399171196856, "available": 75.3465141679626, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|75|2022-08-17 06:21:16|8322.0"}
+{"status": "accepted", "station": "P1", "seq": 75, "arrival": 75.34491380001418, "available": 75.34670201595873, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|75|2022-08-17 06:21:16|29.53186"}
+{"status": "sent", "station": "P1", "seq": 76, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|76|2022-08-17 06:21:17|29.53186", "sent": 76.00176913593896}
+{"status": "sent", "station": "P2", "seq": 76, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|76|2022-08-17 06:21:17|819.0", "sent": 76.00228472799063}
+{"status": "sent", "station": "P3", "seq": 76, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|76|2022-08-17 06:21:17|8676.0", "sent": 76.00260729598813}
+{"status": "accepted", "station": "P2", "seq": 76, "arrival": 76.33505083201453, "available": 76.33924766397104, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|76|2022-08-17 06:21:17|819.0"}
+{"status": "accepted", "station": "P3", "seq": 76, "arrival": 76.33610966405831, "available": 76.3397601840552, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|76|2022-08-17 06:21:17|8676.0"}
+{"status": "accepted", "station": "P1", "seq": 76, "arrival": 76.3370463680476, "available": 76.3399761680048, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|76|2022-08-17 06:21:17|29.53186"}
+{"status": "sent", "station": "P1", "seq": 77, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|77|2022-08-17 06:21:18|29.54712", "sent": 77.0019879359752}
+{"status": "sent", "station": "P2", "seq": 77, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|77|2022-08-17 06:21:18|819.0", "sent": 77.00268332799897}
+{"status": "sent", "station": "P3", "seq": 77, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|77|2022-08-17 06:21:18|8594.0", "sent": 77.00305732805282}
+{"status": "accepted", "station": "P2", "seq": 77, "arrival": 77.35904956003651, "available": 77.36443616007455, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|77|2022-08-17 06:21:18|819.0"}
+{"status": "accepted", "station": "P1", "seq": 77, "arrival": 77.35978323989548, "available": 77.3652354478836, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|77|2022-08-17 06:21:18|29.54712"}
+{"status": "accepted", "station": "P3", "seq": 77, "arrival": 77.36074232007377, "available": 77.36548824002966, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|77|2022-08-17 06:21:18|8594.0"}
+{"status": "sent", "station": "P1", "seq": 78, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|78|2022-08-17 06:21:19|29.54712", "sent": 78.002053800039}
+{"status": "sent", "station": "P2", "seq": 78, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|78|2022-08-17 06:21:19|821.0", "sent": 78.00276781595312}
+{"status": "sent", "station": "P3", "seq": 78, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|78|2022-08-17 06:21:19|8586.0", "sent": 78.0031506640371}
+{"status": "accepted", "station": "P2", "seq": 78, "arrival": 78.351284960052, "available": 78.35648168809712, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|78|2022-08-17 06:21:19|821.0"}
+{"status": "accepted", "station": "P1", "seq": 78, "arrival": 78.35195127991028, "available": 78.35718758404255, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|78|2022-08-17 06:21:19|29.54712"}
+{"status": "accepted", "station": "P3", "seq": 78, "arrival": 78.35310149588622, "available": 78.35742641589604, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|78|2022-08-17 06:21:19|8586.0"}
+{"status": "sent", "station": "P1", "seq": 79, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|79|2022-08-17 06:21:20|29.54712", "sent": 79.00198194407858}
+{"status": "sent", "station": "P2", "seq": 79, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|79|2022-08-17 06:21:20|821.0", "sent": 79.00253497599624}
+{"status": "sent", "station": "P3", "seq": 79, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|79|2022-08-17 06:21:20|8873.0", "sent": 79.0028826079797}
+{"status": "accepted", "station": "P2", "seq": 79, "arrival": 79.34303383203223, "available": 79.34614031203091, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|79|2022-08-17 06:21:20|821.0"}
+{"status": "accepted", "station": "P3", "seq": 79, "arrival": 79.34377361601219, "available": 79.34660409600474, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|79|2022-08-17 06:21:20|8873.0"}
+{"status": "accepted", "station": "P1", "seq": 79, "arrival": 79.34419181593694, "available": 79.34680658392608, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|79|2022-08-17 06:21:20|29.54712"}
+{"status": "sent", "station": "P1", "seq": 80, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|80|2022-08-17 06:21:21|29.54712", "sent": 80.00185450399294}
+{"status": "sent", "station": "P2", "seq": 80, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|80|2022-08-17 06:21:21|822.0", "sent": 80.002494599903}
+{"status": "sent", "station": "P3", "seq": 80, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|80|2022-08-17 06:21:21|8765.0", "sent": 80.0028804000467}
+{"status": "accepted", "station": "P2", "seq": 80, "arrival": 80.33505089604296, "available": 80.33925214409828, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|80|2022-08-17 06:21:21|822.0"}
+{"status": "accepted", "station": "P3", "seq": 80, "arrival": 80.33582635992207, "available": 80.33966969605535, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|80|2022-08-17 06:21:21|8765.0"}
+{"status": "accepted", "station": "P1", "seq": 80, "arrival": 80.3369683038909, "available": 80.33986375201494, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|80|2022-08-17 06:21:21|29.54712"}
+{"status": "sent", "station": "P1", "seq": 81, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|81|2022-08-17 06:21:22|29.54712", "sent": 81.00185029604472}
+{"status": "sent", "station": "P2", "seq": 81, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|81|2022-08-17 06:21:22|822.0", "sent": 81.0023822078947}
+{"status": "sent", "station": "P3", "seq": 81, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|81|2022-08-17 06:21:22|8877.0", "sent": 81.00273083196953}
+{"status": "accepted", "station": "P2", "seq": 81, "arrival": 81.35930105601437, "available": 81.36036546388641, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|81|2022-08-17 06:21:22|822.0"}
+{"status": "accepted", "station": "P1", "seq": 81, "arrival": 81.35992198390886, "available": 81.3610429118853, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|81|2022-08-17 06:21:22|29.54712"}
+{"status": "accepted", "station": "P3", "seq": 81, "arrival": 81.36177319986746, "available": 81.36825140798464, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|81|2022-08-17 06:21:22|8877.0"}
+{"status": "sent", "station": "P1", "seq": 82, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|82|2022-08-17 06:21:23|29.56237", "sent": 82.00200043199584}
+{"status": "sent", "station": "P2", "seq": 82, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|82|2022-08-17 06:21:23|822.0", "sent": 82.00256866402924}
+{"status": "sent", "station": "P3", "seq": 82, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|82|2022-08-17 06:21:23|8816.0", "sent": 82.00291489600204}
+{"status": "accepted", "station": "P2", "seq": 82, "arrival": 82.35101653588936, "available": 82.35316735203378, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|82|2022-08-17 06:21:23|822.0"}
+{"status": "accepted", "station": "P3", "seq": 82, "arrival": 82.35159098403528, "available": 82.35359292803332, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|82|2022-08-17 06:21:23|8816.0"}
+{"status": "accepted", "station": "P1", "seq": 82, "arrival": 82.35278153605759, "available": 82.35377490404062, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|82|2022-08-17 06:21:23|29.56237"}
+{"status": "sent", "station": "P1", "seq": 83, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|83|2022-08-17 06:21:24|29.56237", "sent": 83.00203519198112}
+{"status": "sent", "station": "P2", "seq": 83, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|83|2022-08-17 06:21:24|822.0", "sent": 83.00268479203805}
+{"status": "sent", "station": "P3", "seq": 83, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|83|2022-08-17 06:21:24|8853.0", "sent": 83.00305767194368}
+{"status": "accepted", "station": "P2", "seq": 83, "arrival": 83.34317440004088, "available": 83.34729813598096, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|83|2022-08-17 06:21:24|822.0"}
+{"status": "accepted", "station": "P1", "seq": 83, "arrival": 83.34389274404384, "available": 83.34777960809879, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|83|2022-08-17 06:21:24|29.56237"}
+{"status": "accepted", "station": "P3", "seq": 83, "arrival": 83.34438347187825, "available": 83.347994687967, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|83|2022-08-17 06:21:24|8853.0"}
+{"status": "sent", "station": "P1", "seq": 84, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|84|2022-08-17 06:21:25|29.57763", "sent": 84.00188886397518}
+{"status": "sent", "station": "P2", "seq": 84, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|84|2022-08-17 06:21:25|823.0", "sent": 84.00245491997339}
+{"status": "sent", "station": "P3", "seq": 84, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|84|2022-08-17 06:21:25|8749.0", "sent": 84.00292123993859}
+{"status": "accepted", "station": "P2", "seq": 84, "arrival": 84.33491034409963, "available": 84.3404037039727, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|84|2022-08-17 06:21:25|823.0"}
+{"status": "accepted", "station": "P3", "seq": 84, "arrival": 84.33551968005486, "available": 84.34080271190032, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|84|2022-08-17 06:21:25|8749.0"}
+{"status": "accepted", "station": "P1", "seq": 84, "arrival": 84.33674861607142, "available": 84.3409935599193, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|84|2022-08-17 06:21:25|29.57763"}
+{"status": "sent", "station": "P1", "seq": 85, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|85|2022-08-17 06:21:26|29.56237", "sent": 85.00183498393744}
+{"status": "sent", "station": "P2", "seq": 85, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|85|2022-08-17 06:21:26|823.0", "sent": 85.00242021586746}
+{"status": "sent", "station": "P3", "seq": 85, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|85|2022-08-17 06:21:26|8652.0", "sent": 85.00279731187038}
+{"status": "accepted", "station": "P2", "seq": 85, "arrival": 85.35875024809502, "available": 85.35987928789109, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|85|2022-08-17 06:21:26|823.0"}
+{"status": "accepted", "station": "P1", "seq": 85, "arrival": 85.3594487120863, "available": 85.36027189600281, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|85|2022-08-17 06:21:26|29.56237"}
+{"status": "accepted", "station": "P3", "seq": 85, "arrival": 85.36086911195889, "available": 85.36740752006881, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|85|2022-08-17 06:21:26|8652.0"}
+{"status": "sent", "station": "P1", "seq": 86, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|86|2022-08-17 06:21:27|29.57763", "sent": 86.00197590398602}
+{"status": "sent", "station": "P2", "seq": 86, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|86|2022-08-17 06:21:27|823.0", "sent": 86.00253490405157}
+{"status": "sent", "station": "P3", "seq": 86, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|86|2022-08-17 06:21:27|8580.0", "sent": 86.00286380806938}
+{"status": "accepted", "station": "P2", "seq": 86, "arrival": 86.3507031199988, "available": 86.352990567917, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|86|2022-08-17 06:21:27|823.0"}
+{"status": "accepted", "station": "P3", "seq": 86, "arrival": 86.35158974397928, "available": 86.35339663992636, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|86|2022-08-17 06:21:27|8580.0"}
+{"status": "accepted", "station": "P1", "seq": 86, "arrival": 86.35255617601797, "available": 86.3535810559988, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|86|2022-08-17 06:21:27|29.57763"}
+{"status": "sent", "station": "P1", "seq": 87, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|87|2022-08-17 06:21:28|29.56237", "sent": 87.00185399199836}
+{"status": "sent", "station": "P2", "seq": 87, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|87|2022-08-17 06:21:28|824.0", "sent": 87.00247573596425}
+{"status": "sent", "station": "P3", "seq": 87, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|87|2022-08-17 06:21:28|8508.0", "sent": 87.00281580793671}
+{"status": "accepted", "station": "P2", "seq": 87, "arrival": 87.34255237597972, "available": 87.34697143989615, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|87|2022-08-17 06:21:28|824.0"}
+{"status": "accepted", "station": "P1", "seq": 87, "arrival": 87.34325562394224, "available": 87.3473919199314, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|87|2022-08-17 06:21:28|29.56237"}
+{"status": "accepted", "station": "P3", "seq": 87, "arrival": 87.34416632796638, "available": 87.34758507995866, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|87|2022-08-17 06:21:28|8508.0"}
+{"status": "sent", "station": "P1", "seq": 88, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|88|2022-08-17 06:21:29|29.57763", "sent": 88.00183599209413}
+{"status": "sent", "station": "P2", "seq": 88, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|88|2022-08-17 06:21:29|823.0", "sent": 88.00242583197542}
+{"status": "sent", "station": "P3", "seq": 88, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|88|2022-08-17 06:21:29|8487.0", "sent": 88.00279203988612}
+{"status": "accepted", "station": "P2", "seq": 88, "arrival": 88.33474346389994, "available": 88.3392448478844, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|88|2022-08-17 06:21:29|823.0"}
+{"status": "accepted", "station": "P1", "seq": 88, "arrival": 88.33537149592303, "available": 88.33965104003437, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|88|2022-08-17 06:21:29|29.57763"}
+{"status": "accepted", "station": "P3", "seq": 88, "arrival": 88.33654136792757, "available": 88.33984766388312, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|88|2022-08-17 06:21:29|8487.0"}
+{"status": "sent", "station": "P1", "seq": 89, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|89|2022-08-17 06:21:30|29.57763", "sent": 89.00185173586942}
+{"status": "sent", "station": "P2", "seq": 89, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|89|2022-08-17 06:21:30|824.0", "sent": 89.00242651998997}
+{"status": "sent", "station": "P3", "seq": 89, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|89|2022-08-17 06:21:30|8503.0", "sent": 89.00276647205465}
+{"status": "accepted", "station": "P2", "seq": 89, "arrival": 89.35881264787167, "available": 89.36014125589281, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|89|2022-08-17 06:21:30|824.0"}
+{"status": "accepted", "station": "P3", "seq": 89, "arrival": 89.35935378400609, "available": 89.36066993605345, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|89|2022-08-17 06:21:30|8503.0"}
+{"status": "accepted", "station": "P1", "seq": 89, "arrival": 89.35978635190986, "available": 89.36085900804028, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|89|2022-08-17 06:21:30|29.57763"}
+{"status": "sent", "station": "P1", "seq": 90, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|90|2022-08-17 06:21:31|29.57763", "sent": 90.00185062387027}
+{"status": "sent", "station": "P2", "seq": 90, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|90|2022-08-17 06:21:31|824.0", "sent": 90.00250003207475}
+{"status": "sent", "station": "P3", "seq": 90, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|90|2022-08-17 06:21:31|8508.0", "sent": 90.00281868805178}
+{"status": "accepted", "station": "P2", "seq": 90, "arrival": 90.35165261593647, "available": 90.35392016009428, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|90|2022-08-17 06:21:31|824.0"}
+{"status": "accepted", "station": "P1", "seq": 90, "arrival": 90.35298286401667, "available": 90.35436654393561, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|90|2022-08-17 06:21:31|29.57763"}
+{"status": "accepted", "station": "P3", "seq": 90, "arrival": 90.35532596008852, "available": 90.36151058389805, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|90|2022-08-17 06:21:31|8508.0"}
+{"status": "sent", "station": "P1", "seq": 91, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|91|2022-08-17 06:21:32|29.5929", "sent": 91.00195074407384}
+{"status": "sent", "station": "P2", "seq": 91, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|91|2022-08-17 06:21:32|824.0", "sent": 91.00251335208304}
+{"status": "sent", "station": "P3", "seq": 91, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|91|2022-08-17 06:21:32|8517.0", "sent": 91.00286092795432}
+{"status": "accepted", "station": "P2", "seq": 91, "arrival": 91.34405215992592, "available": 91.34616748802364, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|91|2022-08-17 06:21:32|824.0"}
+{"status": "accepted", "station": "P1", "seq": 91, "arrival": 91.34476092807017, "available": 91.3466471999418, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|91|2022-08-17 06:21:32|29.5929"}
+{"status": "accepted", "station": "P3", "seq": 91, "arrival": 91.3452663840726, "available": 91.34684184798971, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|91|2022-08-17 06:21:32|8517.0"}
+{"status": "sent", "station": "P1", "seq": 92, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|92|2022-08-17 06:21:33|29.5929", "sent": 92.001837576041}
+{"status": "sent", "station": "P2", "seq": 92, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|92|2022-08-17 06:21:33|824.0", "sent": 92.00239312788472}
+{"status": "sent", "station": "P3", "seq": 92, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|92|2022-08-17 06:21:33|8552.0", "sent": 92.00273936009035}
+{"status": "accepted", "station": "P2", "seq": 92, "arrival": 92.3349551439751, "available": 92.33927193586715, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|92|2022-08-17 06:21:33|824.0"}
+{"status": "accepted", "station": "P1", "seq": 92, "arrival": 92.33580748806708, "available": 92.33965834393166, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|92|2022-08-17 06:21:33|29.5929"}
+{"status": "accepted", "station": "P3", "seq": 92, "arrival": 92.3367096320726, "available": 92.3398497600574, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|92|2022-08-17 06:21:33|8552.0"}
+{"status": "sent", "station": "P1", "seq": 93, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|93|2022-08-17 06:21:34|29.60815", "sent": 93.00188812008128}
+{"status": "sent", "station": "P2", "seq": 93, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|93|2022-08-17 06:21:34|824.0", "sent": 93.00243932800367}
+{"status": "sent", "station": "P3", "seq": 93, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|93|2022-08-17 06:21:34|8577.0", "sent": 93.00279776798561}
+{"status": "accepted", "station": "P2", "seq": 93, "arrival": 93.35897169588134, "available": 93.36041364003904, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|93|2022-08-17 06:21:34|824.0"}
+{"status": "accepted", "station": "P1", "seq": 93, "arrival": 93.35958488006145, "available": 93.36078796791844, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|93|2022-08-17 06:21:34|29.60815"}
+{"status": "accepted", "station": "P3", "seq": 93, "arrival": 93.36005058395676, "available": 93.36097572790459, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|93|2022-08-17 06:21:34|8577.0"}
+{"status": "sent", "station": "P1", "seq": 94, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|94|2022-08-17 06:21:35|29.5929", "sent": 94.0018643438816}
+{"status": "sent", "station": "P2", "seq": 94, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|94|2022-08-17 06:21:35|825.0", "sent": 94.00242856796831}
+{"status": "sent", "station": "P3", "seq": 94, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|94|2022-08-17 06:21:35|8590.0", "sent": 94.0027764479164}
+{"status": "accepted", "station": "P2", "seq": 94, "arrival": 94.35080036800355, "available": 94.35299430391751, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|94|2022-08-17 06:21:35|825.0"}
+{"status": "accepted", "station": "P1", "seq": 94, "arrival": 94.35147337592207, "available": 94.35340867191553, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|94|2022-08-17 06:21:35|29.5929"}
+{"status": "accepted", "station": "P3", "seq": 94, "arrival": 94.3519176079426, "available": 94.35360073600896, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|94|2022-08-17 06:21:35|8590.0"}
+{"status": "sent", "station": "P1", "seq": 95, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|95|2022-08-17 06:21:36|29.60815", "sent": 95.00184311205521}
+{"status": "sent", "station": "P2", "seq": 95, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|95|2022-08-17 06:21:36|825.0", "sent": 95.00246239989065}
+{"status": "sent", "station": "P3", "seq": 95, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|95|2022-08-17 06:21:36|8590.0", "sent": 95.00282091996633}
+{"status": "accepted", "station": "P2", "seq": 95, "arrival": 95.34275379194878, "available": 95.34834928787313, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|95|2022-08-17 06:21:36|825.0"}
+{"status": "accepted", "station": "P3", "seq": 95, "arrival": 95.34336689603515, "available": 95.34874671208672, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|95|2022-08-17 06:21:36|8590.0"}
+{"status": "accepted", "station": "P1", "seq": 95, "arrival": 95.34384693601169, "available": 95.3489407680463, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|95|2022-08-17 06:21:36|29.60815"}
+{"status": "sent", "station": "P1", "seq": 96, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|96|2022-08-17 06:21:37|29.5929", "sent": 96.00180556788109}
+{"status": "sent", "station": "P2", "seq": 96, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|96|2022-08-17 06:21:37|824.0", "sent": 96.0024344639387}
+{"status": "sent", "station": "P3", "seq": 96, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|96|2022-08-17 06:21:37|8609.0", "sent": 96.00278311199509}
+{"status": "accepted", "station": "P2", "seq": 96, "arrival": 96.33514089602977, "available": 96.33931608800776, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|96|2022-08-17 06:21:37|824.0"}
+{"status": "accepted", "station": "P3", "seq": 96, "arrival": 96.3358037439175, "available": 96.33972481591627, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|96|2022-08-17 06:21:37|8609.0"}
+{"status": "accepted", "station": "P1", "seq": 96, "arrival": 96.3370032319799, "available": 96.33991602389142, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|96|2022-08-17 06:21:37|29.5929"}
+{"status": "sent", "station": "P1", "seq": 97, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|97|2022-08-17 06:21:38|29.60815", "sent": 97.00187757587992}
+{"status": "sent", "station": "P2", "seq": 97, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|97|2022-08-17 06:21:38|824.0", "sent": 97.00251476792619}
+{"status": "sent", "station": "P3", "seq": 97, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|97|2022-08-17 06:21:38|8650.0", "sent": 97.00285804807208}
+{"status": "accepted", "station": "P2", "seq": 97, "arrival": 97.35812907991931, "available": 97.36118880007416, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|97|2022-08-17 06:21:38|824.0"}
+{"status": "accepted", "station": "P1", "seq": 97, "arrival": 97.35889403987676, "available": 97.3616240080446, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|97|2022-08-17 06:21:38|29.60815"}
+{"status": "accepted", "station": "P3", "seq": 97, "arrival": 97.35994903207757, "available": 97.36183328786865, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|97|2022-08-17 06:21:38|8650.0"}
+{"status": "sent", "station": "P1", "seq": 98, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|98|2022-08-17 06:21:39|29.60815", "sent": 98.00190999987535}
+{"status": "sent", "station": "P2", "seq": 98, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|98|2022-08-17 06:21:39|825.0", "sent": 98.00251209596172}
+{"status": "sent", "station": "P3", "seq": 98, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|98|2022-08-17 06:21:39|8685.0", "sent": 98.0028803278692}
+{"status": "accepted", "station": "P2", "seq": 98, "arrival": 98.35029824799858, "available": 98.35298431990668, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|98|2022-08-17 06:21:39|825.0"}
+{"status": "accepted", "station": "P3", "seq": 98, "arrival": 98.35116515192203, "available": 98.35337775200605, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|98|2022-08-17 06:21:39|8685.0"}
+{"status": "accepted", "station": "P1", "seq": 98, "arrival": 98.35207155998796, "available": 98.35355995199643, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|98|2022-08-17 06:21:39|29.60815"}
+{"status": "sent", "station": "P1", "seq": 99, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|99|2022-08-17 06:21:40|29.60815", "sent": 99.00182438408956}
+{"status": "sent", "station": "P2", "seq": 99, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|99|2022-08-17 06:21:40|825.0", "sent": 99.00243903207593}
+{"status": "sent", "station": "P3", "seq": 99, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|99|2022-08-17 06:21:40|8691.0", "sent": 99.00282701593824}
+{"status": "accepted", "station": "P2", "seq": 99, "arrival": 99.34199661598541, "available": 99.34836051193997, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|99|2022-08-17 06:21:40|825.0"}
+{"status": "accepted", "station": "P1", "seq": 99, "arrival": 99.3427603119053, "available": 99.3488585439045, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|99|2022-08-17 06:21:40|29.60815"}
+{"status": "accepted", "station": "P3", "seq": 99, "arrival": 99.3437517520506, "available": 99.34907468804158, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|99|2022-08-17 06:21:40|8691.0"}
+{"status": "sent", "station": "P1", "seq": 100, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|100|2022-08-17 06:21:41|29.62341", "sent": 100.0017264240887}
+{"status": "sent", "station": "P2", "seq": 100, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|100|2022-08-17 06:21:41|825.0", "sent": 100.00228552008048}
+{"status": "sent", "station": "P3", "seq": 100, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|100|2022-08-17 06:21:41|8724.0", "sent": 100.00263936794363}
+{"status": "accepted", "station": "P2", "seq": 100, "arrival": 100.33404626394622, "available": 100.33927762391977, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|100|2022-08-17 06:21:41|825.0"}
+{"status": "accepted", "station": "P1", "seq": 100, "arrival": 100.33477083989419, "available": 100.33966724807397, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|100|2022-08-17 06:21:41|29.62341"}
+{"status": "accepted", "station": "P3", "seq": 100, "arrival": 100.33590790396556, "available": 100.33986851200461, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|100|2022-08-17 06:21:41|8724.0"}
+{"status": "sent", "station": "P1", "seq": 101, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|101|2022-08-17 06:21:42|29.62341", "sent": 101.0018373678904}
+{"status": "sent", "station": "P2", "seq": 101, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|101|2022-08-17 06:21:42|825.0", "sent": 101.00241881608963}
+{"status": "sent", "station": "P3", "seq": 101, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|101|2022-08-17 06:21:42|8752.0", "sent": 101.00275816791691}
+{"status": "accepted", "station": "P2", "seq": 101, "arrival": 101.35784135991707, "available": 101.35996056790464, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|101|2022-08-17 06:21:42|825.0"}
+{"status": "accepted", "station": "P1", "seq": 101, "arrival": 101.35870800795965, "available": 101.36046786396764, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|101|2022-08-17 06:21:42|29.62341"}
+{"status": "accepted", "station": "P3", "seq": 101, "arrival": 101.35963344806805, "available": 101.36067695193924, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|101|2022-08-17 06:21:42|8752.0"}
+{"status": "sent", "station": "P1", "seq": 102, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|102|2022-08-17 06:21:43|29.60815", "sent": 102.00184967997484}
+{"status": "sent", "station": "P2", "seq": 102, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|102|2022-08-17 06:21:43|826.0", "sent": 102.00244140787981}
+{"status": "sent", "station": "P3", "seq": 102, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|102|2022-08-17 06:21:43|8764.0", "sent": 102.0027857918758}
+{"status": "accepted", "station": "P2", "seq": 102, "arrival": 102.35020797606558, "available": 102.35299606388435, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|102|2022-08-17 06:21:43|826.0"}
+{"status": "accepted", "station": "P3", "seq": 102, "arrival": 102.35091774398461, "available": 102.35346353589557, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|102|2022-08-17 06:21:43|8764.0"}
+{"status": "accepted", "station": "P1", "seq": 102, "arrival": 102.3513732959982, "available": 102.3536526078824, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|102|2022-08-17 06:21:43|29.60815"}
+{"status": "sent", "station": "P1", "seq": 103, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|103|2022-08-17 06:21:44|29.63867", "sent": 103.00174987199716}
+{"status": "sent", "station": "P2", "seq": 103, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|103|2022-08-17 06:21:44|826.0", "sent": 103.00230108806863}
+{"status": "sent", "station": "P3", "seq": 103, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|103|2022-08-17 06:21:44|8762.0", "sent": 103.00265215197578}
+{"status": "accepted", "station": "P2", "seq": 103, "arrival": 103.34192620008253, "available": 103.34840281587094, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|103|2022-08-17 06:21:44|826.0"}
+{"status": "accepted", "station": "P1", "seq": 103, "arrival": 103.34267608006485, "available": 103.34880812792107, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|103|2022-08-17 06:21:44|29.63867"}
+{"status": "accepted", "station": "P3", "seq": 103, "arrival": 103.34310925588943, "available": 103.34900250402279, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|103|2022-08-17 06:21:44|8762.0"}
+{"status": "sent", "station": "P1", "seq": 104, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|104|2022-08-17 06:21:45|29.63867", "sent": 104.00184674398042}
+{"status": "sent", "station": "P2", "seq": 104, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|104|2022-08-17 06:21:45|826.0", "sent": 104.0024217760656}
+{"status": "sent", "station": "P3", "seq": 104, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|104|2022-08-17 06:21:45|8782.0", "sent": 104.00276816007681}
+{"status": "accepted", "station": "P2", "seq": 104, "arrival": 104.33422968001105, "available": 104.34024491999298, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|104|2022-08-17 06:21:45|826.0"}
+{"status": "accepted", "station": "P3", "seq": 104, "arrival": 104.3348812959157, "available": 104.34085362404585, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|104|2022-08-17 06:21:45|8782.0"}
+{"status": "accepted", "station": "P1", "seq": 104, "arrival": 104.33531575207599, "available": 104.34106629597954, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|104|2022-08-17 06:21:45|29.63867"}
+{"status": "sent", "station": "P1", "seq": 105, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|105|2022-08-17 06:21:46|29.62341", "sent": 105.00186050403863}
+{"status": "sent", "station": "P2", "seq": 105, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|105|2022-08-17 06:21:46|826.0", "sent": 105.00242780009285}
+{"status": "sent", "station": "P3", "seq": 105, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|105|2022-08-17 06:21:46|8797.0", "sent": 105.00278669595718}
+{"status": "accepted", "station": "P2", "seq": 105, "arrival": 105.35784017597325, "available": 105.36103420797735, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|105|2022-08-17 06:21:46|826.0"}
+{"status": "accepted", "station": "P3", "seq": 105, "arrival": 105.35876360791735, "available": 105.36145184794441, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|105|2022-08-17 06:21:46|8797.0"}
+{"status": "accepted", "station": "P1", "seq": 105, "arrival": 105.35946055990644, "available": 105.36164445593022, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|105|2022-08-17 06:21:46|29.62341"}
+{"status": "sent", "station": "P1", "seq": 106, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|106|2022-08-17 06:21:47|29.63867", "sent": 106.00178068806417}
+{"status": "sent", "station": "P2", "seq": 106, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|106|2022-08-17 06:21:47|826.0", "sent": 106.00239541591145}
+{"status": "sent", "station": "P3", "seq": 106, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|106|2022-08-17 06:21:47|8794.0", "sent": 106.0027328080032}
+{"status": "accepted", "station": "P2", "seq": 106, "arrival": 106.34972388809547, "available": 106.35299607994966, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|106|2022-08-17 06:21:47|826.0"}
+{"status": "accepted", "station": "P1", "seq": 106, "arrival": 106.35060077602975, "available": 106.35338539187796, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|106|2022-08-17 06:21:47|29.63867"}
+{"status": "accepted", "station": "P3", "seq": 106, "arrival": 106.35163543187082, "available": 106.35358886397444, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|106|2022-08-17 06:21:47|8794.0"}
+{"status": "sent", "station": "P1", "seq": 107, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|107|2022-08-17 06:21:48|29.62341", "sent": 107.00175009598024}
+{"status": "sent", "station": "P2", "seq": 107, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|107|2022-08-17 06:21:48|826.0", "sent": 107.00250193593092}
+{"status": "sent", "station": "P3", "seq": 107, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|107|2022-08-17 06:21:48|8754.0", "sent": 107.0028435678687}
+{"status": "accepted", "station": "P2", "seq": 107, "arrival": 107.34226431208663, "available": 107.3461830560118, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|107|2022-08-17 06:21:48|826.0"}
+{"status": "accepted", "station": "P1", "seq": 107, "arrival": 107.34297208790667, "available": 107.34662063186988, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|107|2022-08-17 06:21:48|29.62341"}
+{"status": "accepted", "station": "P3", "seq": 107, "arrival": 107.34340006392449, "available": 107.34683608799241, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|107|2022-08-17 06:21:48|8754.0"}
+{"status": "sent", "station": "P1", "seq": 108, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|108|2022-08-17 06:21:49|29.63867", "sent": 108.0018530159723}
+{"status": "sent", "station": "P2", "seq": 108, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|108|2022-08-17 06:21:49|826.0", "sent": 108.00245985598303}
+{"status": "sent", "station": "P3", "seq": 108, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|108|2022-08-17 06:21:49|8754.0", "sent": 108.00279967999086}
+{"status": "accepted", "station": "P2", "seq": 108, "arrival": 108.334023487987, "available": 108.33924868004397, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|108|2022-08-17 06:21:49|826.0"}
+{"status": "accepted", "station": "P1", "seq": 108, "arrival": 108.33483843994327, "available": 108.3396492479369, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|108|2022-08-17 06:21:49|29.63867"}
+{"status": "accepted", "station": "P3", "seq": 108, "arrival": 108.3353349599056, "available": 108.33986463188194, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|108|2022-08-17 06:21:49|8754.0"}
+{"status": "sent", "station": "P1", "seq": 109, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|109|2022-08-17 06:21:50|29.63867", "sent": 109.00186775205657}
+{"status": "sent", "station": "P2", "seq": 109, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|109|2022-08-17 06:21:50|826.0", "sent": 109.00242691207677}
+{"status": "sent", "station": "P3", "seq": 109, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|109|2022-08-17 06:21:50|8642.0", "sent": 109.00278031989001}
+{"status": "accepted", "station": "P2", "seq": 109, "arrival": 109.35800677607767, "available": 109.35991813591681, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|109|2022-08-17 06:21:50|826.0"}
+{"status": "accepted", "station": "P3", "seq": 109, "arrival": 109.35880047199316, "available": 109.36030759196728, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|109|2022-08-17 06:21:50|8642.0"}
+{"status": "accepted", "station": "P1", "seq": 109, "arrival": 109.35935216792859, "available": 109.36049184808508, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|109|2022-08-17 06:21:50|29.63867"}
+{"status": "sent", "station": "P1", "seq": 110, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|110|2022-08-17 06:21:51|29.63867", "sent": 110.00202424800955}
+{"status": "sent", "station": "P2", "seq": 110, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|110|2022-08-17 06:21:51|826.0", "sent": 110.00258277589455}
+{"status": "sent", "station": "P3", "seq": 110, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|110|2022-08-17 06:21:51|8542.0", "sent": 110.00292116007768}
+{"status": "accepted", "station": "P2", "seq": 110, "arrival": 110.349850832019, "available": 110.35302311205305, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|110|2022-08-17 06:21:51|826.0"}
+{"status": "accepted", "station": "P1", "seq": 110, "arrival": 110.3507071279455, "available": 110.35338561609387, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|110|2022-08-17 06:21:51|29.63867"}
+{"status": "accepted", "station": "P3", "seq": 110, "arrival": 110.35120877600275, "available": 110.35358011187054, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|110|2022-08-17 06:21:51|8542.0"}
+{"status": "sent", "station": "P1", "seq": 111, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|111|2022-08-17 06:21:52|29.63867", "sent": 111.00204921606928}
+{"status": "sent", "station": "P2", "seq": 111, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|111|2022-08-17 06:21:52|827.0", "sent": 111.00267778406851}
+{"status": "sent", "station": "P3", "seq": 111, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|111|2022-08-17 06:21:52|8520.0", "sent": 111.00301389605738}
+{"status": "accepted", "station": "P2", "seq": 111, "arrival": 111.34168518404476, "available": 111.34617812000215, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|111|2022-08-17 06:21:52|827.0"}
+{"status": "accepted", "station": "P1", "seq": 111, "arrival": 111.34231538395397, "available": 111.34662587987259, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|111|2022-08-17 06:21:52|29.63867"}
+{"status": "accepted", "station": "P3", "seq": 111, "arrival": 111.34286727989092, "available": 111.34681699192151, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|111|2022-08-17 06:21:52|8520.0"}
+{"status": "sent", "station": "P1", "seq": 112, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|112|2022-08-17 06:21:53|29.65393", "sent": 112.00190879194997}
+{"status": "sent", "station": "P2", "seq": 112, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|112|2022-08-17 06:21:53|827.0", "sent": 112.00245122401975}
+{"status": "sent", "station": "P3", "seq": 112, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|112|2022-08-17 06:21:53|8517.0", "sent": 112.00279622408561}
+{"status": "accepted", "station": "P2", "seq": 112, "arrival": 112.33379666390829, "available": 112.3392782160081, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|112|2022-08-17 06:21:53|827.0"}
+{"status": "accepted", "station": "P1", "seq": 112, "arrival": 112.33450318407267, "available": 112.33967203996144, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|112|2022-08-17 06:21:53|29.65393"}
+{"status": "accepted", "station": "P3", "seq": 112, "arrival": 112.33566140802577, "available": 112.33987648808397, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|112|2022-08-17 06:21:53|8517.0"}
+{"status": "sent", "station": "P1", "seq": 113, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|113|2022-08-17 06:21:54|29.63867", "sent": 113.00189971993677}
+{"status": "sent", "station": "P2", "seq": 113, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|113|2022-08-17 06:21:54|828.0", "sent": 113.00246548000723}
+{"status": "sent", "station": "P3", "seq": 113, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|113|2022-08-17 06:21:54|8526.0", "sent": 113.00285308808088}
+{"status": "accepted", "station": "P2", "seq": 113, "arrival": 113.35800144798122, "available": 113.35991189605556, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|113|2022-08-17 06:21:54|828.0"}
+{"status": "accepted", "station": "P1", "seq": 113, "arrival": 113.35896759992465, "available": 113.36031874408945, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|113|2022-08-17 06:21:54|29.63867"}
+{"status": "accepted", "station": "P3", "seq": 113, "arrival": 113.3594895680435, "available": 113.36053001601249, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|113|2022-08-17 06:21:54|8526.0"}
+{"status": "sent", "station": "P1", "seq": 114, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|114|2022-08-17 06:21:55|29.65393", "sent": 114.00192053592764}
+{"status": "sent", "station": "P2", "seq": 114, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|114|2022-08-17 06:21:55|828.0", "sent": 114.00248234393075}
+{"status": "sent", "station": "P3", "seq": 114, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|114|2022-08-17 06:21:55|8528.0", "sent": 114.00282081589103}
+{"status": "accepted", "station": "P2", "seq": 114, "arrival": 114.34951931191608, "available": 114.3530431999825, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|114|2022-08-17 06:21:55|828.0"}
+{"status": "accepted", "station": "P1", "seq": 114, "arrival": 114.35012308787555, "available": 114.35358125600033, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|114|2022-08-17 06:21:55|29.65393"}
+{"status": "accepted", "station": "P3", "seq": 114, "arrival": 114.3507146879565, "available": 114.35379711189307, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|114|2022-08-17 06:21:55|8528.0"}
+{"status": "sent", "station": "P1", "seq": 115, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|115|2022-08-17 06:21:56|29.65393", "sent": 115.00219764793292}
+{"status": "sent", "station": "P2", "seq": 115, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|115|2022-08-17 06:21:56|828.0", "sent": 115.00296048005112}
+{"status": "sent", "station": "P3", "seq": 115, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|115|2022-08-17 06:21:56|8539.0", "sent": 115.00334416795522}
+{"status": "accepted", "station": "P2", "seq": 115, "arrival": 115.34139038389549, "available": 115.34732751199044, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|115|2022-08-17 06:21:56|828.0"}
+{"status": "accepted", "station": "P1", "seq": 115, "arrival": 115.34196985606104, "available": 115.3479778720066, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|115|2022-08-17 06:21:56|29.65393"}
+{"status": "accepted", "station": "P3", "seq": 115, "arrival": 115.34297052002512, "available": 115.34826123993844, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|115|2022-08-17 06:21:56|8539.0"}
+{"status": "sent", "station": "P1", "seq": 116, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|116|2022-08-17 06:21:57|29.65393", "sent": 116.00204116804525}
+{"status": "sent", "station": "P2", "seq": 116, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|116|2022-08-17 06:21:57|827.0", "sent": 116.0027508160565}
+{"status": "sent", "station": "P3", "seq": 116, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|116|2022-08-17 06:21:57|8548.0", "sent": 116.00311161600985}
+{"status": "accepted", "station": "P2", "seq": 116, "arrival": 116.40709277591668, "available": 116.41129764798097, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|116|2022-08-17 06:21:57|827.0"}
+{"status": "accepted", "station": "P3", "seq": 116, "arrival": 116.4080612398684, "available": 116.41190482396632, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|116|2022-08-17 06:21:57|8548.0"}
+{"status": "accepted", "station": "P1", "seq": 116, "arrival": 116.40912588802166, "available": 116.41213438403793, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|116|2022-08-17 06:21:57|29.65393"}
+{"status": "sent", "station": "P1", "seq": 117, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|117|2022-08-17 06:21:58|29.65393", "sent": 117.00184644805267}
+{"status": "sent", "station": "P2", "seq": 117, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|117|2022-08-17 06:21:58|826.0", "sent": 117.0024160319008}
+{"status": "sent", "station": "P3", "seq": 117, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|117|2022-08-17 06:21:58|8543.0", "sent": 117.00277192005888}
+{"status": "accepted", "station": "P2", "seq": 117, "arrival": 117.3572723120451, "available": 117.36091499193572, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|117|2022-08-17 06:21:58|826.0"}
+{"status": "accepted", "station": "P1", "seq": 117, "arrival": 117.35799384000711, "available": 117.36154041602276, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|117|2022-08-17 06:21:58|29.65393"}
+{"status": "accepted", "station": "P3", "seq": 117, "arrival": 117.35897991992533, "available": 117.36177400802262, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|117|2022-08-17 06:21:58|8543.0"}
+{"status": "sent", "station": "P1", "seq": 118, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|118|2022-08-17 06:21:59|29.66918", "sent": 118.00202205590904}
+{"status": "sent", "station": "P2", "seq": 118, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|118|2022-08-17 06:21:59|826.0", "sent": 118.00275125587359}
+{"status": "sent", "station": "P3", "seq": 118, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|118|2022-08-17 06:21:59|8557.0", "sent": 118.00312544801272}
+{"status": "accepted", "station": "P2", "seq": 118, "arrival": 118.3492187759839, "available": 118.35415493603796, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|118|2022-08-17 06:21:59|826.0"}
+{"status": "accepted", "station": "P1", "seq": 118, "arrival": 118.35008381609805, "available": 118.35472586401738, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|118|2022-08-17 06:21:59|29.66918"}
+{"status": "accepted", "station": "P3", "seq": 118, "arrival": 118.35104679991491, "available": 118.35494947992265, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|118|2022-08-17 06:21:59|8557.0"}
+{"status": "sent", "station": "P1", "seq": 119, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|119|2022-08-17 06:22:00|29.66918", "sent": 119.00194658408873}
+{"status": "sent", "station": "P2", "seq": 119, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|119|2022-08-17 06:22:00|828.0", "sent": 119.00268851197325}
+{"status": "sent", "station": "P3", "seq": 119, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|119|2022-08-17 06:22:00|8564.0", "sent": 119.00303952000104}
+{"status": "accepted", "station": "P2", "seq": 119, "arrival": 119.34144650399685, "available": 119.3472946959082, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|119|2022-08-17 06:22:00|828.0"}
+{"status": "accepted", "station": "P1", "seq": 119, "arrival": 119.34211582387798, "available": 119.3478441440966, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|119|2022-08-17 06:22:00|29.66918"}
+{"status": "accepted", "station": "P3", "seq": 119, "arrival": 119.34308308805339, "available": 119.34807108808309, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|119|2022-08-17 06:22:00|8564.0"}
+{"status": "sent", "station": "P1", "seq": 120, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|120|2022-08-17 06:22:01|29.68444", "sent": 120.00212456006557}
+{"status": "sent", "station": "P2", "seq": 120, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|120|2022-08-17 06:22:01|829.0", "sent": 120.00283895991743}
+{"status": "sent", "station": "P3", "seq": 120, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|120|2022-08-17 06:22:01|8555.0", "sent": 120.00319001590833}
+{"status": "accepted", "station": "P2", "seq": 120, "arrival": 120.33310567191802, "available": 120.33346752007492, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|120|2022-08-17 06:22:01|829.0"}
+{"status": "accepted", "station": "P1", "seq": 120, "arrival": 120.33459287206642, "available": 120.34100514394231, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|120|2022-08-17 06:22:01|29.68444"}
+{"status": "accepted", "station": "P3", "seq": 120, "arrival": 120.33576408796944, "available": 120.34125698404387, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|120|2022-08-17 06:22:01|8555.0"}
+{"status": "sent", "station": "P1", "seq": 121, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|121|2022-08-17 06:22:02|29.68444", "sent": 121.00228739203885}
+{"status": "sent", "station": "P2", "seq": 121, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|121|2022-08-17 06:22:02|826.0", "sent": 121.00320967193693}
+{"status": "sent", "station": "P3", "seq": 121, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|121|2022-08-17 06:22:02|8547.0", "sent": 121.00372228794731}
+{"status": "accepted", "station": "P2", "seq": 121, "arrival": 121.35713350400329, "available": 121.36239651194774, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|121|2022-08-17 06:22:02|826.0"}
+{"status": "accepted", "station": "P1", "seq": 121, "arrival": 121.35777083202265, "available": 121.36299864808097, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|121|2022-08-17 06:22:02|29.68444"}
+{"status": "accepted", "station": "P3", "seq": 121, "arrival": 121.3587868239265, "available": 121.36322993598878, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|121|2022-08-17 06:22:02|8547.0"}
+{"status": "sent", "station": "P1", "seq": 122, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|122|2022-08-17 06:22:03|29.68444", "sent": 122.00195261603221}
+{"status": "sent", "station": "P2", "seq": 122, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|122|2022-08-17 06:22:03|828.0", "sent": 122.00420803995803}
+{"status": "sent", "station": "P3", "seq": 122, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|122|2022-08-17 06:22:03|8561.0", "sent": 122.0047225758899}
+{"status": "accepted", "station": "P2", "seq": 122, "arrival": 122.34897154406644, "available": 122.35060930391774, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|122|2022-08-17 06:22:03|828.0"}
+{"status": "accepted", "station": "P3", "seq": 122, "arrival": 122.3498007520102, "available": 122.35123815992847, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|122|2022-08-17 06:22:03|8561.0"}
+{"status": "accepted", "station": "P1", "seq": 122, "arrival": 122.35191341605969, "available": 122.35849804803729, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|122|2022-08-17 06:22:03|29.68444"}
+{"status": "sent", "station": "P1", "seq": 123, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|123|2022-08-17 06:22:04|29.68444", "sent": 123.00215833587572}
+{"status": "sent", "station": "P2", "seq": 123, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|123|2022-08-17 06:22:04|828.0", "sent": 123.00286307209171}
+{"status": "sent", "station": "P3", "seq": 123, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|123|2022-08-17 06:22:04|8561.0", "sent": 123.00325805600733}
+{"status": "accepted", "station": "P2", "seq": 123, "arrival": 123.34111366397701, "available": 123.34739197604358, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|123|2022-08-17 06:22:04|828.0"}
+{"status": "accepted", "station": "P3", "seq": 123, "arrival": 123.34173515206203, "available": 123.34796066395938, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|123|2022-08-17 06:22:04|8561.0"}
+{"status": "accepted", "station": "P1", "seq": 123, "arrival": 123.34219457604922, "available": 123.34818600793369, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|123|2022-08-17 06:22:04|29.68444"}
+{"status": "sent", "station": "P1", "seq": 124, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|124|2022-08-17 06:22:05|29.68444", "sent": 124.0019468399696}
+{"status": "sent", "station": "P2", "seq": 124, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|124|2022-08-17 06:22:05|828.0", "sent": 124.00254807202145}
+{"status": "sent", "station": "P3", "seq": 124, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|124|2022-08-17 06:22:05|8569.0", "sent": 124.00290408008732}
+{"status": "accepted", "station": "P2", "seq": 124, "arrival": 124.33315167203546, "available": 124.33366876002401, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|124|2022-08-17 06:22:05|828.0"}
+{"status": "accepted", "station": "P1", "seq": 124, "arrival": 124.33499952801503, "available": 124.34143529599532, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|124|2022-08-17 06:22:05|29.68444"}
+{"status": "accepted", "station": "P3", "seq": 124, "arrival": 124.33593516005203, "available": 124.34170520794578, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|124|2022-08-17 06:22:05|8569.0"}
+{"status": "sent", "station": "P1", "seq": 125, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|125|2022-08-17 06:22:06|29.69971", "sent": 125.0020950238686}
+{"status": "sent", "station": "P2", "seq": 125, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|125|2022-08-17 06:22:06|828.0", "sent": 125.0027317199856}
+{"status": "sent", "station": "P3", "seq": 125, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|125|2022-08-17 06:22:06|8589.0", "sent": 125.00307619199157}
+{"status": "accepted", "station": "P2", "seq": 125, "arrival": 125.35752716800198, "available": 125.36106376792304, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|125|2022-08-17 06:22:06|828.0"}
+{"status": "accepted", "station": "P1", "seq": 125, "arrival": 125.35827964008786, "available": 125.36146225593984, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|125|2022-08-17 06:22:06|29.69971"}
+{"status": "accepted", "station": "P3", "seq": 125, "arrival": 125.35900855995715, "available": 125.36165236006491, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|125|2022-08-17 06:22:06|8589.0"}
+{"status": "sent", "station": "P1", "seq": 126, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|126|2022-08-17 06:22:07|29.69971", "sent": 126.00207529589534}
+{"status": "sent", "station": "P2", "seq": 126, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|126|2022-08-17 06:22:07|828.0", "sent": 126.00269028008915}
+{"status": "sent", "station": "P3", "seq": 126, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|126|2022-08-17 06:22:07|8612.0", "sent": 126.00301596801728}
+{"status": "accepted", "station": "P2", "seq": 126, "arrival": 126.34883322403766, "available": 126.35411709593609, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|126|2022-08-17 06:22:07|828.0"}
+{"status": "accepted", "station": "P3", "seq": 126, "arrival": 126.34966550394893, "available": 126.35449765599333, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|126|2022-08-17 06:22:07|8612.0"}
+{"status": "accepted", "station": "P1", "seq": 126, "arrival": 126.35070010391064, "available": 126.35466595203616, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|126|2022-08-17 06:22:07|29.69971"}
+{"status": "sent", "station": "P1", "seq": 127, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|127|2022-08-17 06:22:08|29.71496", "sent": 127.00177286402322}
+{"status": "sent", "station": "P2", "seq": 127, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|127|2022-08-17 06:22:08|828.0", "sent": 127.0023345919326}
+{"status": "sent", "station": "P3", "seq": 127, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|127|2022-08-17 06:22:08|8606.0", "sent": 127.00266264006495}
+{"status": "accepted", "station": "P2", "seq": 127, "arrival": 127.34070160798728, "available": 127.341751327971, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|127|2022-08-17 06:22:08|828.0"}
+{"status": "accepted", "station": "P1", "seq": 127, "arrival": 127.34137917589396, "available": 127.34222124796361, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|127|2022-08-17 06:22:08|29.71496"}
+{"status": "accepted", "station": "P3", "seq": 127, "arrival": 127.3429216959048, "available": 127.34942710399628, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|127|2022-08-17 06:22:08|8606.0"}
+{"status": "sent", "station": "P1", "seq": 128, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|128|2022-08-17 06:22:09|29.69971", "sent": 128.00197078404017}
+{"status": "sent", "station": "P2", "seq": 128, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|128|2022-08-17 06:22:09|828.0", "sent": 128.00259312801063}
+{"status": "sent", "station": "P3", "seq": 128, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|128|2022-08-17 06:22:09|8639.0", "sent": 128.00291615189053}
+{"status": "accepted", "station": "P2", "seq": 128, "arrival": 128.33276419201866, "available": 128.33928891993128, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|128|2022-08-17 06:22:09|828.0"}
+{"status": "accepted", "station": "P1", "seq": 128, "arrival": 128.3334496160969, "available": 128.33970920788124, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|128|2022-08-17 06:22:09|29.69971"}
+{"status": "accepted", "station": "P3", "seq": 128, "arrival": 128.3346492559649, "available": 128.33989668800496, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|128|2022-08-17 06:22:09|8639.0"}
+{"status": "sent", "station": "P1", "seq": 129, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|129|2022-08-17 06:22:10|29.71496", "sent": 129.00204344000667}
+{"status": "sent", "station": "P2", "seq": 129, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|129|2022-08-17 06:22:10|828.0", "sent": 129.00266696000472}
+{"status": "sent", "station": "P3", "seq": 129, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|129|2022-08-17 06:22:10|8661.0", "sent": 129.00298592005856}
+{"status": "accepted", "station": "P2", "seq": 129, "arrival": 129.35651383991353, "available": 129.36101592797786, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|129|2022-08-17 06:22:10|828.0"}
+{"status": "accepted", "station": "P3", "seq": 129, "arrival": 129.35733076790348, "available": 129.3615290399175, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|129|2022-08-17 06:22:10|8661.0"}
+{"status": "accepted", "station": "P1", "seq": 129, "arrival": 129.3582463839557, "available": 129.36172779207118, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|129|2022-08-17 06:22:10|29.71496"}
+{"status": "sent", "station": "P1", "seq": 130, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|130|2022-08-17 06:22:11|29.69971", "sent": 130.00193746387959}
+{"status": "sent", "station": "P2", "seq": 130, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|130|2022-08-17 06:22:11|828.0", "sent": 130.0024822000414}
+{"status": "sent", "station": "P3", "seq": 130, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|130|2022-08-17 06:22:11|8741.0", "sent": 130.00282892794348}
+{"status": "accepted", "station": "P2", "seq": 130, "arrival": 130.34832122409716, "available": 130.35301410406828, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|130|2022-08-17 06:22:11|828.0"}
+{"status": "accepted", "station": "P1", "seq": 130, "arrival": 130.3493431280367, "available": 130.353416783968, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|130|2022-08-17 06:22:11|29.69971"}
+{"status": "accepted", "station": "P3", "seq": 130, "arrival": 130.35029903193936, "available": 130.353603255935, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|130|2022-08-17 06:22:11|8741.0"}
+{"status": "sent", "station": "P1", "seq": 131, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|131|2022-08-17 06:22:12|29.71496", "sent": 131.00218448787928}
+{"status": "sent", "station": "P2", "seq": 131, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|131|2022-08-17 06:22:12|827.0", "sent": 131.00295279198326}
+{"status": "sent", "station": "P3", "seq": 131, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|131|2022-08-17 06:22:12|8780.0", "sent": 131.00334417587146}
+{"status": "accepted", "station": "P2", "seq": 131, "arrival": 131.34187012002803, "available": 131.34823949588463, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|131|2022-08-17 06:22:12|827.0"}
+{"status": "accepted", "station": "P1", "seq": 131, "arrival": 131.34255871200003, "available": 131.34894259204157, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|131|2022-08-17 06:22:12|29.71496"}
+{"status": "accepted", "station": "P3", "seq": 131, "arrival": 131.3429652559571, "available": 131.34919274388812, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|131|2022-08-17 06:22:12|8780.0"}
+{"status": "sent", "station": "P1", "seq": 132, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|132|2022-08-17 06:22:13|29.71496", "sent": 132.00221923994832}
+{"status": "sent", "station": "P2", "seq": 132, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|132|2022-08-17 06:22:13|827.0", "sent": 132.0029527200386}
+{"status": "sent", "station": "P3", "seq": 132, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|132|2022-08-17 06:22:13|8819.0", "sent": 132.00332843209617}
+{"status": "accepted", "station": "P2", "seq": 132, "arrival": 132.33297676802613, "available": 132.33429583208635, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|132|2022-08-17 06:22:13|827.0"}
+{"status": "accepted", "station": "P1", "seq": 132, "arrival": 132.33388483989984, "available": 132.33505086391233, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|132|2022-08-17 06:22:13|29.71496"}
+{"status": "accepted", "station": "P3", "seq": 132, "arrival": 132.3357574478723, "available": 132.34227588796057, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|132|2022-08-17 06:22:13|8819.0"}
+{"status": "sent", "station": "P1", "seq": 133, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|133|2022-08-17 06:22:14|29.71496", "sent": 133.0021242320072}
+{"status": "sent", "station": "P2", "seq": 133, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|133|2022-08-17 06:22:14|828.0", "sent": 133.00286908005364}
+{"status": "sent", "station": "P3", "seq": 133, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|133|2022-08-17 06:22:14|8969.0", "sent": 133.0032280960586}
+{"status": "sent", "station": "P1", "seq": 134, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|134|2022-08-17 06:22:15|29.73022", "sent": 134.00210580788553}
+{"status": "sent", "station": "P2", "seq": 134, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|134|2022-08-17 06:22:15|828.0", "sent": 134.00285793608055}
+{"status": "sent", "station": "P3", "seq": 134, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|134|2022-08-17 06:22:15|9092.0", "sent": 134.0032091520261}
+{"status": "accepted", "station": "P2", "seq": 133, "arrival": 134.215741208056, "available": 134.2170674400404, "late": true, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|133|2022-08-17 06:22:14|828.0"}
+{"status": "accepted", "station": "P1", "seq": 133, "arrival": 134.2163668880239, "available": 134.21771025587805, "late": true, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|133|2022-08-17 06:22:14|29.71496"}
+{"status": "accepted", "station": "P3", "seq": 133, "arrival": 134.22401693603024, "available": 134.22493918403052, "late": true, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|133|2022-08-17 06:22:14|8969.0"}
+{"status": "accepted", "station": "P2", "seq": 134, "arrival": 134.22754941601306, "available": 134.2321254638955, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|134|2022-08-17 06:22:15|828.0"}
+{"status": "accepted", "station": "P1", "seq": 134, "arrival": 134.2283844400663, "available": 134.23229559208266, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|134|2022-08-17 06:22:15|29.73022"}
+{"status": "accepted", "station": "P3", "seq": 134, "arrival": 134.2292677599471, "available": 134.23243271186948, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|134|2022-08-17 06:22:15|9092.0"}
+{"status": "sent", "station": "P1", "seq": 135, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|135|2022-08-17 06:22:16|29.73022", "sent": 135.00207127188332}
+{"status": "sent", "station": "P2", "seq": 135, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|135|2022-08-17 06:22:16|827.0", "sent": 135.00284375995398}
+{"status": "sent", "station": "P3", "seq": 135, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|135|2022-08-17 06:22:16|9141.0", "sent": 135.00326936808415}
+{"status": "accepted", "station": "P2", "seq": 135, "arrival": 135.34039960009977, "available": 135.34154884004965, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|135|2022-08-17 06:22:16|827.0"}
+{"status": "accepted", "station": "P1", "seq": 135, "arrival": 135.34092375193723, "available": 135.34219436789863, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|135|2022-08-17 06:22:16|29.73022"}
+{"status": "accepted", "station": "P3", "seq": 135, "arrival": 135.34295007190667, "available": 135.34952869592234, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|135|2022-08-17 06:22:16|9141.0"}
+{"status": "sent", "station": "P1", "seq": 136, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|136|2022-08-17 06:22:17|29.73022", "sent": 136.0019978720229}
+{"status": "sent", "station": "P2", "seq": 136, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|136|2022-08-17 06:22:17|827.0", "sent": 136.00268433592282}
+{"status": "sent", "station": "P3", "seq": 136, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|136|2022-08-17 06:22:17|9189.0", "sent": 136.00304043199867}
+{"status": "accepted", "station": "P2", "seq": 136, "arrival": 136.33232132787816, "available": 136.33451774390414, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|136|2022-08-17 06:22:17|827.0"}
+{"status": "accepted", "station": "P1", "seq": 136, "arrival": 136.33289161603898, "available": 136.33519027987495, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|136|2022-08-17 06:22:17|29.73022"}
+{"status": "accepted", "station": "P3", "seq": 136, "arrival": 136.33374368795194, "available": 136.33547803992406, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|136|2022-08-17 06:22:17|9189.0"}
+{"status": "sent", "station": "P1", "seq": 137, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|137|2022-08-17 06:22:18|29.73022", "sent": 137.00214116787538}
+{"status": "sent", "station": "P2", "seq": 137, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|137|2022-08-17 06:22:18|829.0", "sent": 137.00296564004384}
+{"status": "sent", "station": "P3", "seq": 137, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|137|2022-08-17 06:22:18|9228.0", "sent": 137.0034230640158}
+{"status": "accepted", "station": "P2", "seq": 137, "arrival": 137.35658753593452, "available": 137.36219867202453, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|137|2022-08-17 06:22:18|829.0"}
+{"status": "accepted", "station": "P1", "seq": 137, "arrival": 137.35724680800922, "available": 137.3627406079322, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|137|2022-08-17 06:22:18|29.73022"}
+{"status": "accepted", "station": "P3", "seq": 137, "arrival": 137.35794356791303, "available": 137.362962303916, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|137|2022-08-17 06:22:18|9228.0"}
+{"status": "sent", "station": "P1", "seq": 138, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|138|2022-08-17 06:22:19|29.73022", "sent": 138.0018032079097}
+{"status": "sent", "station": "P2", "seq": 138, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|138|2022-08-17 06:22:19|829.0", "sent": 138.00236343988217}
+{"status": "sent", "station": "P3", "seq": 138, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|138|2022-08-17 06:22:19|9318.0", "sent": 138.0027103840839}
+{"status": "accepted", "station": "P2", "seq": 138, "arrival": 138.3479402558878, "available": 138.35304134408943, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|138|2022-08-17 06:22:19|829.0"}
+{"status": "accepted", "station": "P1", "seq": 138, "arrival": 138.34876123187132, "available": 138.35350441606715, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|138|2022-08-17 06:22:19|29.73022"}
+{"status": "accepted", "station": "P3", "seq": 138, "arrival": 138.34969639987685, "available": 138.35372144007124, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|138|2022-08-17 06:22:19|9318.0"}
+{"status": "sent", "station": "P1", "seq": 139, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|139|2022-08-17 06:22:20|29.71496", "sent": 139.00223287194967}
+{"status": "sent", "station": "P2", "seq": 139, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|139|2022-08-17 06:22:20|829.0", "sent": 139.00292641599663}
+{"status": "sent", "station": "P3", "seq": 139, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|139|2022-08-17 06:22:20|9407.0", "sent": 139.003293935908}
+{"status": "accepted", "station": "P2", "seq": 139, "arrival": 139.34052372793667, "available": 139.3410522879567, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|139|2022-08-17 06:22:20|829.0"}
+{"status": "accepted", "station": "P1", "seq": 139, "arrival": 139.34215456806123, "available": 139.34869719995186, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|139|2022-08-17 06:22:20|29.71496"}
+{"status": "accepted", "station": "P3", "seq": 139, "arrival": 139.34331526397727, "available": 139.34898404800333, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|139|2022-08-17 06:22:20|9407.0"}
+{"status": "sent", "station": "P1", "seq": 140, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|140|2022-08-17 06:22:21|29.73022", "sent": 140.00207176804543}
+{"status": "sent", "station": "P2", "seq": 140, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|140|2022-08-17 06:22:21|829.0", "sent": 140.00278924009763}
+{"status": "sent", "station": "P3", "seq": 140, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|140|2022-08-17 06:22:21|9424.0", "sent": 140.00316121592186}
+{"status": "accepted", "station": "P2", "seq": 140, "arrival": 140.33206028002314, "available": 140.33352110395208, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|140|2022-08-17 06:22:21|829.0"}
+{"status": "accepted", "station": "P3", "seq": 140, "arrival": 140.33281464804895, "available": 140.33407112793066, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|140|2022-08-17 06:22:21|9424.0"}
+{"status": "accepted", "station": "P1", "seq": 140, "arrival": 140.33474245597608, "available": 140.34123328793794, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|140|2022-08-17 06:22:21|29.73022"}
+{"status": "sent", "station": "P1", "seq": 141, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|141|2022-08-17 06:22:22|29.74548", "sent": 141.00202025589533}
+{"status": "sent", "station": "P2", "seq": 141, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|141|2022-08-17 06:22:22|829.0", "sent": 141.00258347997442}
+{"status": "sent", "station": "P3", "seq": 141, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|141|2022-08-17 06:22:22|9537.0", "sent": 141.00292563205585}
+{"status": "accepted", "station": "P2", "seq": 141, "arrival": 141.35598313598894, "available": 141.3599165279884, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|141|2022-08-17 06:22:22|829.0"}
+{"status": "accepted", "station": "P3", "seq": 141, "arrival": 141.35698457597755, "available": 141.3603898799047, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|141|2022-08-17 06:22:22|9537.0"}
+{"status": "accepted", "station": "P1", "seq": 141, "arrival": 141.3579487518873, "available": 141.3605759839993, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|141|2022-08-17 06:22:22|29.74548"}
+{"status": "sent", "station": "P1", "seq": 142, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|142|2022-08-17 06:22:23|29.73022", "sent": 142.00205341586843}
+{"status": "sent", "station": "P2", "seq": 142, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|142|2022-08-17 06:22:23|828.0", "sent": 142.00273273605853}
+{"status": "sent", "station": "P3", "seq": 142, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|142|2022-08-17 06:22:23|9628.0", "sent": 142.0030873999931}
+{"status": "accepted", "station": "P2", "seq": 142, "arrival": 142.3477751999162, "available": 142.35416242387146, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|142|2022-08-17 06:22:23|828.0"}
+{"status": "accepted", "station": "P1", "seq": 142, "arrival": 142.3486082640011, "available": 142.35458312788978, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|142|2022-08-17 06:22:23|29.73022"}
+{"status": "accepted", "station": "P3", "seq": 142, "arrival": 142.34956698399037, "available": 142.35478174407035, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|142|2022-08-17 06:22:23|9628.0"}
+{"status": "sent", "station": "P1", "seq": 143, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|143|2022-08-17 06:22:24|29.74548", "sent": 143.00184877589345}
+{"status": "sent", "station": "P2", "seq": 143, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|143|2022-08-17 06:22:24|829.0", "sent": 143.00245097605512}
+{"status": "sent", "station": "P3", "seq": 143, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|143|2022-08-17 06:22:24|9692.0", "sent": 143.00279512791894}
+{"status": "accepted", "station": "P2", "seq": 143, "arrival": 143.3398584399838, "available": 143.34612250397913, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|143|2022-08-17 06:22:24|829.0"}
+{"status": "accepted", "station": "P3", "seq": 143, "arrival": 143.34067559987307, "available": 143.3465365038719, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|143|2022-08-17 06:22:24|9692.0"}
+{"status": "accepted", "station": "P1", "seq": 143, "arrival": 143.34157135197893, "available": 143.3467206559144, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|143|2022-08-17 06:22:24|29.74548"}
+{"status": "sent", "station": "P1", "seq": 144, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|144|2022-08-17 06:22:25|29.74548", "sent": 144.0019718320109}
+{"status": "sent", "station": "P2", "seq": 144, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|144|2022-08-17 06:22:25|828.0", "sent": 144.00254820799455}
+{"status": "sent", "station": "P3", "seq": 144, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|144|2022-08-17 06:22:25|9790.0", "sent": 144.00289752008393}
+{"status": "accepted", "station": "P2", "seq": 144, "arrival": 144.33125704806298, "available": 144.3322918000631, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|144|2022-08-17 06:22:25|828.0"}
+{"status": "sent", "station": "P1", "seq": 145, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|145|2022-08-17 06:22:26|29.74548", "sent": 145.00210469588637}
+{"status": "sent", "station": "P2", "seq": 145, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|145|2022-08-17 06:22:26|829.0", "sent": 145.0026831838768}
+{"status": "sent", "station": "P3", "seq": 145, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|145|2022-08-17 06:22:26|9804.0", "sent": 145.00301741599105}
+{"status": "accepted", "station": "P1", "seq": 144, "arrival": 144.52385618397966, "available": 145.00337958405726, "late": true, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|144|2022-08-17 06:22:25|29.74548"}
+{"status": "accepted", "station": "P3", "seq": 144, "arrival": 144.75226267194375, "available": 145.0037303760182, "late": true, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|144|2022-08-17 06:22:25|9790.0"}
+{"status": "accepted", "station": "P2", "seq": 145, "arrival": 145.35611978406087, "available": 145.3565053679049, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|145|2022-08-17 06:22:26|829.0"}
+{"status": "sent", "station": "P1", "seq": 146, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|146|2022-08-17 06:22:27|29.74548", "sent": 146.00187580799684}
+{"status": "sent", "station": "P2", "seq": 146, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|146|2022-08-17 06:22:27|829.0", "sent": 146.002413128037}
+{"status": "sent", "station": "P3", "seq": 146, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|146|2022-08-17 06:22:27|9916.0", "sent": 146.0027692320291}
+{"status": "accepted", "station": "P1", "seq": 145, "arrival": 145.67954655201174, "available": 146.00310353608802, "late": true, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|145|2022-08-17 06:22:26|29.74548"}
+{"status": "accepted", "station": "P3", "seq": 145, "arrival": 145.6797636160627, "available": 146.0034677919466, "late": true, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|145|2022-08-17 06:22:26|9804.0"}
+{"status": "accepted", "station": "P2", "seq": 146, "arrival": 146.3480560958851, "available": 146.35427726409398, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|146|2022-08-17 06:22:27|829.0"}
+{"status": "accepted", "station": "P3", "seq": 146, "arrival": 146.34866860788316, "available": 146.3544954720419, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|146|2022-08-17 06:22:27|9916.0"}
+{"status": "accepted", "station": "P1", "seq": 146, "arrival": 146.34914552001283, "available": 146.35463099204935, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|146|2022-08-17 06:22:27|29.74548"}
+{"status": "sent", "station": "P1", "seq": 147, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|147|2022-08-17 06:22:28|29.76074", "sent": 147.00209980807267}
+{"status": "sent", "station": "P2", "seq": 147, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|147|2022-08-17 06:22:28|828.0", "sent": 147.0026626959443}
+{"status": "sent", "station": "P3", "seq": 147, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|147|2022-08-17 06:22:28|9944.0", "sent": 147.00300963199697}
+{"status": "accepted", "station": "P2", "seq": 147, "arrival": 147.33971430407837, "available": 147.34146342403255, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|147|2022-08-17 06:22:28|828.0"}
+{"status": "accepted", "station": "P3", "seq": 147, "arrival": 147.3406506399624, "available": 147.34185828804038, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|147|2022-08-17 06:22:28|9944.0"}
+{"status": "accepted", "station": "P1", "seq": 147, "arrival": 147.34254704788327, "available": 147.3490007040091, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|147|2022-08-17 06:22:28|29.76074"}
+{"status": "sent", "station": "P1", "seq": 148, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|148|2022-08-17 06:22:29|29.76074", "sent": 148.0021147839725}
+{"status": "sent", "station": "P2", "seq": 148, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|148|2022-08-17 06:22:29|829.0", "sent": 148.0029060880188}
+{"status": "sent", "station": "P3", "seq": 148, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|148|2022-08-17 06:22:29|10059.0", "sent": 148.0032750959508}
+{"status": "accepted", "station": "P2", "seq": 148, "arrival": 148.33230481599458, "available": 148.33393023209646, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|148|2022-08-17 06:22:29|829.0"}
+{"status": "accepted", "station": "P1", "seq": 148, "arrival": 148.33298251987435, "available": 148.3345519839786, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|148|2022-08-17 06:22:29|29.76074"}
+{"status": "accepted", "station": "P3", "seq": 148, "arrival": 148.3335109280888, "available": 148.3347841759678, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|148|2022-08-17 06:22:29|10059.0"}
+{"status": "sent", "station": "P1", "seq": 149, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|149|2022-08-17 06:22:30|29.77599", "sent": 149.00201172800735}
+{"status": "sent", "station": "P2", "seq": 149, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|149|2022-08-17 06:22:30|830.0", "sent": 149.00263416790403}
+{"status": "sent", "station": "P3", "seq": 149, "packet": "ee05da3d03f04fb5a33ba3c2f2bde741|149|2022-08-17 06:22:30|10063.0", "sent": 149.00299912807532}
+{"status": "accepted", "station": "P2", "seq": 149, "arrival": 149.35711733601056, "available": 149.36126628005877, "late": false, "packet": "ab2927|ee05da3d03f04fb5a33ba3c2f2bde741|149|2022-08-17 06:22:30|830.0"}
+{"status": "accepted", "station": "P1", "seq": 149, "arrival": 149.35780073609203, "available": 149.3619037119206, "late": false, "packet": "ab274b|ee05da3d03f04fb5a33ba3c2f2bde741|149|2022-08-17 06:22:30|29.77599"}
+{"status": "accepted", "station": "P3", "seq": 149, "arrival": 149.35829499992542, "available": 149.3621527920477, "late": false, "packet": "ab2999|ee05da3d03f04fb5a33ba3c2f2bde741|149|2022-08-17 06:22:30|10063.0"}

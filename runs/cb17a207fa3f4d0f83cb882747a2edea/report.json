@@ -1,0 +1,81 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [
+        {
+          "start": "2022-08-17 15:13:01",
+          "end": "2022-08-17 15:22:00",
+          "delay_s": 123.76425900032336,
+          "no_attack": 438,
+          "insufficient": 89
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 540,
+      "unjustified_no_attack": 438,
+      "insufficient": 101,
+      "mae": [
+        0.06618544243982588,
+        2.462125329199035,
+        53.939281127690805
+      ]
+    },
+    "persistence": {
+      "windows": [
+        {
+          "start": "2022-08-17 15:13:01",
+          "end": "2022-08-17 15:22:00",
+          "delay_s": 125.76353775033203,
+          "no_attack": 442,
+          "insufficient": 89
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 540,
+      "unjustified_no_attack": 442,
+      "insufficient": 101,
+      "mae": [
+        0.009906492248061996,
+        0.6986817325800376,
+        30.455968688845402
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9188741721854304,
+      "joint_satisfaction": 0.9188741721854304,
+      "observability": 1.0,
+      "eligible_samples": 604,
+      "observable_samples": 604
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9337748344370861,
+      "joint_satisfaction": 0.9337748344370861,
+      "observability": 1.0,
+      "eligible_samples": 604,
+      "observable_samples": 604
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 0.9983443708609272,
+      "freshness_satisfaction": 0.9139072847682119,
+      "joint_satisfaction": 0.9139072847682119,
+      "observability": 1.0,
+      "eligible_samples": 604,
+      "observable_samples": 604
+    }
+  },
+  "packets": {
+    "accepted": 1812,
+    "late": 146
+  }
+}

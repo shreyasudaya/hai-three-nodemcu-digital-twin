@@ -1,0 +1,20 @@
+user pc
+topic write hai/in/+
+topic read hai/rx/+
+
+user gateway
+topic read hai/in/+
+topic read hai/out/+
+topic write hai/rx/+
+
+user P1
+topic read hai/in/P1
+topic write hai/out/P1
+
+user P2
+topic read hai/in/P2
+topic write hai/out/P2
+
+user P3
+topic read hai/in/P3
+topic write hai/out/P3

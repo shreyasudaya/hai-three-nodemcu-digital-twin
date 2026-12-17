@@ -1,0 +1,82 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [
+        {
+          "start": "2022-08-13 05:40:08",
+          "end": "2022-08-13 05:50:35",
+          "delay_s": 100.76410972500162,
+          "no_attack": 496,
+          "insufficient": 126
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 628,
+      "unjustified_no_attack": 496,
+      "insufficient": 136,
+      "mae": [
+        0.07859871418814826,
+        2.2483850456066494,
+        46.47234536589478
+      ]
+    },
+    "persistence": {
+      "windows": [
+        {
+          "start": "2022-08-13 05:40:08",
+          "end": "2022-08-13 05:50:35",
+          "delay_s": 92.77037462482986,
+          "no_attack": 499,
+          "insufficient": 126
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 628,
+      "unjustified_no_attack": 499,
+      "insufficient": 136,
+      "mae": [
+        0.009470465517241343,
+        0.842832469775475,
+        31.350719424460433
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.8858381502890174,
+      "joint_satisfaction": 0.8858381502890174,
+      "observability": 1.0,
+      "eligible_samples": 692,
+      "observable_samples": 692
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.884393063583815,
+      "joint_satisfaction": 0.884393063583815,
+      "observability": 1.0,
+      "eligible_samples": 692,
+      "observable_samples": 692
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 0.9508670520231214,
+      "freshness_satisfaction": 0.865606936416185,
+      "joint_satisfaction": 0.865606936416185,
+      "observability": 1.0,
+      "eligible_samples": 692,
+      "observable_samples": 692
+    }
+  },
+  "packets": {
+    "accepted": 1959,
+    "late": 135,
+    "missing": 117
+  }
+}

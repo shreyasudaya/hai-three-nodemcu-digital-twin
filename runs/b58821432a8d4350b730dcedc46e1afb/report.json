@@ -1,0 +1,65 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [],
+      "missed": 0,
+      "false_alarm_samples": 8,
+      "clean_samples": 500,
+      "attack_samples": 0,
+      "unjustified_no_attack": 0,
+      "insufficient": 14,
+      "mae": [
+        0.09970488633771961,
+        2.326410740981867,
+        41.2959888599537
+      ]
+    },
+    "persistence": {
+      "windows": [],
+      "missed": 0,
+      "false_alarm_samples": 6,
+      "clean_samples": 500,
+      "attack_samples": 0,
+      "unjustified_no_attack": 0,
+      "insufficient": 14,
+      "mae": [
+        0.009639609053497747,
+        0.7777777777777778,
+        32.650205761316876
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.994,
+      "joint_satisfaction": 0.994,
+      "observability": 1.0,
+      "eligible_samples": 500,
+      "observable_samples": 500
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.994,
+      "joint_satisfaction": 0.994,
+      "observability": 1.0,
+      "eligible_samples": 500,
+      "observable_samples": 500
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.994,
+      "joint_satisfaction": 0.994,
+      "observability": 1.0,
+      "eligible_samples": 500,
+      "observable_samples": 500
+    }
+  },
+  "packets": {
+    "accepted": 1500,
+    "late": 9
+  }
+}

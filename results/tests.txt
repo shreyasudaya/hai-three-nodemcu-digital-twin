@@ -1,0 +1,18 @@
+test_dataset (test_setup.Study.test_dataset) ... ok
+test_label_boundaries (test_setup.Study.test_label_boundaries) ... ok
+test_leakage_and_reproduction (test_setup.Study.test_leakage_and_reproduction) ... /tmp/tmp0csp_pe_/4e9f551457154fb983387f9915a4b357 {'accepted': 60}
+/tmp/tmp0csp_pe_/a3b95ff801804925ae178fa2801c4e1d {'accepted': 60}
+/tmp/tmp0csp_pe_/4b7c4dfe5e7f4ec4aad30cd7a262d5d5 {'accepted': 40, 'missing': 20}
+/tmp/tmp0csp_pe_/8fad219e628b4dc095eff77c85423929 {'accepted': 60, 'late': 20}
+/tmp/tmp0csp_pe_/4fa7cd7d543c4238bf8c9ae8db4aad95 {'accepted': 50, 'late': 10, 'out_of_order': 10}
+/tmp/tmp0csp_pe_/9fe5c434cc064338a061b2071631aae7 {'accepted': 60, 'duplicate': 60}
+ok
+test_model_boundary (test_setup.Study.test_model_boundary) ... ok
+test_newest_only (test_setup.Study.test_newest_only) ... ok
+test_pi_log (test_setup.Study.test_pi_log) ... ok
+test_wire (test_setup.Study.test_wire) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.039s
+
+OK

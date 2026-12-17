@@ -1,0 +1,13 @@
+  words = re.split('\s+', line)
+. Variables and constants in RAM (global, static), used 30916 / 80192 bytes (38%)
+║   SEGMENT  BYTES    DESCRIPTION
+╠══ DATA     1496     initialized variables
+╠══ RODATA   988      constants       
+╚══ BSS      28432    zeroed variables
+. Instruction RAM (IRAM_ATTR, ICACHE_RAM_ATTR), used 59747 / 65536 bytes (91%)
+║   SEGMENT  BYTES    DESCRIPTION
+╠══ ICACHE   32768    reserved space for flash instruction cache
+╚══ IRAM     26979    code in IRAM    
+. Code in flash (default, ICACHE_FLASH_ATTR), used 249400 / 1048576 bytes (23%)
+║   SEGMENT  BYTES    DESCRIPTION
+╚══ IROM     249400   code in flash   

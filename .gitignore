@@ -1,0 +1,29 @@
+# Local datasets, model files, tools, and Python environments
+.data/
+.model/
+.tools/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Machine-specific credentials, identities, and state
+*.local
+.env
+secrets.h
+*.sqlite*
+*.db
+*.pem
+*.key
+id_*
+.lab/
+
+# Generated firmware and distribution archives
+*.bin
+*.elf
+*.hex
+*.zip
+*.tar.gz
+
+# Temporary operating-system files
+.DS_Store
+*~

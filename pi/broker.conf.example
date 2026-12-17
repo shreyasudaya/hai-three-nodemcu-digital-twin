@@ -1,0 +1,4 @@
+listener 1883 0.0.0.0
+allow_anonymous false
+password_file /home/REPLACE_PI_USERNAME/hai-gateway/passwd
+acl_file /home/REPLACE_PI_USERNAME/hai-gateway/hai.acl

@@ -1,0 +1,81 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [
+        {
+          "start": "2022-08-12 18:32:17",
+          "end": "2022-08-12 18:34:53",
+          "delay_s": 17.654243672033772,
+          "no_attack": 150,
+          "insufficient": 3
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 157,
+      "unjustified_no_attack": 150,
+      "insufficient": 13,
+      "mae": [
+        0.07392154887566191,
+        2.3534189616664176,
+        46.08734600360577
+      ]
+    },
+    "persistence": {
+      "windows": [
+        {
+          "start": "2022-08-12 18:32:17",
+          "end": "2022-08-12 18:34:53",
+          "delay_s": 17.654243672033772,
+          "no_attack": 152,
+          "insufficient": 3
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 157,
+      "unjustified_no_attack": 152,
+      "insufficient": 13,
+      "mae": [
+        0.010418076923077212,
+        0.69377990430622,
+        31.91346153846154
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9818181818181818,
+      "joint_satisfaction": 0.9818181818181818,
+      "observability": 0.995475113122172,
+      "eligible_samples": 221,
+      "observable_samples": 220
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9909502262443439,
+      "joint_satisfaction": 0.9909502262443439,
+      "observability": 1.0,
+      "eligible_samples": 221,
+      "observable_samples": 221
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9818181818181818,
+      "joint_satisfaction": 0.9818181818181818,
+      "observability": 0.995475113122172,
+      "eligible_samples": 221,
+      "observable_samples": 220
+    }
+  },
+  "packets": {
+    "accepted": 663,
+    "late": 12
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [
+        {
+          "start": "2022-08-18 16:20:20",
+          "end": "2022-08-18 16:23:51",
+          "delay_s": null,
+          "no_attack": 212,
+          "insufficient": 0
+        }
+      ],
+      "missed": 1,
+      "false_alarm_samples": 3,
+      "clean_samples": 64,
+      "attack_samples": 212,
+      "unjustified_no_attack": 212,
+      "insufficient": 8,
+      "mae": [
+        0.09703061055880868,
+        2.667726431319963,
+        52.10163537779851
+      ]
+    },
+    "persistence": {
+      "windows": [
+        {
+          "start": "2022-08-18 16:20:20",
+          "end": "2022-08-18 16:23:51",
+          "delay_s": null,
+          "no_attack": 212,
+          "insufficient": 0
+        }
+      ],
+      "missed": 1,
+      "false_alarm_samples": 1,
+      "clean_samples": 64,
+      "attack_samples": 212,
+      "unjustified_no_attack": 212,
+      "insufficient": 8,
+      "mae": [
+        0.011045671641791094,
+        1.5186567164179106,
+        30.44776119402985
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 1.0,
+      "joint_satisfaction": 1.0,
+      "observability": 1.0,
+      "eligible_samples": 276,
+      "observable_samples": 276
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 1.0,
+      "joint_satisfaction": 1.0,
+      "observability": 1.0,
+      "eligible_samples": 276,
+      "observable_samples": 276
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 1.0,
+      "joint_satisfaction": 1.0,
+      "observability": 1.0,
+      "eligible_samples": 276,
+      "observable_samples": 276
+    }
+  },
+  "packets": {
+    "accepted": 828
+  }
+}

@@ -1,0 +1,1176 @@
+{"status": "sent", "station": "P1", "seq": 0, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|0|2022-08-18 13:46:59|32.21741", "sent": 0}
+{"status": "sent", "station": "P2", "seq": 0, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|0|2022-08-18 13:46:59|917.0", "sent": 0}
+{"status": "sent", "station": "P3", "seq": 0, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|0|2022-08-18 13:46:59|9621.0", "sent": 0}
+{"status": "accepted", "station": "P1", "seq": 0, "arrival": 0.05, "available": 0.060000000000000005, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|0|2022-08-18 13:46:59|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 0, "arrival": 0.05, "available": 0.060000000000000005, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|0|2022-08-18 13:46:59|917.0"}
+{"status": "accepted", "station": "P3", "seq": 0, "arrival": 0.05, "available": 0.060000000000000005, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|0|2022-08-18 13:46:59|9621.0"}
+{"status": "sent", "station": "P1", "seq": 1, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|1|2022-08-18 13:47:00|32.23266", "sent": 1}
+{"status": "sent", "station": "P2", "seq": 1, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|1|2022-08-18 13:47:00|919.0", "sent": 1}
+{"status": "sent", "station": "P3", "seq": 1, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|1|2022-08-18 13:47:00|9614.0", "sent": 1}
+{"status": "accepted", "station": "P1", "seq": 1, "arrival": 1.05, "available": 1.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|1|2022-08-18 13:47:00|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 1, "arrival": 1.05, "available": 1.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|1|2022-08-18 13:47:00|919.0"}
+{"status": "accepted", "station": "P3", "seq": 1, "arrival": 1.05, "available": 1.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|1|2022-08-18 13:47:00|9614.0"}
+{"status": "sent", "station": "P1", "seq": 2, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|2|2022-08-18 13:47:01|32.21741", "sent": 2}
+{"status": "sent", "station": "P2", "seq": 2, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|2|2022-08-18 13:47:01|918.0", "sent": 2}
+{"status": "sent", "station": "P3", "seq": 2, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|2|2022-08-18 13:47:01|9604.0", "sent": 2}
+{"status": "accepted", "station": "P1", "seq": 2, "arrival": 2.05, "available": 2.0599999999999996, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|2|2022-08-18 13:47:01|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 2, "arrival": 2.05, "available": 2.0599999999999996, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|2|2022-08-18 13:47:01|918.0"}
+{"status": "accepted", "station": "P3", "seq": 2, "arrival": 2.05, "available": 2.0599999999999996, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|2|2022-08-18 13:47:01|9604.0"}
+{"status": "sent", "station": "P1", "seq": 3, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|3|2022-08-18 13:47:02|32.21741", "sent": 3}
+{"status": "sent", "station": "P2", "seq": 3, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|3|2022-08-18 13:47:02|918.0", "sent": 3}
+{"status": "sent", "station": "P3", "seq": 3, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|3|2022-08-18 13:47:02|9595.0", "sent": 3}
+{"status": "accepted", "station": "P1", "seq": 3, "arrival": 3.05, "available": 3.0599999999999996, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|3|2022-08-18 13:47:02|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 3, "arrival": 3.05, "available": 3.0599999999999996, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|3|2022-08-18 13:47:02|918.0"}
+{"status": "accepted", "station": "P3", "seq": 3, "arrival": 3.05, "available": 3.0599999999999996, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|3|2022-08-18 13:47:02|9595.0"}
+{"status": "sent", "station": "P1", "seq": 4, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|4|2022-08-18 13:47:03|32.23266", "sent": 4}
+{"status": "sent", "station": "P2", "seq": 4, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|4|2022-08-18 13:47:03|917.0", "sent": 4}
+{"status": "sent", "station": "P3", "seq": 4, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|4|2022-08-18 13:47:03|9587.0", "sent": 4}
+{"status": "accepted", "station": "P1", "seq": 4, "arrival": 4.05, "available": 4.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|4|2022-08-18 13:47:03|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 4, "arrival": 4.05, "available": 4.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|4|2022-08-18 13:47:03|917.0"}
+{"status": "accepted", "station": "P3", "seq": 4, "arrival": 4.05, "available": 4.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|4|2022-08-18 13:47:03|9587.0"}
+{"status": "sent", "station": "P1", "seq": 5, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|5|2022-08-18 13:47:04|32.21741", "sent": 5}
+{"status": "sent", "station": "P2", "seq": 5, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|5|2022-08-18 13:47:04|917.0", "sent": 5}
+{"status": "sent", "station": "P3", "seq": 5, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|5|2022-08-18 13:47:04|9578.0", "sent": 5}
+{"status": "accepted", "station": "P1", "seq": 5, "arrival": 5.05, "available": 5.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|5|2022-08-18 13:47:04|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 5, "arrival": 5.05, "available": 5.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|5|2022-08-18 13:47:04|917.0"}
+{"status": "accepted", "station": "P3", "seq": 5, "arrival": 5.05, "available": 5.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|5|2022-08-18 13:47:04|9578.0"}
+{"status": "sent", "station": "P1", "seq": 6, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|6|2022-08-18 13:47:05|32.21741", "sent": 6}
+{"status": "sent", "station": "P2", "seq": 6, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|6|2022-08-18 13:47:05|918.0", "sent": 6}
+{"status": "sent", "station": "P3", "seq": 6, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|6|2022-08-18 13:47:05|9567.0", "sent": 6}
+{"status": "accepted", "station": "P1", "seq": 6, "arrival": 6.05, "available": 6.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|6|2022-08-18 13:47:05|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 6, "arrival": 6.05, "available": 6.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|6|2022-08-18 13:47:05|918.0"}
+{"status": "accepted", "station": "P3", "seq": 6, "arrival": 6.05, "available": 6.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|6|2022-08-18 13:47:05|9567.0"}
+{"status": "sent", "station": "P1", "seq": 7, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|7|2022-08-18 13:47:06|32.23266", "sent": 7}
+{"status": "sent", "station": "P2", "seq": 7, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|7|2022-08-18 13:47:06|917.0", "sent": 7}
+{"status": "sent", "station": "P3", "seq": 7, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|7|2022-08-18 13:47:06|9560.0", "sent": 7}
+{"status": "accepted", "station": "P1", "seq": 7, "arrival": 7.05, "available": 7.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|7|2022-08-18 13:47:06|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 7, "arrival": 7.05, "available": 7.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|7|2022-08-18 13:47:06|917.0"}
+{"status": "accepted", "station": "P3", "seq": 7, "arrival": 7.05, "available": 7.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|7|2022-08-18 13:47:06|9560.0"}
+{"status": "sent", "station": "P1", "seq": 8, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|8|2022-08-18 13:47:07|32.21741", "sent": 8}
+{"status": "sent", "station": "P2", "seq": 8, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|8|2022-08-18 13:47:07|917.0", "sent": 8}
+{"status": "sent", "station": "P3", "seq": 8, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|8|2022-08-18 13:47:07|9541.0", "sent": 8}
+{"status": "accepted", "station": "P1", "seq": 8, "arrival": 8.05, "available": 8.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|8|2022-08-18 13:47:07|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 8, "arrival": 8.05, "available": 8.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|8|2022-08-18 13:47:07|917.0"}
+{"status": "accepted", "station": "P3", "seq": 8, "arrival": 8.05, "available": 8.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|8|2022-08-18 13:47:07|9541.0"}
+{"status": "sent", "station": "P1", "seq": 9, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|9|2022-08-18 13:47:08|32.23266", "sent": 9}
+{"status": "sent", "station": "P2", "seq": 9, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|9|2022-08-18 13:47:08|917.0", "sent": 9}
+{"status": "sent", "station": "P3", "seq": 9, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|9|2022-08-18 13:47:08|9540.0", "sent": 9}
+{"status": "accepted", "station": "P1", "seq": 9, "arrival": 9.05, "available": 9.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|9|2022-08-18 13:47:08|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 9, "arrival": 9.05, "available": 9.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|9|2022-08-18 13:47:08|917.0"}
+{"status": "accepted", "station": "P3", "seq": 9, "arrival": 9.05, "available": 9.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|9|2022-08-18 13:47:08|9540.0"}
+{"status": "sent", "station": "P1", "seq": 10, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|10|2022-08-18 13:47:09|32.21741", "sent": 10}
+{"status": "sent", "station": "P2", "seq": 10, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|10|2022-08-18 13:47:09|917.0", "sent": 10}
+{"status": "sent", "station": "P3", "seq": 10, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|10|2022-08-18 13:47:09|9531.0", "sent": 10}
+{"status": "accepted", "station": "P1", "seq": 10, "arrival": 10.05, "available": 10.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|10|2022-08-18 13:47:09|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 10, "arrival": 10.05, "available": 10.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|10|2022-08-18 13:47:09|917.0"}
+{"status": "accepted", "station": "P3", "seq": 10, "arrival": 10.05, "available": 10.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|10|2022-08-18 13:47:09|9531.0"}
+{"status": "sent", "station": "P1", "seq": 11, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|11|2022-08-18 13:47:10|32.23266", "sent": 11}
+{"status": "sent", "station": "P2", "seq": 11, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|11|2022-08-18 13:47:10|917.0", "sent": 11}
+{"status": "sent", "station": "P3", "seq": 11, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|11|2022-08-18 13:47:10|9513.0", "sent": 11}
+{"status": "accepted", "station": "P1", "seq": 11, "arrival": 11.05, "available": 11.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|11|2022-08-18 13:47:10|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 11, "arrival": 11.05, "available": 11.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|11|2022-08-18 13:47:10|917.0"}
+{"status": "accepted", "station": "P3", "seq": 11, "arrival": 11.05, "available": 11.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|11|2022-08-18 13:47:10|9513.0"}
+{"status": "sent", "station": "P1", "seq": 12, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|12|2022-08-18 13:47:11|32.21741", "sent": 12}
+{"status": "sent", "station": "P2", "seq": 12, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|12|2022-08-18 13:47:11|917.0", "sent": 12}
+{"status": "sent", "station": "P3", "seq": 12, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|12|2022-08-18 13:47:11|9504.0", "sent": 12}
+{"status": "accepted", "station": "P1", "seq": 12, "arrival": 12.05, "available": 12.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|12|2022-08-18 13:47:11|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 12, "arrival": 12.05, "available": 12.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|12|2022-08-18 13:47:11|917.0"}
+{"status": "accepted", "station": "P3", "seq": 12, "arrival": 12.05, "available": 12.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|12|2022-08-18 13:47:11|9504.0"}
+{"status": "sent", "station": "P1", "seq": 13, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|13|2022-08-18 13:47:12|32.23266", "sent": 13}
+{"status": "sent", "station": "P2", "seq": 13, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|13|2022-08-18 13:47:12|917.0", "sent": 13}
+{"status": "sent", "station": "P3", "seq": 13, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|13|2022-08-18 13:47:12|9496.0", "sent": 13}
+{"status": "accepted", "station": "P1", "seq": 13, "arrival": 13.05, "available": 13.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|13|2022-08-18 13:47:12|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 13, "arrival": 13.05, "available": 13.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|13|2022-08-18 13:47:12|917.0"}
+{"status": "accepted", "station": "P3", "seq": 13, "arrival": 13.05, "available": 13.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|13|2022-08-18 13:47:12|9496.0"}
+{"status": "sent", "station": "P1", "seq": 14, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|14|2022-08-18 13:47:13|32.21741", "sent": 14}
+{"status": "sent", "station": "P2", "seq": 14, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|14|2022-08-18 13:47:13|917.0", "sent": 14}
+{"status": "sent", "station": "P3", "seq": 14, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|14|2022-08-18 13:47:13|9496.0", "sent": 14}
+{"status": "accepted", "station": "P1", "seq": 14, "arrival": 14.05, "available": 14.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|14|2022-08-18 13:47:13|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 14, "arrival": 14.05, "available": 14.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|14|2022-08-18 13:47:13|917.0"}
+{"status": "accepted", "station": "P3", "seq": 14, "arrival": 14.05, "available": 14.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|14|2022-08-18 13:47:13|9496.0"}
+{"status": "sent", "station": "P1", "seq": 15, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|15|2022-08-18 13:47:14|32.21741", "sent": 15}
+{"status": "sent", "station": "P2", "seq": 15, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|15|2022-08-18 13:47:14|916.0", "sent": 15}
+{"status": "sent", "station": "P3", "seq": 15, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|15|2022-08-18 13:47:14|9485.0", "sent": 15}
+{"status": "accepted", "station": "P1", "seq": 15, "arrival": 15.05, "available": 15.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|15|2022-08-18 13:47:14|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 15, "arrival": 15.05, "available": 15.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|15|2022-08-18 13:47:14|916.0"}
+{"status": "accepted", "station": "P3", "seq": 15, "arrival": 15.05, "available": 15.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|15|2022-08-18 13:47:14|9485.0"}
+{"status": "sent", "station": "P1", "seq": 16, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|16|2022-08-18 13:47:15|32.21741", "sent": 16}
+{"status": "sent", "station": "P2", "seq": 16, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|16|2022-08-18 13:47:15|917.0", "sent": 16}
+{"status": "sent", "station": "P3", "seq": 16, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|16|2022-08-18 13:47:15|9478.0", "sent": 16}
+{"status": "accepted", "station": "P1", "seq": 16, "arrival": 16.05, "available": 16.060000000000002, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|16|2022-08-18 13:47:15|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 16, "arrival": 16.05, "available": 16.060000000000002, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|16|2022-08-18 13:47:15|917.0"}
+{"status": "accepted", "station": "P3", "seq": 16, "arrival": 16.05, "available": 16.060000000000002, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|16|2022-08-18 13:47:15|9478.0"}
+{"status": "sent", "station": "P1", "seq": 17, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|17|2022-08-18 13:47:16|32.21741", "sent": 17}
+{"status": "sent", "station": "P2", "seq": 17, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|17|2022-08-18 13:47:16|917.0", "sent": 17}
+{"status": "sent", "station": "P3", "seq": 17, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|17|2022-08-18 13:47:16|9459.0", "sent": 17}
+{"status": "accepted", "station": "P1", "seq": 17, "arrival": 17.05, "available": 17.060000000000002, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|17|2022-08-18 13:47:16|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 17, "arrival": 17.05, "available": 17.060000000000002, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|17|2022-08-18 13:47:16|917.0"}
+{"status": "accepted", "station": "P3", "seq": 17, "arrival": 17.05, "available": 17.060000000000002, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|17|2022-08-18 13:47:16|9459.0"}
+{"status": "sent", "station": "P1", "seq": 18, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|18|2022-08-18 13:47:17|32.21741", "sent": 18}
+{"status": "sent", "station": "P2", "seq": 18, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|18|2022-08-18 13:47:17|917.0", "sent": 18}
+{"status": "sent", "station": "P3", "seq": 18, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|18|2022-08-18 13:47:17|9458.0", "sent": 18}
+{"status": "accepted", "station": "P1", "seq": 18, "arrival": 18.05, "available": 18.060000000000002, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|18|2022-08-18 13:47:17|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 18, "arrival": 18.05, "available": 18.060000000000002, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|18|2022-08-18 13:47:17|917.0"}
+{"status": "accepted", "station": "P3", "seq": 18, "arrival": 18.05, "available": 18.060000000000002, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|18|2022-08-18 13:47:17|9458.0"}
+{"status": "sent", "station": "P1", "seq": 19, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|19|2022-08-18 13:47:18|32.24792", "sent": 19}
+{"status": "sent", "station": "P2", "seq": 19, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|19|2022-08-18 13:47:18|917.0", "sent": 19}
+{"status": "sent", "station": "P3", "seq": 19, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|19|2022-08-18 13:47:18|9449.0", "sent": 19}
+{"status": "accepted", "station": "P1", "seq": 19, "arrival": 19.05, "available": 19.060000000000002, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|19|2022-08-18 13:47:18|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 19, "arrival": 19.05, "available": 19.060000000000002, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|19|2022-08-18 13:47:18|917.0"}
+{"status": "accepted", "station": "P3", "seq": 19, "arrival": 19.05, "available": 19.060000000000002, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|19|2022-08-18 13:47:18|9449.0"}
+{"status": "sent", "station": "P1", "seq": 20, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|20|2022-08-18 13:47:19|32.23266", "sent": 20}
+{"status": "sent", "station": "P2", "seq": 20, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|20|2022-08-18 13:47:19|918.0", "sent": 20}
+{"status": "sent", "station": "P3", "seq": 20, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|20|2022-08-18 13:47:19|9431.0", "sent": 20}
+{"status": "accepted", "station": "P1", "seq": 20, "arrival": 20.05, "available": 20.060000000000002, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|20|2022-08-18 13:47:19|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 20, "arrival": 20.05, "available": 20.060000000000002, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|20|2022-08-18 13:47:19|918.0"}
+{"status": "accepted", "station": "P3", "seq": 20, "arrival": 20.05, "available": 20.060000000000002, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|20|2022-08-18 13:47:19|9431.0"}
+{"status": "sent", "station": "P1", "seq": 21, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|21|2022-08-18 13:47:20|32.20215", "sent": 21}
+{"status": "sent", "station": "P2", "seq": 21, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|21|2022-08-18 13:47:20|918.0", "sent": 21}
+{"status": "sent", "station": "P3", "seq": 21, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|21|2022-08-18 13:47:20|9420.0", "sent": 21}
+{"status": "accepted", "station": "P1", "seq": 21, "arrival": 21.05, "available": 21.060000000000002, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|21|2022-08-18 13:47:20|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 21, "arrival": 21.05, "available": 21.060000000000002, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|21|2022-08-18 13:47:20|918.0"}
+{"status": "accepted", "station": "P3", "seq": 21, "arrival": 21.05, "available": 21.060000000000002, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|21|2022-08-18 13:47:20|9420.0"}
+{"status": "sent", "station": "P1", "seq": 22, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|22|2022-08-18 13:47:21|32.21741", "sent": 22}
+{"status": "sent", "station": "P2", "seq": 22, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|22|2022-08-18 13:47:21|918.0", "sent": 22}
+{"status": "sent", "station": "P3", "seq": 22, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|22|2022-08-18 13:47:21|9413.0", "sent": 22}
+{"status": "accepted", "station": "P1", "seq": 22, "arrival": 22.05, "available": 22.060000000000002, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|22|2022-08-18 13:47:21|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 22, "arrival": 22.05, "available": 22.060000000000002, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|22|2022-08-18 13:47:21|918.0"}
+{"status": "accepted", "station": "P3", "seq": 22, "arrival": 22.05, "available": 22.060000000000002, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|22|2022-08-18 13:47:21|9413.0"}
+{"status": "sent", "station": "P1", "seq": 23, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|23|2022-08-18 13:47:22|32.21741", "sent": 23}
+{"status": "sent", "station": "P2", "seq": 23, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|23|2022-08-18 13:47:22|918.0", "sent": 23}
+{"status": "sent", "station": "P3", "seq": 23, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|23|2022-08-18 13:47:22|9413.0", "sent": 23}
+{"status": "accepted", "station": "P1", "seq": 23, "arrival": 23.05, "available": 23.060000000000002, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|23|2022-08-18 13:47:22|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 23, "arrival": 23.05, "available": 23.060000000000002, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|23|2022-08-18 13:47:22|918.0"}
+{"status": "accepted", "station": "P3", "seq": 23, "arrival": 23.05, "available": 23.060000000000002, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|23|2022-08-18 13:47:22|9413.0"}
+{"status": "sent", "station": "P1", "seq": 24, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|24|2022-08-18 13:47:23|32.21741", "sent": 24}
+{"status": "sent", "station": "P2", "seq": 24, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|24|2022-08-18 13:47:23|918.0", "sent": 24}
+{"status": "sent", "station": "P3", "seq": 24, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|24|2022-08-18 13:47:23|9394.0", "sent": 24}
+{"status": "accepted", "station": "P1", "seq": 24, "arrival": 24.05, "available": 24.060000000000002, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|24|2022-08-18 13:47:23|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 24, "arrival": 24.05, "available": 24.060000000000002, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|24|2022-08-18 13:47:23|918.0"}
+{"status": "accepted", "station": "P3", "seq": 24, "arrival": 24.05, "available": 24.060000000000002, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|24|2022-08-18 13:47:23|9394.0"}
+{"status": "sent", "station": "P1", "seq": 25, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|25|2022-08-18 13:47:24|32.23266", "sent": 25}
+{"status": "sent", "station": "P2", "seq": 25, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|25|2022-08-18 13:47:24|919.0", "sent": 25}
+{"status": "sent", "station": "P3", "seq": 25, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|25|2022-08-18 13:47:24|9385.0", "sent": 25}
+{"status": "accepted", "station": "P1", "seq": 25, "arrival": 25.05, "available": 25.060000000000002, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|25|2022-08-18 13:47:24|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 25, "arrival": 25.05, "available": 25.060000000000002, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|25|2022-08-18 13:47:24|919.0"}
+{"status": "accepted", "station": "P3", "seq": 25, "arrival": 25.05, "available": 25.060000000000002, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|25|2022-08-18 13:47:24|9385.0"}
+{"status": "sent", "station": "P1", "seq": 26, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|26|2022-08-18 13:47:25|32.21741", "sent": 26}
+{"status": "sent", "station": "P2", "seq": 26, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|26|2022-08-18 13:47:25|917.0", "sent": 26}
+{"status": "sent", "station": "P3", "seq": 26, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|26|2022-08-18 13:47:25|9385.0", "sent": 26}
+{"status": "accepted", "station": "P1", "seq": 26, "arrival": 26.05, "available": 26.060000000000002, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|26|2022-08-18 13:47:25|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 26, "arrival": 26.05, "available": 26.060000000000002, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|26|2022-08-18 13:47:25|917.0"}
+{"status": "accepted", "station": "P3", "seq": 26, "arrival": 26.05, "available": 26.060000000000002, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|26|2022-08-18 13:47:25|9385.0"}
+{"status": "sent", "station": "P1", "seq": 27, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|27|2022-08-18 13:47:26|32.21741", "sent": 27}
+{"status": "sent", "station": "P2", "seq": 27, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|27|2022-08-18 13:47:26|914.0", "sent": 27}
+{"status": "sent", "station": "P3", "seq": 27, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|27|2022-08-18 13:47:26|9375.0", "sent": 27}
+{"status": "accepted", "station": "P1", "seq": 27, "arrival": 27.05, "available": 27.060000000000002, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|27|2022-08-18 13:47:26|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 27, "arrival": 27.05, "available": 27.060000000000002, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|27|2022-08-18 13:47:26|914.0"}
+{"status": "accepted", "station": "P3", "seq": 27, "arrival": 27.05, "available": 27.060000000000002, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|27|2022-08-18 13:47:26|9375.0"}
+{"status": "sent", "station": "P1", "seq": 28, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|28|2022-08-18 13:47:27|32.23266", "sent": 28}
+{"status": "sent", "station": "P2", "seq": 28, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|28|2022-08-18 13:47:27|914.0", "sent": 28}
+{"status": "sent", "station": "P3", "seq": 28, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|28|2022-08-18 13:47:27|9365.0", "sent": 28}
+{"status": "accepted", "station": "P1", "seq": 28, "arrival": 28.05, "available": 28.060000000000002, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|28|2022-08-18 13:47:27|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 28, "arrival": 28.05, "available": 28.060000000000002, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|28|2022-08-18 13:47:27|914.0"}
+{"status": "accepted", "station": "P3", "seq": 28, "arrival": 28.05, "available": 28.060000000000002, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|28|2022-08-18 13:47:27|9365.0"}
+{"status": "sent", "station": "P1", "seq": 29, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|29|2022-08-18 13:47:28|32.21741", "sent": 29}
+{"status": "sent", "station": "P2", "seq": 29, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|29|2022-08-18 13:47:28|918.0", "sent": 29}
+{"status": "sent", "station": "P3", "seq": 29, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|29|2022-08-18 13:47:28|9356.0", "sent": 29}
+{"status": "accepted", "station": "P1", "seq": 29, "arrival": 29.05, "available": 29.060000000000002, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|29|2022-08-18 13:47:28|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 29, "arrival": 29.05, "available": 29.060000000000002, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|29|2022-08-18 13:47:28|918.0"}
+{"status": "accepted", "station": "P3", "seq": 29, "arrival": 29.05, "available": 29.060000000000002, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|29|2022-08-18 13:47:28|9356.0"}
+{"status": "sent", "station": "P1", "seq": 30, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|30|2022-08-18 13:47:29|32.21741", "sent": 30}
+{"status": "sent", "station": "P2", "seq": 30, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|30|2022-08-18 13:47:29|917.0", "sent": 30}
+{"status": "sent", "station": "P3", "seq": 30, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|30|2022-08-18 13:47:29|9344.0", "sent": 30}
+{"status": "accepted", "station": "P1", "seq": 30, "arrival": 30.05, "available": 30.060000000000002, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|30|2022-08-18 13:47:29|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 30, "arrival": 30.05, "available": 30.060000000000002, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|30|2022-08-18 13:47:29|917.0"}
+{"status": "accepted", "station": "P3", "seq": 30, "arrival": 30.05, "available": 30.060000000000002, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|30|2022-08-18 13:47:29|9344.0"}
+{"status": "sent", "station": "P1", "seq": 31, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|31|2022-08-18 13:47:30|32.21741", "sent": 31}
+{"status": "sent", "station": "P2", "seq": 31, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|31|2022-08-18 13:47:30|918.0", "sent": 31}
+{"status": "sent", "station": "P3", "seq": 31, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|31|2022-08-18 13:47:30|9336.0", "sent": 31}
+{"status": "accepted", "station": "P1", "seq": 31, "arrival": 31.05, "available": 31.060000000000002, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|31|2022-08-18 13:47:30|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 31, "arrival": 31.05, "available": 31.060000000000002, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|31|2022-08-18 13:47:30|918.0"}
+{"status": "accepted", "station": "P3", "seq": 31, "arrival": 31.05, "available": 31.060000000000002, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|31|2022-08-18 13:47:30|9336.0"}
+{"status": "sent", "station": "P1", "seq": 32, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|32|2022-08-18 13:47:31|32.23266", "sent": 32}
+{"status": "sent", "station": "P2", "seq": 32, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|32|2022-08-18 13:47:31|918.0", "sent": 32}
+{"status": "sent", "station": "P3", "seq": 32, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|32|2022-08-18 13:47:31|9318.0", "sent": 32}
+{"status": "accepted", "station": "P1", "seq": 32, "arrival": 32.05, "available": 32.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|32|2022-08-18 13:47:31|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 32, "arrival": 32.05, "available": 32.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|32|2022-08-18 13:47:31|918.0"}
+{"status": "accepted", "station": "P3", "seq": 32, "arrival": 32.05, "available": 32.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|32|2022-08-18 13:47:31|9318.0"}
+{"status": "sent", "station": "P1", "seq": 33, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|33|2022-08-18 13:47:32|32.21741", "sent": 33}
+{"status": "sent", "station": "P2", "seq": 33, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|33|2022-08-18 13:47:32|917.0", "sent": 33}
+{"status": "sent", "station": "P3", "seq": 33, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|33|2022-08-18 13:47:32|9309.0", "sent": 33}
+{"status": "accepted", "station": "P1", "seq": 33, "arrival": 33.05, "available": 33.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|33|2022-08-18 13:47:32|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 33, "arrival": 33.05, "available": 33.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|33|2022-08-18 13:47:32|917.0"}
+{"status": "accepted", "station": "P3", "seq": 33, "arrival": 33.05, "available": 33.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|33|2022-08-18 13:47:32|9309.0"}
+{"status": "sent", "station": "P1", "seq": 34, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|34|2022-08-18 13:47:33|32.24792", "sent": 34}
+{"status": "sent", "station": "P2", "seq": 34, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|34|2022-08-18 13:47:33|917.0", "sent": 34}
+{"status": "sent", "station": "P3", "seq": 34, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|34|2022-08-18 13:47:33|9298.0", "sent": 34}
+{"status": "accepted", "station": "P1", "seq": 34, "arrival": 34.05, "available": 34.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|34|2022-08-18 13:47:33|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 34, "arrival": 34.05, "available": 34.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|34|2022-08-18 13:47:33|917.0"}
+{"status": "accepted", "station": "P3", "seq": 34, "arrival": 34.05, "available": 34.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|34|2022-08-18 13:47:33|9298.0"}
+{"status": "sent", "station": "P1", "seq": 35, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|35|2022-08-18 13:47:34|32.21741", "sent": 35}
+{"status": "sent", "station": "P2", "seq": 35, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|35|2022-08-18 13:47:34|918.0", "sent": 35}
+{"status": "sent", "station": "P3", "seq": 35, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|35|2022-08-18 13:47:34|9288.0", "sent": 35}
+{"status": "accepted", "station": "P1", "seq": 35, "arrival": 35.05, "available": 35.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|35|2022-08-18 13:47:34|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 35, "arrival": 35.05, "available": 35.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|35|2022-08-18 13:47:34|918.0"}
+{"status": "accepted", "station": "P3", "seq": 35, "arrival": 35.05, "available": 35.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|35|2022-08-18 13:47:34|9288.0"}
+{"status": "sent", "station": "P1", "seq": 36, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|36|2022-08-18 13:47:35|32.23266", "sent": 36}
+{"status": "sent", "station": "P2", "seq": 36, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|36|2022-08-18 13:47:35|917.0", "sent": 36}
+{"status": "sent", "station": "P3", "seq": 36, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|36|2022-08-18 13:47:35|9271.0", "sent": 36}
+{"status": "accepted", "station": "P1", "seq": 36, "arrival": 36.05, "available": 36.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|36|2022-08-18 13:47:35|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 36, "arrival": 36.05, "available": 36.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|36|2022-08-18 13:47:35|917.0"}
+{"status": "accepted", "station": "P3", "seq": 36, "arrival": 36.05, "available": 36.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|36|2022-08-18 13:47:35|9271.0"}
+{"status": "sent", "station": "P1", "seq": 37, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|37|2022-08-18 13:47:36|32.20215", "sent": 37}
+{"status": "sent", "station": "P2", "seq": 37, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|37|2022-08-18 13:47:36|917.0", "sent": 37}
+{"status": "sent", "station": "P3", "seq": 37, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|37|2022-08-18 13:47:36|9259.0", "sent": 37}
+{"status": "accepted", "station": "P1", "seq": 37, "arrival": 37.05, "available": 37.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|37|2022-08-18 13:47:36|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 37, "arrival": 37.05, "available": 37.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|37|2022-08-18 13:47:36|917.0"}
+{"status": "accepted", "station": "P3", "seq": 37, "arrival": 37.05, "available": 37.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|37|2022-08-18 13:47:36|9259.0"}
+{"status": "sent", "station": "P1", "seq": 38, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|38|2022-08-18 13:47:37|32.21741", "sent": 38}
+{"status": "sent", "station": "P2", "seq": 38, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|38|2022-08-18 13:47:37|914.0", "sent": 38}
+{"status": "sent", "station": "P3", "seq": 38, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|38|2022-08-18 13:47:37|9250.0", "sent": 38}
+{"status": "accepted", "station": "P1", "seq": 38, "arrival": 38.05, "available": 38.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|38|2022-08-18 13:47:37|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 38, "arrival": 38.05, "available": 38.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|38|2022-08-18 13:47:37|914.0"}
+{"status": "accepted", "station": "P3", "seq": 38, "arrival": 38.05, "available": 38.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|38|2022-08-18 13:47:37|9250.0"}
+{"status": "sent", "station": "P1", "seq": 39, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|39|2022-08-18 13:47:38|32.21741", "sent": 39}
+{"status": "sent", "station": "P2", "seq": 39, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|39|2022-08-18 13:47:38|915.0", "sent": 39}
+{"status": "sent", "station": "P3", "seq": 39, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|39|2022-08-18 13:47:38|9232.0", "sent": 39}
+{"status": "accepted", "station": "P1", "seq": 39, "arrival": 39.05, "available": 39.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|39|2022-08-18 13:47:38|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 39, "arrival": 39.05, "available": 39.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|39|2022-08-18 13:47:38|915.0"}
+{"status": "accepted", "station": "P3", "seq": 39, "arrival": 39.05, "available": 39.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|39|2022-08-18 13:47:38|9232.0"}
+{"status": "sent", "station": "P1", "seq": 40, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|40|2022-08-18 13:47:39|32.20215", "sent": 40}
+{"status": "sent", "station": "P2", "seq": 40, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|40|2022-08-18 13:47:39|915.0", "sent": 40}
+{"status": "sent", "station": "P3", "seq": 40, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|40|2022-08-18 13:47:39|9076.0", "sent": 40}
+{"status": "accepted", "station": "P1", "seq": 40, "arrival": 40.05, "available": 40.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|40|2022-08-18 13:47:39|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 40, "arrival": 40.05, "available": 40.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|40|2022-08-18 13:47:39|915.0"}
+{"status": "accepted", "station": "P3", "seq": 40, "arrival": 40.05, "available": 40.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|40|2022-08-18 13:47:39|9076.0"}
+{"status": "sent", "station": "P1", "seq": 41, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|41|2022-08-18 13:47:40|32.20215", "sent": 41}
+{"status": "sent", "station": "P2", "seq": 41, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|41|2022-08-18 13:47:40|916.0", "sent": 41}
+{"status": "sent", "station": "P3", "seq": 41, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|41|2022-08-18 13:47:40|8998.0", "sent": 41}
+{"status": "accepted", "station": "P1", "seq": 41, "arrival": 41.05, "available": 41.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|41|2022-08-18 13:47:40|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 41, "arrival": 41.05, "available": 41.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|41|2022-08-18 13:47:40|916.0"}
+{"status": "accepted", "station": "P3", "seq": 41, "arrival": 41.05, "available": 41.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|41|2022-08-18 13:47:40|8998.0"}
+{"status": "sent", "station": "P1", "seq": 42, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|42|2022-08-18 13:47:41|32.21741", "sent": 42}
+{"status": "sent", "station": "P2", "seq": 42, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|42|2022-08-18 13:47:41|916.0", "sent": 42}
+{"status": "sent", "station": "P3", "seq": 42, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|42|2022-08-18 13:47:41|8998.0", "sent": 42}
+{"status": "accepted", "station": "P1", "seq": 42, "arrival": 42.05, "available": 42.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|42|2022-08-18 13:47:41|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 42, "arrival": 42.05, "available": 42.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|42|2022-08-18 13:47:41|916.0"}
+{"status": "accepted", "station": "P3", "seq": 42, "arrival": 42.05, "available": 42.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|42|2022-08-18 13:47:41|8998.0"}
+{"status": "sent", "station": "P1", "seq": 43, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|43|2022-08-18 13:47:42|32.20215", "sent": 43}
+{"status": "sent", "station": "P2", "seq": 43, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|43|2022-08-18 13:47:42|918.0", "sent": 43}
+{"status": "sent", "station": "P3", "seq": 43, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|43|2022-08-18 13:47:42|9003.0", "sent": 43}
+{"status": "accepted", "station": "P1", "seq": 43, "arrival": 43.05, "available": 43.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|43|2022-08-18 13:47:42|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 43, "arrival": 43.05, "available": 43.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|43|2022-08-18 13:47:42|918.0"}
+{"status": "accepted", "station": "P3", "seq": 43, "arrival": 43.05, "available": 43.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|43|2022-08-18 13:47:42|9003.0"}
+{"status": "sent", "station": "P1", "seq": 44, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|44|2022-08-18 13:47:43|32.23266", "sent": 44}
+{"status": "sent", "station": "P2", "seq": 44, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|44|2022-08-18 13:47:43|916.0", "sent": 44}
+{"status": "sent", "station": "P3", "seq": 44, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|44|2022-08-18 13:47:43|9031.0", "sent": 44}
+{"status": "accepted", "station": "P1", "seq": 44, "arrival": 44.05, "available": 44.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|44|2022-08-18 13:47:43|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 44, "arrival": 44.05, "available": 44.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|44|2022-08-18 13:47:43|916.0"}
+{"status": "accepted", "station": "P3", "seq": 44, "arrival": 44.05, "available": 44.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|44|2022-08-18 13:47:43|9031.0"}
+{"status": "sent", "station": "P1", "seq": 45, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|45|2022-08-18 13:47:44|32.21741", "sent": 45}
+{"status": "sent", "station": "P2", "seq": 45, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|45|2022-08-18 13:47:44|917.0", "sent": 45}
+{"status": "sent", "station": "P3", "seq": 45, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|45|2022-08-18 13:47:44|9233.0", "sent": 45}
+{"status": "accepted", "station": "P1", "seq": 45, "arrival": 45.05, "available": 45.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|45|2022-08-18 13:47:44|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 45, "arrival": 45.05, "available": 45.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|45|2022-08-18 13:47:44|917.0"}
+{"status": "accepted", "station": "P3", "seq": 45, "arrival": 45.05, "available": 45.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|45|2022-08-18 13:47:44|9233.0"}
+{"status": "sent", "station": "P1", "seq": 46, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|46|2022-08-18 13:47:45|32.24792", "sent": 46}
+{"status": "sent", "station": "P2", "seq": 46, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|46|2022-08-18 13:47:45|917.0", "sent": 46}
+{"status": "sent", "station": "P3", "seq": 46, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|46|2022-08-18 13:47:45|9293.0", "sent": 46}
+{"status": "accepted", "station": "P1", "seq": 46, "arrival": 46.05, "available": 46.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|46|2022-08-18 13:47:45|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 46, "arrival": 46.05, "available": 46.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|46|2022-08-18 13:47:45|917.0"}
+{"status": "accepted", "station": "P3", "seq": 46, "arrival": 46.05, "available": 46.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|46|2022-08-18 13:47:45|9293.0"}
+{"status": "sent", "station": "P1", "seq": 47, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|47|2022-08-18 13:47:46|32.21741", "sent": 47}
+{"status": "sent", "station": "P2", "seq": 47, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|47|2022-08-18 13:47:46|919.0", "sent": 47}
+{"status": "sent", "station": "P3", "seq": 47, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|47|2022-08-18 13:47:46|9341.0", "sent": 47}
+{"status": "accepted", "station": "P1", "seq": 47, "arrival": 47.05, "available": 47.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|47|2022-08-18 13:47:46|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 47, "arrival": 47.05, "available": 47.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|47|2022-08-18 13:47:46|919.0"}
+{"status": "accepted", "station": "P3", "seq": 47, "arrival": 47.05, "available": 47.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|47|2022-08-18 13:47:46|9341.0"}
+{"status": "sent", "station": "P1", "seq": 48, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|48|2022-08-18 13:47:47|32.23266", "sent": 48}
+{"status": "sent", "station": "P2", "seq": 48, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|48|2022-08-18 13:47:47|918.0", "sent": 48}
+{"status": "sent", "station": "P3", "seq": 48, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|48|2022-08-18 13:47:47|9409.0", "sent": 48}
+{"status": "accepted", "station": "P1", "seq": 48, "arrival": 48.05, "available": 48.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|48|2022-08-18 13:47:47|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 48, "arrival": 48.05, "available": 48.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|48|2022-08-18 13:47:47|918.0"}
+{"status": "accepted", "station": "P3", "seq": 48, "arrival": 48.05, "available": 48.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|48|2022-08-18 13:47:47|9409.0"}
+{"status": "sent", "station": "P1", "seq": 49, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|49|2022-08-18 13:47:48|32.24792", "sent": 49}
+{"status": "sent", "station": "P2", "seq": 49, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|49|2022-08-18 13:47:48|917.0", "sent": 49}
+{"status": "sent", "station": "P3", "seq": 49, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|49|2022-08-18 13:47:48|9558.0", "sent": 49}
+{"status": "accepted", "station": "P1", "seq": 49, "arrival": 49.05, "available": 49.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|49|2022-08-18 13:47:48|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 49, "arrival": 49.05, "available": 49.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|49|2022-08-18 13:47:48|917.0"}
+{"status": "accepted", "station": "P3", "seq": 49, "arrival": 49.05, "available": 49.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|49|2022-08-18 13:47:48|9558.0"}
+{"status": "sent", "station": "P1", "seq": 50, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|50|2022-08-18 13:47:49|32.23266", "sent": 50}
+{"status": "sent", "station": "P2", "seq": 50, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|50|2022-08-18 13:47:49|912.0", "sent": 50}
+{"status": "sent", "station": "P3", "seq": 50, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|50|2022-08-18 13:47:49|9649.0", "sent": 50}
+{"status": "accepted", "station": "P1", "seq": 50, "arrival": 50.05, "available": 50.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|50|2022-08-18 13:47:49|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 50, "arrival": 50.05, "available": 50.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|50|2022-08-18 13:47:49|912.0"}
+{"status": "accepted", "station": "P3", "seq": 50, "arrival": 50.05, "available": 50.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|50|2022-08-18 13:47:49|9649.0"}
+{"status": "sent", "station": "P1", "seq": 51, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|51|2022-08-18 13:47:50|32.24792", "sent": 51}
+{"status": "sent", "station": "P2", "seq": 51, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|51|2022-08-18 13:47:50|912.0", "sent": 51}
+{"status": "sent", "station": "P3", "seq": 51, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|51|2022-08-18 13:47:50|9695.0", "sent": 51}
+{"status": "accepted", "station": "P1", "seq": 51, "arrival": 51.05, "available": 51.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|51|2022-08-18 13:47:50|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 51, "arrival": 51.05, "available": 51.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|51|2022-08-18 13:47:50|912.0"}
+{"status": "accepted", "station": "P3", "seq": 51, "arrival": 51.05, "available": 51.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|51|2022-08-18 13:47:50|9695.0"}
+{"status": "sent", "station": "P1", "seq": 52, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|52|2022-08-18 13:47:51|32.23266", "sent": 52}
+{"status": "sent", "station": "P2", "seq": 52, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|52|2022-08-18 13:47:51|919.0", "sent": 52}
+{"status": "sent", "station": "P3", "seq": 52, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|52|2022-08-18 13:47:51|9705.0", "sent": 52}
+{"status": "accepted", "station": "P1", "seq": 52, "arrival": 52.05, "available": 52.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|52|2022-08-18 13:47:51|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 52, "arrival": 52.05, "available": 52.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|52|2022-08-18 13:47:51|919.0"}
+{"status": "accepted", "station": "P3", "seq": 52, "arrival": 52.05, "available": 52.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|52|2022-08-18 13:47:51|9705.0"}
+{"status": "sent", "station": "P1", "seq": 53, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|53|2022-08-18 13:47:52|32.21741", "sent": 53}
+{"status": "sent", "station": "P2", "seq": 53, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|53|2022-08-18 13:47:52|918.0", "sent": 53}
+{"status": "sent", "station": "P3", "seq": 53, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|53|2022-08-18 13:47:52|9674.0", "sent": 53}
+{"status": "accepted", "station": "P1", "seq": 53, "arrival": 53.05, "available": 53.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|53|2022-08-18 13:47:52|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 53, "arrival": 53.05, "available": 53.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|53|2022-08-18 13:47:52|918.0"}
+{"status": "accepted", "station": "P3", "seq": 53, "arrival": 53.05, "available": 53.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|53|2022-08-18 13:47:52|9674.0"}
+{"status": "sent", "station": "P1", "seq": 54, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|54|2022-08-18 13:47:53|32.23266", "sent": 54}
+{"status": "sent", "station": "P2", "seq": 54, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|54|2022-08-18 13:47:53|918.0", "sent": 54}
+{"status": "sent", "station": "P3", "seq": 54, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|54|2022-08-18 13:47:53|9605.0", "sent": 54}
+{"status": "accepted", "station": "P1", "seq": 54, "arrival": 54.05, "available": 54.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|54|2022-08-18 13:47:53|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 54, "arrival": 54.05, "available": 54.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|54|2022-08-18 13:47:53|918.0"}
+{"status": "accepted", "station": "P3", "seq": 54, "arrival": 54.05, "available": 54.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|54|2022-08-18 13:47:53|9605.0"}
+{"status": "sent", "station": "P1", "seq": 55, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|55|2022-08-18 13:47:54|32.24792", "sent": 55}
+{"status": "sent", "station": "P2", "seq": 55, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|55|2022-08-18 13:47:54|918.0", "sent": 55}
+{"status": "sent", "station": "P3", "seq": 55, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|55|2022-08-18 13:47:54|9470.0", "sent": 55}
+{"status": "accepted", "station": "P1", "seq": 55, "arrival": 55.05, "available": 55.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|55|2022-08-18 13:47:54|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 55, "arrival": 55.05, "available": 55.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|55|2022-08-18 13:47:54|918.0"}
+{"status": "accepted", "station": "P3", "seq": 55, "arrival": 55.05, "available": 55.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|55|2022-08-18 13:47:54|9470.0"}
+{"status": "sent", "station": "P1", "seq": 56, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|56|2022-08-18 13:47:55|32.21741", "sent": 56}
+{"status": "sent", "station": "P2", "seq": 56, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|56|2022-08-18 13:47:55|919.0", "sent": 56}
+{"status": "sent", "station": "P3", "seq": 56, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|56|2022-08-18 13:47:55|9352.0", "sent": 56}
+{"status": "accepted", "station": "P1", "seq": 56, "arrival": 56.05, "available": 56.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|56|2022-08-18 13:47:55|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 56, "arrival": 56.05, "available": 56.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|56|2022-08-18 13:47:55|919.0"}
+{"status": "accepted", "station": "P3", "seq": 56, "arrival": 56.05, "available": 56.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|56|2022-08-18 13:47:55|9352.0"}
+{"status": "sent", "station": "P1", "seq": 57, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|57|2022-08-18 13:47:56|32.21741", "sent": 57}
+{"status": "sent", "station": "P2", "seq": 57, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|57|2022-08-18 13:47:56|920.0", "sent": 57}
+{"status": "sent", "station": "P3", "seq": 57, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|57|2022-08-18 13:47:56|9331.0", "sent": 57}
+{"status": "accepted", "station": "P1", "seq": 57, "arrival": 57.05, "available": 57.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|57|2022-08-18 13:47:56|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 57, "arrival": 57.05, "available": 57.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|57|2022-08-18 13:47:56|920.0"}
+{"status": "accepted", "station": "P3", "seq": 57, "arrival": 57.05, "available": 57.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|57|2022-08-18 13:47:56|9331.0"}
+{"status": "sent", "station": "P1", "seq": 58, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|58|2022-08-18 13:47:57|32.21741", "sent": 58}
+{"status": "sent", "station": "P2", "seq": 58, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|58|2022-08-18 13:47:57|920.0", "sent": 58}
+{"status": "sent", "station": "P3", "seq": 58, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|58|2022-08-18 13:47:57|9302.0", "sent": 58}
+{"status": "accepted", "station": "P1", "seq": 58, "arrival": 58.05, "available": 58.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|58|2022-08-18 13:47:57|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 58, "arrival": 58.05, "available": 58.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|58|2022-08-18 13:47:57|920.0"}
+{"status": "accepted", "station": "P3", "seq": 58, "arrival": 58.05, "available": 58.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|58|2022-08-18 13:47:57|9302.0"}
+{"status": "sent", "station": "P1", "seq": 59, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|59|2022-08-18 13:47:58|32.23266", "sent": 59}
+{"status": "sent", "station": "P2", "seq": 59, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|59|2022-08-18 13:47:58|921.0", "sent": 59}
+{"status": "sent", "station": "P3", "seq": 59, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|59|2022-08-18 13:47:58|9292.0", "sent": 59}
+{"status": "accepted", "station": "P1", "seq": 59, "arrival": 59.05, "available": 59.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|59|2022-08-18 13:47:58|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 59, "arrival": 59.05, "available": 59.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|59|2022-08-18 13:47:58|921.0"}
+{"status": "accepted", "station": "P3", "seq": 59, "arrival": 59.05, "available": 59.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|59|2022-08-18 13:47:58|9292.0"}
+{"status": "sent", "station": "P1", "seq": 60, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|60|2022-08-18 13:47:59|32.23266", "sent": 60}
+{"status": "sent", "station": "P2", "seq": 60, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|60|2022-08-18 13:47:59|921.0", "sent": 60}
+{"status": "sent", "station": "P3", "seq": 60, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|60|2022-08-18 13:47:59|9300.0", "sent": 60}
+{"status": "accepted", "station": "P1", "seq": 60, "arrival": 60.05, "available": 60.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|60|2022-08-18 13:47:59|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 60, "arrival": 60.05, "available": 60.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|60|2022-08-18 13:47:59|921.0"}
+{"status": "accepted", "station": "P3", "seq": 60, "arrival": 60.05, "available": 60.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|60|2022-08-18 13:47:59|9300.0"}
+{"status": "sent", "station": "P1", "seq": 61, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|61|2022-08-18 13:48:00|32.23266", "sent": 61}
+{"status": "sent", "station": "P2", "seq": 61, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|61|2022-08-18 13:48:00|921.0", "sent": 61}
+{"status": "sent", "station": "P3", "seq": 61, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|61|2022-08-18 13:48:00|9327.0", "sent": 61}
+{"status": "accepted", "station": "P1", "seq": 61, "arrival": 61.05, "available": 61.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|61|2022-08-18 13:48:00|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 61, "arrival": 61.05, "available": 61.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|61|2022-08-18 13:48:00|921.0"}
+{"status": "accepted", "station": "P3", "seq": 61, "arrival": 61.05, "available": 61.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|61|2022-08-18 13:48:00|9327.0"}
+{"status": "sent", "station": "P1", "seq": 62, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|62|2022-08-18 13:48:01|32.23266", "sent": 62}
+{"status": "sent", "station": "P2", "seq": 62, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|62|2022-08-18 13:48:01|920.0", "sent": 62}
+{"status": "sent", "station": "P3", "seq": 62, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|62|2022-08-18 13:48:01|9352.0", "sent": 62}
+{"status": "accepted", "station": "P1", "seq": 62, "arrival": 62.05, "available": 62.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|62|2022-08-18 13:48:01|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 62, "arrival": 62.05, "available": 62.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|62|2022-08-18 13:48:01|920.0"}
+{"status": "accepted", "station": "P3", "seq": 62, "arrival": 62.05, "available": 62.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|62|2022-08-18 13:48:01|9352.0"}
+{"status": "sent", "station": "P1", "seq": 63, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|63|2022-08-18 13:48:02|32.23266", "sent": 63}
+{"status": "sent", "station": "P2", "seq": 63, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|63|2022-08-18 13:48:02|921.0", "sent": 63}
+{"status": "sent", "station": "P3", "seq": 63, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|63|2022-08-18 13:48:02|9372.0", "sent": 63}
+{"status": "accepted", "station": "P1", "seq": 63, "arrival": 63.05, "available": 63.059999999999995, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|63|2022-08-18 13:48:02|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 63, "arrival": 63.05, "available": 63.059999999999995, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|63|2022-08-18 13:48:02|921.0"}
+{"status": "accepted", "station": "P3", "seq": 63, "arrival": 63.05, "available": 63.059999999999995, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|63|2022-08-18 13:48:02|9372.0"}
+{"status": "sent", "station": "P1", "seq": 64, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|64|2022-08-18 13:48:03|32.23266", "sent": 64}
+{"status": "sent", "station": "P2", "seq": 64, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|64|2022-08-18 13:48:03|921.0", "sent": 64}
+{"status": "sent", "station": "P3", "seq": 64, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|64|2022-08-18 13:48:03|9402.0", "sent": 64}
+{"status": "accepted", "station": "P1", "seq": 64, "arrival": 64.05, "available": 64.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|64|2022-08-18 13:48:03|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 64, "arrival": 64.05, "available": 64.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|64|2022-08-18 13:48:03|921.0"}
+{"status": "accepted", "station": "P3", "seq": 64, "arrival": 64.05, "available": 64.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|64|2022-08-18 13:48:03|9402.0"}
+{"status": "sent", "station": "P1", "seq": 65, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|65|2022-08-18 13:48:04|32.23266", "sent": 65}
+{"status": "sent", "station": "P2", "seq": 65, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|65|2022-08-18 13:48:04|922.0", "sent": 65}
+{"status": "sent", "station": "P3", "seq": 65, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|65|2022-08-18 13:48:04|9427.0", "sent": 65}
+{"status": "accepted", "station": "P1", "seq": 65, "arrival": 65.05, "available": 65.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|65|2022-08-18 13:48:04|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 65, "arrival": 65.05, "available": 65.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|65|2022-08-18 13:48:04|922.0"}
+{"status": "accepted", "station": "P3", "seq": 65, "arrival": 65.05, "available": 65.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|65|2022-08-18 13:48:04|9427.0"}
+{"status": "sent", "station": "P1", "seq": 66, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|66|2022-08-18 13:48:05|32.24792", "sent": 66}
+{"status": "sent", "station": "P2", "seq": 66, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|66|2022-08-18 13:48:05|923.0", "sent": 66}
+{"status": "sent", "station": "P3", "seq": 66, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|66|2022-08-18 13:48:05|9456.0", "sent": 66}
+{"status": "accepted", "station": "P1", "seq": 66, "arrival": 66.05, "available": 66.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|66|2022-08-18 13:48:05|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 66, "arrival": 66.05, "available": 66.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|66|2022-08-18 13:48:05|923.0"}
+{"status": "accepted", "station": "P3", "seq": 66, "arrival": 66.05, "available": 66.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|66|2022-08-18 13:48:05|9456.0"}
+{"status": "sent", "station": "P1", "seq": 67, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|67|2022-08-18 13:48:06|32.23266", "sent": 67}
+{"status": "sent", "station": "P2", "seq": 67, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|67|2022-08-18 13:48:06|921.0", "sent": 67}
+{"status": "sent", "station": "P3", "seq": 67, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|67|2022-08-18 13:48:06|9482.0", "sent": 67}
+{"status": "accepted", "station": "P1", "seq": 67, "arrival": 67.05, "available": 67.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|67|2022-08-18 13:48:06|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 67, "arrival": 67.05, "available": 67.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|67|2022-08-18 13:48:06|921.0"}
+{"status": "accepted", "station": "P3", "seq": 67, "arrival": 67.05, "available": 67.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|67|2022-08-18 13:48:06|9482.0"}
+{"status": "sent", "station": "P1", "seq": 68, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|68|2022-08-18 13:48:07|32.24792", "sent": 68}
+{"status": "sent", "station": "P2", "seq": 68, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|68|2022-08-18 13:48:07|922.0", "sent": 68}
+{"status": "sent", "station": "P3", "seq": 68, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|68|2022-08-18 13:48:07|9479.0", "sent": 68}
+{"status": "accepted", "station": "P1", "seq": 68, "arrival": 68.05, "available": 68.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|68|2022-08-18 13:48:07|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 68, "arrival": 68.05, "available": 68.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|68|2022-08-18 13:48:07|922.0"}
+{"status": "accepted", "station": "P3", "seq": 68, "arrival": 68.05, "available": 68.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|68|2022-08-18 13:48:07|9479.0"}
+{"status": "sent", "station": "P1", "seq": 69, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|69|2022-08-18 13:48:08|32.23266", "sent": 69}
+{"status": "sent", "station": "P2", "seq": 69, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|69|2022-08-18 13:48:08|922.0", "sent": 69}
+{"status": "sent", "station": "P3", "seq": 69, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|69|2022-08-18 13:48:08|9485.0", "sent": 69}
+{"status": "accepted", "station": "P1", "seq": 69, "arrival": 69.05, "available": 69.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|69|2022-08-18 13:48:08|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 69, "arrival": 69.05, "available": 69.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|69|2022-08-18 13:48:08|922.0"}
+{"status": "accepted", "station": "P3", "seq": 69, "arrival": 69.05, "available": 69.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|69|2022-08-18 13:48:08|9485.0"}
+{"status": "sent", "station": "P1", "seq": 70, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|70|2022-08-18 13:48:09|32.26318", "sent": 70}
+{"status": "sent", "station": "P2", "seq": 70, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|70|2022-08-18 13:48:09|918.0", "sent": 70}
+{"status": "sent", "station": "P3", "seq": 70, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|70|2022-08-18 13:48:09|9485.0", "sent": 70}
+{"status": "accepted", "station": "P1", "seq": 70, "arrival": 70.05, "available": 70.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|70|2022-08-18 13:48:09|32.26318"}
+{"status": "accepted", "station": "P2", "seq": 70, "arrival": 70.05, "available": 70.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|70|2022-08-18 13:48:09|918.0"}
+{"status": "accepted", "station": "P3", "seq": 70, "arrival": 70.05, "available": 70.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|70|2022-08-18 13:48:09|9485.0"}
+{"status": "sent", "station": "P1", "seq": 71, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|71|2022-08-18 13:48:10|32.23266", "sent": 71}
+{"status": "sent", "station": "P2", "seq": 71, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|71|2022-08-18 13:48:10|919.0", "sent": 71}
+{"status": "sent", "station": "P3", "seq": 71, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|71|2022-08-18 13:48:10|9498.0", "sent": 71}
+{"status": "accepted", "station": "P1", "seq": 71, "arrival": 71.05, "available": 71.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|71|2022-08-18 13:48:10|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 71, "arrival": 71.05, "available": 71.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|71|2022-08-18 13:48:10|919.0"}
+{"status": "accepted", "station": "P3", "seq": 71, "arrival": 71.05, "available": 71.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|71|2022-08-18 13:48:10|9498.0"}
+{"status": "sent", "station": "P1", "seq": 72, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|72|2022-08-18 13:48:11|32.24792", "sent": 72}
+{"status": "sent", "station": "P2", "seq": 72, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|72|2022-08-18 13:48:11|920.0", "sent": 72}
+{"status": "sent", "station": "P3", "seq": 72, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|72|2022-08-18 13:48:11|9511.0", "sent": 72}
+{"status": "accepted", "station": "P1", "seq": 72, "arrival": 72.05, "available": 72.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|72|2022-08-18 13:48:11|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 72, "arrival": 72.05, "available": 72.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|72|2022-08-18 13:48:11|920.0"}
+{"status": "accepted", "station": "P3", "seq": 72, "arrival": 72.05, "available": 72.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|72|2022-08-18 13:48:11|9511.0"}
+{"status": "sent", "station": "P1", "seq": 73, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|73|2022-08-18 13:48:12|32.23266", "sent": 73}
+{"status": "sent", "station": "P2", "seq": 73, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|73|2022-08-18 13:48:12|919.0", "sent": 73}
+{"status": "sent", "station": "P3", "seq": 73, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|73|2022-08-18 13:48:12|9518.0", "sent": 73}
+{"status": "accepted", "station": "P1", "seq": 73, "arrival": 73.05, "available": 73.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|73|2022-08-18 13:48:12|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 73, "arrival": 73.05, "available": 73.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|73|2022-08-18 13:48:12|919.0"}
+{"status": "accepted", "station": "P3", "seq": 73, "arrival": 73.05, "available": 73.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|73|2022-08-18 13:48:12|9518.0"}
+{"status": "sent", "station": "P1", "seq": 74, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|74|2022-08-18 13:48:13|32.24792", "sent": 74}
+{"status": "sent", "station": "P2", "seq": 74, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|74|2022-08-18 13:48:13|919.0", "sent": 74}
+{"status": "sent", "station": "P3", "seq": 74, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|74|2022-08-18 13:48:13|9535.0", "sent": 74}
+{"status": "accepted", "station": "P1", "seq": 74, "arrival": 74.05, "available": 74.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|74|2022-08-18 13:48:13|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 74, "arrival": 74.05, "available": 74.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|74|2022-08-18 13:48:13|919.0"}
+{"status": "accepted", "station": "P3", "seq": 74, "arrival": 74.05, "available": 74.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|74|2022-08-18 13:48:13|9535.0"}
+{"status": "sent", "station": "P1", "seq": 75, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|75|2022-08-18 13:48:14|32.24792", "sent": 75}
+{"status": "sent", "station": "P2", "seq": 75, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|75|2022-08-18 13:48:14|920.0", "sent": 75}
+{"status": "sent", "station": "P3", "seq": 75, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|75|2022-08-18 13:48:14|9540.0", "sent": 75}
+{"status": "accepted", "station": "P1", "seq": 75, "arrival": 75.05, "available": 75.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|75|2022-08-18 13:48:14|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 75, "arrival": 75.05, "available": 75.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|75|2022-08-18 13:48:14|920.0"}
+{"status": "accepted", "station": "P3", "seq": 75, "arrival": 75.05, "available": 75.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|75|2022-08-18 13:48:14|9540.0"}
+{"status": "sent", "station": "P1", "seq": 76, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|76|2022-08-18 13:48:15|32.23266", "sent": 76}
+{"status": "sent", "station": "P2", "seq": 76, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|76|2022-08-18 13:48:15|920.0", "sent": 76}
+{"status": "sent", "station": "P3", "seq": 76, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|76|2022-08-18 13:48:15|9547.0", "sent": 76}
+{"status": "accepted", "station": "P1", "seq": 76, "arrival": 76.05, "available": 76.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|76|2022-08-18 13:48:15|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 76, "arrival": 76.05, "available": 76.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|76|2022-08-18 13:48:15|920.0"}
+{"status": "accepted", "station": "P3", "seq": 76, "arrival": 76.05, "available": 76.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|76|2022-08-18 13:48:15|9547.0"}
+{"status": "sent", "station": "P1", "seq": 77, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|77|2022-08-18 13:48:16|32.24792", "sent": 77}
+{"status": "sent", "station": "P2", "seq": 77, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|77|2022-08-18 13:48:16|919.0", "sent": 77}
+{"status": "sent", "station": "P3", "seq": 77, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|77|2022-08-18 13:48:16|9511.0", "sent": 77}
+{"status": "accepted", "station": "P1", "seq": 77, "arrival": 77.05, "available": 77.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|77|2022-08-18 13:48:16|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 77, "arrival": 77.05, "available": 77.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|77|2022-08-18 13:48:16|919.0"}
+{"status": "accepted", "station": "P3", "seq": 77, "arrival": 77.05, "available": 77.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|77|2022-08-18 13:48:16|9511.0"}
+{"status": "sent", "station": "P1", "seq": 78, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|78|2022-08-18 13:48:17|32.23266", "sent": 78}
+{"status": "sent", "station": "P2", "seq": 78, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|78|2022-08-18 13:48:17|919.0", "sent": 78}
+{"status": "sent", "station": "P3", "seq": 78, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|78|2022-08-18 13:48:17|9435.0", "sent": 78}
+{"status": "accepted", "station": "P1", "seq": 78, "arrival": 78.05, "available": 78.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|78|2022-08-18 13:48:17|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 78, "arrival": 78.05, "available": 78.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|78|2022-08-18 13:48:17|919.0"}
+{"status": "accepted", "station": "P3", "seq": 78, "arrival": 78.05, "available": 78.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|78|2022-08-18 13:48:17|9435.0"}
+{"status": "sent", "station": "P1", "seq": 79, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|79|2022-08-18 13:48:18|32.24792", "sent": 79}
+{"status": "sent", "station": "P2", "seq": 79, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|79|2022-08-18 13:48:18|920.0", "sent": 79}
+{"status": "sent", "station": "P3", "seq": 79, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|79|2022-08-18 13:48:18|9266.0", "sent": 79}
+{"status": "accepted", "station": "P1", "seq": 79, "arrival": 79.05, "available": 79.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|79|2022-08-18 13:48:18|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 79, "arrival": 79.05, "available": 79.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|79|2022-08-18 13:48:18|920.0"}
+{"status": "accepted", "station": "P3", "seq": 79, "arrival": 79.05, "available": 79.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|79|2022-08-18 13:48:18|9266.0"}
+{"status": "sent", "station": "P1", "seq": 80, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|80|2022-08-18 13:48:19|32.23266", "sent": 80}
+{"status": "sent", "station": "P2", "seq": 80, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|80|2022-08-18 13:48:19|920.0", "sent": 80}
+{"status": "sent", "station": "P3", "seq": 80, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|80|2022-08-18 13:48:19|9280.0", "sent": 80}
+{"status": "accepted", "station": "P1", "seq": 80, "arrival": 80.05, "available": 80.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|80|2022-08-18 13:48:19|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 80, "arrival": 80.05, "available": 80.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|80|2022-08-18 13:48:19|920.0"}
+{"status": "accepted", "station": "P3", "seq": 80, "arrival": 80.05, "available": 80.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|80|2022-08-18 13:48:19|9280.0"}
+{"status": "sent", "station": "P1", "seq": 81, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|81|2022-08-18 13:48:20|32.24792", "sent": 81}
+{"status": "sent", "station": "P2", "seq": 81, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|81|2022-08-18 13:48:20|920.0", "sent": 81}
+{"status": "sent", "station": "P3", "seq": 81, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|81|2022-08-18 13:48:20|9266.0", "sent": 81}
+{"status": "accepted", "station": "P1", "seq": 81, "arrival": 81.05, "available": 81.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|81|2022-08-18 13:48:20|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 81, "arrival": 81.05, "available": 81.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|81|2022-08-18 13:48:20|920.0"}
+{"status": "accepted", "station": "P3", "seq": 81, "arrival": 81.05, "available": 81.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|81|2022-08-18 13:48:20|9266.0"}
+{"status": "sent", "station": "P1", "seq": 82, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|82|2022-08-18 13:48:21|32.24792", "sent": 82}
+{"status": "sent", "station": "P2", "seq": 82, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|82|2022-08-18 13:48:21|920.0", "sent": 82}
+{"status": "sent", "station": "P3", "seq": 82, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|82|2022-08-18 13:48:21|9263.0", "sent": 82}
+{"status": "accepted", "station": "P1", "seq": 82, "arrival": 82.05, "available": 82.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|82|2022-08-18 13:48:21|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 82, "arrival": 82.05, "available": 82.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|82|2022-08-18 13:48:21|920.0"}
+{"status": "accepted", "station": "P3", "seq": 82, "arrival": 82.05, "available": 82.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|82|2022-08-18 13:48:21|9263.0"}
+{"status": "sent", "station": "P1", "seq": 83, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|83|2022-08-18 13:48:22|32.24792", "sent": 83}
+{"status": "sent", "station": "P2", "seq": 83, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|83|2022-08-18 13:48:22|920.0", "sent": 83}
+{"status": "sent", "station": "P3", "seq": 83, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|83|2022-08-18 13:48:22|9274.0", "sent": 83}
+{"status": "accepted", "station": "P1", "seq": 83, "arrival": 83.05, "available": 83.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|83|2022-08-18 13:48:22|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 83, "arrival": 83.05, "available": 83.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|83|2022-08-18 13:48:22|920.0"}
+{"status": "accepted", "station": "P3", "seq": 83, "arrival": 83.05, "available": 83.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|83|2022-08-18 13:48:22|9274.0"}
+{"status": "sent", "station": "P1", "seq": 84, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|84|2022-08-18 13:48:23|32.24792", "sent": 84}
+{"status": "sent", "station": "P2", "seq": 84, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|84|2022-08-18 13:48:23|921.0", "sent": 84}
+{"status": "sent", "station": "P3", "seq": 84, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|84|2022-08-18 13:48:23|9276.0", "sent": 84}
+{"status": "accepted", "station": "P1", "seq": 84, "arrival": 84.05, "available": 84.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|84|2022-08-18 13:48:23|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 84, "arrival": 84.05, "available": 84.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|84|2022-08-18 13:48:23|921.0"}
+{"status": "accepted", "station": "P3", "seq": 84, "arrival": 84.05, "available": 84.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|84|2022-08-18 13:48:23|9276.0"}
+{"status": "sent", "station": "P1", "seq": 85, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|85|2022-08-18 13:48:24|32.23266", "sent": 85}
+{"status": "sent", "station": "P2", "seq": 85, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|85|2022-08-18 13:48:24|921.0", "sent": 85}
+{"status": "sent", "station": "P3", "seq": 85, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|85|2022-08-18 13:48:24|9291.0", "sent": 85}
+{"status": "accepted", "station": "P1", "seq": 85, "arrival": 85.05, "available": 85.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|85|2022-08-18 13:48:24|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 85, "arrival": 85.05, "available": 85.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|85|2022-08-18 13:48:24|921.0"}
+{"status": "accepted", "station": "P3", "seq": 85, "arrival": 85.05, "available": 85.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|85|2022-08-18 13:48:24|9291.0"}
+{"status": "sent", "station": "P1", "seq": 86, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|86|2022-08-18 13:48:25|32.24792", "sent": 86}
+{"status": "sent", "station": "P2", "seq": 86, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|86|2022-08-18 13:48:25|924.0", "sent": 86}
+{"status": "sent", "station": "P3", "seq": 86, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|86|2022-08-18 13:48:25|9291.0", "sent": 86}
+{"status": "accepted", "station": "P1", "seq": 86, "arrival": 86.05, "available": 86.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|86|2022-08-18 13:48:25|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 86, "arrival": 86.05, "available": 86.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|86|2022-08-18 13:48:25|924.0"}
+{"status": "accepted", "station": "P3", "seq": 86, "arrival": 86.05, "available": 86.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|86|2022-08-18 13:48:25|9291.0"}
+{"status": "sent", "station": "P1", "seq": 87, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|87|2022-08-18 13:48:26|32.26318", "sent": 87}
+{"status": "sent", "station": "P2", "seq": 87, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|87|2022-08-18 13:48:26|924.0", "sent": 87}
+{"status": "sent", "station": "P3", "seq": 87, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|87|2022-08-18 13:48:26|9296.0", "sent": 87}
+{"status": "accepted", "station": "P1", "seq": 87, "arrival": 87.05, "available": 87.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|87|2022-08-18 13:48:26|32.26318"}
+{"status": "accepted", "station": "P2", "seq": 87, "arrival": 87.05, "available": 87.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|87|2022-08-18 13:48:26|924.0"}
+{"status": "accepted", "station": "P3", "seq": 87, "arrival": 87.05, "available": 87.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|87|2022-08-18 13:48:26|9296.0"}
+{"status": "sent", "station": "P1", "seq": 88, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|88|2022-08-18 13:48:27|32.24792", "sent": 88}
+{"status": "sent", "station": "P2", "seq": 88, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|88|2022-08-18 13:48:27|922.0", "sent": 88}
+{"status": "sent", "station": "P3", "seq": 88, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|88|2022-08-18 13:48:27|9296.0", "sent": 88}
+{"status": "accepted", "station": "P1", "seq": 88, "arrival": 88.05, "available": 88.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|88|2022-08-18 13:48:27|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 88, "arrival": 88.05, "available": 88.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|88|2022-08-18 13:48:27|922.0"}
+{"status": "accepted", "station": "P3", "seq": 88, "arrival": 88.05, "available": 88.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|88|2022-08-18 13:48:27|9296.0"}
+{"status": "sent", "station": "P1", "seq": 89, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|89|2022-08-18 13:48:28|32.23266", "sent": 89}
+{"status": "sent", "station": "P2", "seq": 89, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|89|2022-08-18 13:48:28|922.0", "sent": 89}
+{"status": "sent", "station": "P3", "seq": 89, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|89|2022-08-18 13:48:28|9304.0", "sent": 89}
+{"status": "accepted", "station": "P1", "seq": 89, "arrival": 89.05, "available": 89.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|89|2022-08-18 13:48:28|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 89, "arrival": 89.05, "available": 89.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|89|2022-08-18 13:48:28|922.0"}
+{"status": "accepted", "station": "P3", "seq": 89, "arrival": 89.05, "available": 89.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|89|2022-08-18 13:48:28|9304.0"}
+{"status": "sent", "station": "P1", "seq": 90, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|90|2022-08-18 13:48:29|32.24792", "sent": 90}
+{"status": "sent", "station": "P2", "seq": 90, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|90|2022-08-18 13:48:29|922.0", "sent": 90}
+{"status": "sent", "station": "P3", "seq": 90, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|90|2022-08-18 13:48:29|9302.0", "sent": 90}
+{"status": "accepted", "station": "P1", "seq": 90, "arrival": 90.05, "available": 90.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|90|2022-08-18 13:48:29|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 90, "arrival": 90.05, "available": 90.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|90|2022-08-18 13:48:29|922.0"}
+{"status": "accepted", "station": "P3", "seq": 90, "arrival": 90.05, "available": 90.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|90|2022-08-18 13:48:29|9302.0"}
+{"status": "sent", "station": "P1", "seq": 91, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|91|2022-08-18 13:48:30|32.23266", "sent": 91}
+{"status": "sent", "station": "P2", "seq": 91, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|91|2022-08-18 13:48:30|921.0", "sent": 91}
+{"status": "sent", "station": "P3", "seq": 91, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|91|2022-08-18 13:48:30|9302.0", "sent": 91}
+{"status": "accepted", "station": "P1", "seq": 91, "arrival": 91.05, "available": 91.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|91|2022-08-18 13:48:30|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 91, "arrival": 91.05, "available": 91.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|91|2022-08-18 13:48:30|921.0"}
+{"status": "accepted", "station": "P3", "seq": 91, "arrival": 91.05, "available": 91.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|91|2022-08-18 13:48:30|9302.0"}
+{"status": "sent", "station": "P1", "seq": 92, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|92|2022-08-18 13:48:31|32.24792", "sent": 92}
+{"status": "sent", "station": "P2", "seq": 92, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|92|2022-08-18 13:48:31|921.0", "sent": 92}
+{"status": "sent", "station": "P3", "seq": 92, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|92|2022-08-18 13:48:31|9305.0", "sent": 92}
+{"status": "accepted", "station": "P1", "seq": 92, "arrival": 92.05, "available": 92.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|92|2022-08-18 13:48:31|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 92, "arrival": 92.05, "available": 92.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|92|2022-08-18 13:48:31|921.0"}
+{"status": "accepted", "station": "P3", "seq": 92, "arrival": 92.05, "available": 92.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|92|2022-08-18 13:48:31|9305.0"}
+{"status": "sent", "station": "P1", "seq": 93, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|93|2022-08-18 13:48:32|32.24792", "sent": 93}
+{"status": "sent", "station": "P2", "seq": 93, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|93|2022-08-18 13:48:32|922.0", "sent": 93}
+{"status": "sent", "station": "P3", "seq": 93, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|93|2022-08-18 13:48:32|9304.0", "sent": 93}
+{"status": "accepted", "station": "P1", "seq": 93, "arrival": 93.05, "available": 93.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|93|2022-08-18 13:48:32|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 93, "arrival": 93.05, "available": 93.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|93|2022-08-18 13:48:32|922.0"}
+{"status": "accepted", "station": "P3", "seq": 93, "arrival": 93.05, "available": 93.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|93|2022-08-18 13:48:32|9304.0"}
+{"status": "sent", "station": "P1", "seq": 94, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|94|2022-08-18 13:48:33|32.24792", "sent": 94}
+{"status": "sent", "station": "P2", "seq": 94, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|94|2022-08-18 13:48:33|922.0", "sent": 94}
+{"status": "sent", "station": "P3", "seq": 94, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|94|2022-08-18 13:48:33|9357.0", "sent": 94}
+{"status": "accepted", "station": "P1", "seq": 94, "arrival": 94.05, "available": 94.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|94|2022-08-18 13:48:33|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 94, "arrival": 94.05, "available": 94.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|94|2022-08-18 13:48:33|922.0"}
+{"status": "accepted", "station": "P3", "seq": 94, "arrival": 94.05, "available": 94.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|94|2022-08-18 13:48:33|9357.0"}
+{"status": "sent", "station": "P1", "seq": 95, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|95|2022-08-18 13:48:34|32.24792", "sent": 95}
+{"status": "sent", "station": "P2", "seq": 95, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|95|2022-08-18 13:48:34|922.0", "sent": 95}
+{"status": "sent", "station": "P3", "seq": 95, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|95|2022-08-18 13:48:34|9396.0", "sent": 95}
+{"status": "accepted", "station": "P1", "seq": 95, "arrival": 95.05, "available": 95.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|95|2022-08-18 13:48:34|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 95, "arrival": 95.05, "available": 95.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|95|2022-08-18 13:48:34|922.0"}
+{"status": "accepted", "station": "P3", "seq": 95, "arrival": 95.05, "available": 95.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|95|2022-08-18 13:48:34|9396.0"}
+{"status": "sent", "station": "P1", "seq": 96, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|96|2022-08-18 13:48:35|32.24792", "sent": 96}
+{"status": "sent", "station": "P2", "seq": 96, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|96|2022-08-18 13:48:35|922.0", "sent": 96}
+{"status": "sent", "station": "P3", "seq": 96, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|96|2022-08-18 13:48:35|9539.0", "sent": 96}
+{"status": "accepted", "station": "P1", "seq": 96, "arrival": 96.05, "available": 96.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|96|2022-08-18 13:48:35|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 96, "arrival": 96.05, "available": 96.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|96|2022-08-18 13:48:35|922.0"}
+{"status": "accepted", "station": "P3", "seq": 96, "arrival": 96.05, "available": 96.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|96|2022-08-18 13:48:35|9539.0"}
+{"status": "sent", "station": "P1", "seq": 97, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|97|2022-08-18 13:48:36|32.24792", "sent": 97}
+{"status": "sent", "station": "P2", "seq": 97, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|97|2022-08-18 13:48:36|921.0", "sent": 97}
+{"status": "sent", "station": "P3", "seq": 97, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|97|2022-08-18 13:48:36|9743.0", "sent": 97}
+{"status": "accepted", "station": "P1", "seq": 97, "arrival": 97.05, "available": 97.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|97|2022-08-18 13:48:36|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 97, "arrival": 97.05, "available": 97.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|97|2022-08-18 13:48:36|921.0"}
+{"status": "accepted", "station": "P3", "seq": 97, "arrival": 97.05, "available": 97.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|97|2022-08-18 13:48:36|9743.0"}
+{"status": "sent", "station": "P1", "seq": 98, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|98|2022-08-18 13:48:37|32.23266", "sent": 98}
+{"status": "sent", "station": "P2", "seq": 98, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|98|2022-08-18 13:48:37|922.0", "sent": 98}
+{"status": "sent", "station": "P3", "seq": 98, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|98|2022-08-18 13:48:37|9726.0", "sent": 98}
+{"status": "accepted", "station": "P1", "seq": 98, "arrival": 98.05, "available": 98.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|98|2022-08-18 13:48:37|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 98, "arrival": 98.05, "available": 98.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|98|2022-08-18 13:48:37|922.0"}
+{"status": "accepted", "station": "P3", "seq": 98, "arrival": 98.05, "available": 98.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|98|2022-08-18 13:48:37|9726.0"}
+{"status": "sent", "station": "P1", "seq": 99, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|99|2022-08-18 13:48:38|32.26318", "sent": 99}
+{"status": "sent", "station": "P2", "seq": 99, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|99|2022-08-18 13:48:38|922.0", "sent": 99}
+{"status": "sent", "station": "P3", "seq": 99, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|99|2022-08-18 13:48:38|9726.0", "sent": 99}
+{"status": "accepted", "station": "P1", "seq": 99, "arrival": 99.05, "available": 99.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|99|2022-08-18 13:48:38|32.26318"}
+{"status": "accepted", "station": "P2", "seq": 99, "arrival": 99.05, "available": 99.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|99|2022-08-18 13:48:38|922.0"}
+{"status": "accepted", "station": "P3", "seq": 99, "arrival": 99.05, "available": 99.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|99|2022-08-18 13:48:38|9726.0"}
+{"status": "sent", "station": "P1", "seq": 100, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|100|2022-08-18 13:48:39|32.23266", "sent": 100}
+{"status": "sent", "station": "P2", "seq": 100, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|100|2022-08-18 13:48:39|921.0", "sent": 100}
+{"status": "sent", "station": "P3", "seq": 100, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|100|2022-08-18 13:48:39|9768.0", "sent": 100}
+{"status": "accepted", "station": "P1", "seq": 100, "arrival": 100.05, "available": 100.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|100|2022-08-18 13:48:39|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 100, "arrival": 100.05, "available": 100.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|100|2022-08-18 13:48:39|921.0"}
+{"status": "accepted", "station": "P3", "seq": 100, "arrival": 100.05, "available": 100.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|100|2022-08-18 13:48:39|9768.0"}
+{"status": "sent", "station": "P1", "seq": 101, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|101|2022-08-18 13:48:40|32.23266", "sent": 101}
+{"status": "sent", "station": "P2", "seq": 101, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|101|2022-08-18 13:48:40|921.0", "sent": 101}
+{"status": "sent", "station": "P3", "seq": 101, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|101|2022-08-18 13:48:40|9812.0", "sent": 101}
+{"status": "accepted", "station": "P1", "seq": 101, "arrival": 101.05, "available": 101.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|101|2022-08-18 13:48:40|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 101, "arrival": 101.05, "available": 101.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|101|2022-08-18 13:48:40|921.0"}
+{"status": "accepted", "station": "P3", "seq": 101, "arrival": 101.05, "available": 101.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|101|2022-08-18 13:48:40|9812.0"}
+{"status": "sent", "station": "P1", "seq": 102, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|102|2022-08-18 13:48:41|32.24792", "sent": 102}
+{"status": "sent", "station": "P2", "seq": 102, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|102|2022-08-18 13:48:41|921.0", "sent": 102}
+{"status": "sent", "station": "P3", "seq": 102, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|102|2022-08-18 13:48:41|9897.0", "sent": 102}
+{"status": "accepted", "station": "P1", "seq": 102, "arrival": 102.05, "available": 102.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|102|2022-08-18 13:48:41|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 102, "arrival": 102.05, "available": 102.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|102|2022-08-18 13:48:41|921.0"}
+{"status": "accepted", "station": "P3", "seq": 102, "arrival": 102.05, "available": 102.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|102|2022-08-18 13:48:41|9897.0"}
+{"status": "sent", "station": "P1", "seq": 103, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|103|2022-08-18 13:48:42|32.24792", "sent": 103}
+{"status": "sent", "station": "P2", "seq": 103, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|103|2022-08-18 13:48:42|921.0", "sent": 103}
+{"status": "sent", "station": "P3", "seq": 103, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|103|2022-08-18 13:48:42|9983.0", "sent": 103}
+{"status": "accepted", "station": "P1", "seq": 103, "arrival": 103.05, "available": 103.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|103|2022-08-18 13:48:42|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 103, "arrival": 103.05, "available": 103.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|103|2022-08-18 13:48:42|921.0"}
+{"status": "accepted", "station": "P3", "seq": 103, "arrival": 103.05, "available": 103.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|103|2022-08-18 13:48:42|9983.0"}
+{"status": "sent", "station": "P1", "seq": 104, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|104|2022-08-18 13:48:43|32.26318", "sent": 104}
+{"status": "sent", "station": "P2", "seq": 104, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|104|2022-08-18 13:48:43|922.0", "sent": 104}
+{"status": "sent", "station": "P3", "seq": 104, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|104|2022-08-18 13:48:43|10072.0", "sent": 104}
+{"status": "accepted", "station": "P1", "seq": 104, "arrival": 104.05, "available": 104.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|104|2022-08-18 13:48:43|32.26318"}
+{"status": "accepted", "station": "P2", "seq": 104, "arrival": 104.05, "available": 104.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|104|2022-08-18 13:48:43|922.0"}
+{"status": "accepted", "station": "P3", "seq": 104, "arrival": 104.05, "available": 104.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|104|2022-08-18 13:48:43|10072.0"}
+{"status": "sent", "station": "P1", "seq": 105, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|105|2022-08-18 13:48:44|32.24792", "sent": 105}
+{"status": "sent", "station": "P2", "seq": 105, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|105|2022-08-18 13:48:44|923.0", "sent": 105}
+{"status": "sent", "station": "P3", "seq": 105, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|105|2022-08-18 13:48:44|10133.0", "sent": 105}
+{"status": "accepted", "station": "P1", "seq": 105, "arrival": 105.05, "available": 105.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|105|2022-08-18 13:48:44|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 105, "arrival": 105.05, "available": 105.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|105|2022-08-18 13:48:44|923.0"}
+{"status": "accepted", "station": "P3", "seq": 105, "arrival": 105.05, "available": 105.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|105|2022-08-18 13:48:44|10133.0"}
+{"status": "sent", "station": "P1", "seq": 106, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|106|2022-08-18 13:48:45|32.24792", "sent": 106}
+{"status": "sent", "station": "P2", "seq": 106, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|106|2022-08-18 13:48:45|923.0", "sent": 106}
+{"status": "sent", "station": "P3", "seq": 106, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|106|2022-08-18 13:48:45|10228.0", "sent": 106}
+{"status": "accepted", "station": "P1", "seq": 106, "arrival": 106.05, "available": 106.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|106|2022-08-18 13:48:45|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 106, "arrival": 106.05, "available": 106.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|106|2022-08-18 13:48:45|923.0"}
+{"status": "accepted", "station": "P3", "seq": 106, "arrival": 106.05, "available": 106.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|106|2022-08-18 13:48:45|10228.0"}
+{"status": "sent", "station": "P1", "seq": 107, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|107|2022-08-18 13:48:46|32.23266", "sent": 107}
+{"status": "sent", "station": "P2", "seq": 107, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|107|2022-08-18 13:48:46|922.0", "sent": 107}
+{"status": "sent", "station": "P3", "seq": 107, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|107|2022-08-18 13:48:46|10339.0", "sent": 107}
+{"status": "accepted", "station": "P1", "seq": 107, "arrival": 107.05, "available": 107.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|107|2022-08-18 13:48:46|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 107, "arrival": 107.05, "available": 107.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|107|2022-08-18 13:48:46|922.0"}
+{"status": "accepted", "station": "P3", "seq": 107, "arrival": 107.05, "available": 107.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|107|2022-08-18 13:48:46|10339.0"}
+{"status": "sent", "station": "P1", "seq": 108, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|108|2022-08-18 13:48:47|32.23266", "sent": 108}
+{"status": "sent", "station": "P2", "seq": 108, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|108|2022-08-18 13:48:47|921.0", "sent": 108}
+{"status": "sent", "station": "P3", "seq": 108, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|108|2022-08-18 13:48:47|10356.0", "sent": 108}
+{"status": "accepted", "station": "P1", "seq": 108, "arrival": 108.05, "available": 108.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|108|2022-08-18 13:48:47|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 108, "arrival": 108.05, "available": 108.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|108|2022-08-18 13:48:47|921.0"}
+{"status": "accepted", "station": "P3", "seq": 108, "arrival": 108.05, "available": 108.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|108|2022-08-18 13:48:47|10356.0"}
+{"status": "sent", "station": "P1", "seq": 109, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|109|2022-08-18 13:48:48|32.23266", "sent": 109}
+{"status": "sent", "station": "P2", "seq": 109, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|109|2022-08-18 13:48:48|922.0", "sent": 109}
+{"status": "sent", "station": "P3", "seq": 109, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|109|2022-08-18 13:48:48|10481.0", "sent": 109}
+{"status": "accepted", "station": "P1", "seq": 109, "arrival": 109.05, "available": 109.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|109|2022-08-18 13:48:48|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 109, "arrival": 109.05, "available": 109.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|109|2022-08-18 13:48:48|922.0"}
+{"status": "accepted", "station": "P3", "seq": 109, "arrival": 109.05, "available": 109.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|109|2022-08-18 13:48:48|10481.0"}
+{"status": "sent", "station": "P1", "seq": 110, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|110|2022-08-18 13:48:49|32.23266", "sent": 110}
+{"status": "sent", "station": "P2", "seq": 110, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|110|2022-08-18 13:48:49|922.0", "sent": 110}
+{"status": "sent", "station": "P3", "seq": 110, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|110|2022-08-18 13:48:49|10434.0", "sent": 110}
+{"status": "accepted", "station": "P1", "seq": 110, "arrival": 110.05, "available": 110.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|110|2022-08-18 13:48:49|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 110, "arrival": 110.05, "available": 110.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|110|2022-08-18 13:48:49|922.0"}
+{"status": "accepted", "station": "P3", "seq": 110, "arrival": 110.05, "available": 110.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|110|2022-08-18 13:48:49|10434.0"}
+{"status": "sent", "station": "P1", "seq": 111, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|111|2022-08-18 13:48:50|32.23266", "sent": 111}
+{"status": "sent", "station": "P2", "seq": 111, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|111|2022-08-18 13:48:50|922.0", "sent": 111}
+{"status": "sent", "station": "P3", "seq": 111, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|111|2022-08-18 13:48:50|10515.0", "sent": 111}
+{"status": "accepted", "station": "P1", "seq": 111, "arrival": 111.05, "available": 111.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|111|2022-08-18 13:48:50|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 111, "arrival": 111.05, "available": 111.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|111|2022-08-18 13:48:50|922.0"}
+{"status": "accepted", "station": "P3", "seq": 111, "arrival": 111.05, "available": 111.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|111|2022-08-18 13:48:50|10515.0"}
+{"status": "sent", "station": "P1", "seq": 112, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|112|2022-08-18 13:48:51|32.23266", "sent": 112}
+{"status": "sent", "station": "P2", "seq": 112, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|112|2022-08-18 13:48:51|922.0", "sent": 112}
+{"status": "sent", "station": "P3", "seq": 112, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|112|2022-08-18 13:48:51|10607.0", "sent": 112}
+{"status": "accepted", "station": "P1", "seq": 112, "arrival": 112.05, "available": 112.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|112|2022-08-18 13:48:51|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 112, "arrival": 112.05, "available": 112.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|112|2022-08-18 13:48:51|922.0"}
+{"status": "accepted", "station": "P3", "seq": 112, "arrival": 112.05, "available": 112.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|112|2022-08-18 13:48:51|10607.0"}
+{"status": "sent", "station": "P1", "seq": 113, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|113|2022-08-18 13:48:52|32.24792", "sent": 113}
+{"status": "sent", "station": "P2", "seq": 113, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|113|2022-08-18 13:48:52|921.0", "sent": 113}
+{"status": "sent", "station": "P3", "seq": 113, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|113|2022-08-18 13:48:52|10676.0", "sent": 113}
+{"status": "accepted", "station": "P1", "seq": 113, "arrival": 113.05, "available": 113.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|113|2022-08-18 13:48:52|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 113, "arrival": 113.05, "available": 113.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|113|2022-08-18 13:48:52|921.0"}
+{"status": "accepted", "station": "P3", "seq": 113, "arrival": 113.05, "available": 113.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|113|2022-08-18 13:48:52|10676.0"}
+{"status": "sent", "station": "P1", "seq": 114, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|114|2022-08-18 13:48:53|32.23266", "sent": 114}
+{"status": "sent", "station": "P2", "seq": 114, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|114|2022-08-18 13:48:53|921.0", "sent": 114}
+{"status": "sent", "station": "P3", "seq": 114, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|114|2022-08-18 13:48:53|10764.0", "sent": 114}
+{"status": "accepted", "station": "P1", "seq": 114, "arrival": 114.05, "available": 114.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|114|2022-08-18 13:48:53|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 114, "arrival": 114.05, "available": 114.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|114|2022-08-18 13:48:53|921.0"}
+{"status": "accepted", "station": "P3", "seq": 114, "arrival": 114.05, "available": 114.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|114|2022-08-18 13:48:53|10764.0"}
+{"status": "sent", "station": "P1", "seq": 115, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|115|2022-08-18 13:48:54|32.23266", "sent": 115}
+{"status": "sent", "station": "P2", "seq": 115, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|115|2022-08-18 13:48:54|921.0", "sent": 115}
+{"status": "sent", "station": "P3", "seq": 115, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|115|2022-08-18 13:48:54|10736.0", "sent": 115}
+{"status": "accepted", "station": "P1", "seq": 115, "arrival": 115.05, "available": 115.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|115|2022-08-18 13:48:54|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 115, "arrival": 115.05, "available": 115.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|115|2022-08-18 13:48:54|921.0"}
+{"status": "accepted", "station": "P3", "seq": 115, "arrival": 115.05, "available": 115.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|115|2022-08-18 13:48:54|10736.0"}
+{"status": "sent", "station": "P1", "seq": 116, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|116|2022-08-18 13:48:55|32.23266", "sent": 116}
+{"status": "sent", "station": "P2", "seq": 116, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|116|2022-08-18 13:48:55|921.0", "sent": 116}
+{"status": "sent", "station": "P3", "seq": 116, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|116|2022-08-18 13:48:55|10893.0", "sent": 116}
+{"status": "accepted", "station": "P1", "seq": 116, "arrival": 116.05, "available": 116.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|116|2022-08-18 13:48:55|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 116, "arrival": 116.05, "available": 116.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|116|2022-08-18 13:48:55|921.0"}
+{"status": "accepted", "station": "P3", "seq": 116, "arrival": 116.05, "available": 116.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|116|2022-08-18 13:48:55|10893.0"}
+{"status": "sent", "station": "P1", "seq": 117, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|117|2022-08-18 13:48:56|32.23266", "sent": 117}
+{"status": "sent", "station": "P2", "seq": 117, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|117|2022-08-18 13:48:56|922.0", "sent": 117}
+{"status": "sent", "station": "P3", "seq": 117, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|117|2022-08-18 13:48:56|10879.0", "sent": 117}
+{"status": "accepted", "station": "P1", "seq": 117, "arrival": 117.05, "available": 117.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|117|2022-08-18 13:48:56|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 117, "arrival": 117.05, "available": 117.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|117|2022-08-18 13:48:56|922.0"}
+{"status": "accepted", "station": "P3", "seq": 117, "arrival": 117.05, "available": 117.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|117|2022-08-18 13:48:56|10879.0"}
+{"status": "sent", "station": "P1", "seq": 118, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|118|2022-08-18 13:48:57|32.24792", "sent": 118}
+{"status": "sent", "station": "P2", "seq": 118, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|118|2022-08-18 13:48:57|921.0", "sent": 118}
+{"status": "sent", "station": "P3", "seq": 118, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|118|2022-08-18 13:48:57|10913.0", "sent": 118}
+{"status": "accepted", "station": "P1", "seq": 118, "arrival": 118.05, "available": 118.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|118|2022-08-18 13:48:57|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 118, "arrival": 118.05, "available": 118.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|118|2022-08-18 13:48:57|921.0"}
+{"status": "accepted", "station": "P3", "seq": 118, "arrival": 118.05, "available": 118.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|118|2022-08-18 13:48:57|10913.0"}
+{"status": "sent", "station": "P1", "seq": 119, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|119|2022-08-18 13:48:58|32.23266", "sent": 119}
+{"status": "sent", "station": "P2", "seq": 119, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|119|2022-08-18 13:48:58|921.0", "sent": 119}
+{"status": "sent", "station": "P3", "seq": 119, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|119|2022-08-18 13:48:58|10971.0", "sent": 119}
+{"status": "accepted", "station": "P1", "seq": 119, "arrival": 119.05, "available": 119.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|119|2022-08-18 13:48:58|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 119, "arrival": 119.05, "available": 119.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|119|2022-08-18 13:48:58|921.0"}
+{"status": "accepted", "station": "P3", "seq": 119, "arrival": 119.05, "available": 119.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|119|2022-08-18 13:48:58|10971.0"}
+{"status": "sent", "station": "P1", "seq": 120, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|120|2022-08-18 13:48:59|32.23266", "sent": 120}
+{"status": "sent", "station": "P2", "seq": 120, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|120|2022-08-18 13:48:59|922.0", "sent": 120}
+{"status": "sent", "station": "P3", "seq": 120, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|120|2022-08-18 13:48:59|11048.0", "sent": 120}
+{"status": "accepted", "station": "P1", "seq": 120, "arrival": 120.05, "available": 120.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|120|2022-08-18 13:48:59|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 120, "arrival": 120.05, "available": 120.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|120|2022-08-18 13:48:59|922.0"}
+{"status": "accepted", "station": "P3", "seq": 120, "arrival": 120.05, "available": 120.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|120|2022-08-18 13:48:59|11048.0"}
+{"status": "sent", "station": "P1", "seq": 121, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|121|2022-08-18 13:49:00|32.23266", "sent": 121}
+{"status": "sent", "station": "P2", "seq": 121, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|121|2022-08-18 13:49:00|923.0", "sent": 121}
+{"status": "sent", "station": "P3", "seq": 121, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|121|2022-08-18 13:49:00|11066.0", "sent": 121}
+{"status": "accepted", "station": "P1", "seq": 121, "arrival": 121.05, "available": 121.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|121|2022-08-18 13:49:00|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 121, "arrival": 121.05, "available": 121.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|121|2022-08-18 13:49:00|923.0"}
+{"status": "accepted", "station": "P3", "seq": 121, "arrival": 121.05, "available": 121.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|121|2022-08-18 13:49:00|11066.0"}
+{"status": "sent", "station": "P1", "seq": 122, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|122|2022-08-18 13:49:01|32.23266", "sent": 122}
+{"status": "sent", "station": "P2", "seq": 122, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|122|2022-08-18 13:49:01|922.0", "sent": 122}
+{"status": "sent", "station": "P3", "seq": 122, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|122|2022-08-18 13:49:01|11147.0", "sent": 122}
+{"status": "accepted", "station": "P1", "seq": 122, "arrival": 122.05, "available": 122.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|122|2022-08-18 13:49:01|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 122, "arrival": 122.05, "available": 122.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|122|2022-08-18 13:49:01|922.0"}
+{"status": "accepted", "station": "P3", "seq": 122, "arrival": 122.05, "available": 122.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|122|2022-08-18 13:49:01|11147.0"}
+{"status": "sent", "station": "P1", "seq": 123, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|123|2022-08-18 13:49:02|32.23266", "sent": 123}
+{"status": "sent", "station": "P2", "seq": 123, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|123|2022-08-18 13:49:02|923.0", "sent": 123}
+{"status": "sent", "station": "P3", "seq": 123, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|123|2022-08-18 13:49:02|11206.0", "sent": 123}
+{"status": "accepted", "station": "P1", "seq": 123, "arrival": 123.05, "available": 123.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|123|2022-08-18 13:49:02|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 123, "arrival": 123.05, "available": 123.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|123|2022-08-18 13:49:02|923.0"}
+{"status": "accepted", "station": "P3", "seq": 123, "arrival": 123.05, "available": 123.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|123|2022-08-18 13:49:02|11206.0"}
+{"status": "sent", "station": "P1", "seq": 124, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|124|2022-08-18 13:49:03|32.24792", "sent": 124}
+{"status": "sent", "station": "P2", "seq": 124, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|124|2022-08-18 13:49:03|923.0", "sent": 124}
+{"status": "sent", "station": "P3", "seq": 124, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|124|2022-08-18 13:49:03|11278.0", "sent": 124}
+{"status": "accepted", "station": "P1", "seq": 124, "arrival": 124.05, "available": 124.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|124|2022-08-18 13:49:03|32.24792"}
+{"status": "accepted", "station": "P2", "seq": 124, "arrival": 124.05, "available": 124.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|124|2022-08-18 13:49:03|923.0"}
+{"status": "accepted", "station": "P3", "seq": 124, "arrival": 124.05, "available": 124.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|124|2022-08-18 13:49:03|11278.0"}
+{"status": "sent", "station": "P1", "seq": 125, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|125|2022-08-18 13:49:04|32.23266", "sent": 125}
+{"status": "sent", "station": "P2", "seq": 125, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|125|2022-08-18 13:49:04|922.0", "sent": 125}
+{"status": "sent", "station": "P3", "seq": 125, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|125|2022-08-18 13:49:04|11312.0", "sent": 125}
+{"status": "accepted", "station": "P1", "seq": 125, "arrival": 125.05, "available": 125.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|125|2022-08-18 13:49:04|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 125, "arrival": 125.05, "available": 125.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|125|2022-08-18 13:49:04|922.0"}
+{"status": "accepted", "station": "P3", "seq": 125, "arrival": 125.05, "available": 125.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|125|2022-08-18 13:49:04|11312.0"}
+{"status": "sent", "station": "P1", "seq": 126, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|126|2022-08-18 13:49:05|32.23266", "sent": 126}
+{"status": "sent", "station": "P2", "seq": 126, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|126|2022-08-18 13:49:05|921.0", "sent": 126}
+{"status": "sent", "station": "P3", "seq": 126, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|126|2022-08-18 13:49:05|11409.0", "sent": 126}
+{"status": "accepted", "station": "P1", "seq": 126, "arrival": 126.05, "available": 126.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|126|2022-08-18 13:49:05|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 126, "arrival": 126.05, "available": 126.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|126|2022-08-18 13:49:05|921.0"}
+{"status": "accepted", "station": "P3", "seq": 126, "arrival": 126.05, "available": 126.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|126|2022-08-18 13:49:05|11409.0"}
+{"status": "sent", "station": "P1", "seq": 127, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|127|2022-08-18 13:49:06|32.23266", "sent": 127}
+{"status": "sent", "station": "P2", "seq": 127, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|127|2022-08-18 13:49:06|924.0", "sent": 127}
+{"status": "sent", "station": "P3", "seq": 127, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|127|2022-08-18 13:49:06|11434.0", "sent": 127}
+{"status": "accepted", "station": "P1", "seq": 127, "arrival": 127.05, "available": 127.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|127|2022-08-18 13:49:06|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 127, "arrival": 127.05, "available": 127.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|127|2022-08-18 13:49:06|924.0"}
+{"status": "accepted", "station": "P3", "seq": 127, "arrival": 127.05, "available": 127.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|127|2022-08-18 13:49:06|11434.0"}
+{"status": "sent", "station": "P1", "seq": 128, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|128|2022-08-18 13:49:07|32.21741", "sent": 128}
+{"status": "sent", "station": "P2", "seq": 128, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|128|2022-08-18 13:49:07|924.0", "sent": 128}
+{"status": "sent", "station": "P3", "seq": 128, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|128|2022-08-18 13:49:07|11434.0", "sent": 128}
+{"status": "accepted", "station": "P1", "seq": 128, "arrival": 128.05, "available": 128.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|128|2022-08-18 13:49:07|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 128, "arrival": 128.05, "available": 128.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|128|2022-08-18 13:49:07|924.0"}
+{"status": "accepted", "station": "P3", "seq": 128, "arrival": 128.05, "available": 128.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|128|2022-08-18 13:49:07|11434.0"}
+{"status": "sent", "station": "P1", "seq": 129, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|129|2022-08-18 13:49:08|32.23266", "sent": 129}
+{"status": "sent", "station": "P2", "seq": 129, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|129|2022-08-18 13:49:08|921.0", "sent": 129}
+{"status": "sent", "station": "P3", "seq": 129, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|129|2022-08-18 13:49:08|11475.0", "sent": 129}
+{"status": "accepted", "station": "P1", "seq": 129, "arrival": 129.05, "available": 129.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|129|2022-08-18 13:49:08|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 129, "arrival": 129.05, "available": 129.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|129|2022-08-18 13:49:08|921.0"}
+{"status": "accepted", "station": "P3", "seq": 129, "arrival": 129.05, "available": 129.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|129|2022-08-18 13:49:08|11475.0"}
+{"status": "sent", "station": "P1", "seq": 130, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|130|2022-08-18 13:49:09|32.21741", "sent": 130}
+{"status": "sent", "station": "P2", "seq": 130, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|130|2022-08-18 13:49:09|923.0", "sent": 130}
+{"status": "sent", "station": "P3", "seq": 130, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|130|2022-08-18 13:49:09|11707.0", "sent": 130}
+{"status": "accepted", "station": "P1", "seq": 130, "arrival": 130.05, "available": 130.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|130|2022-08-18 13:49:09|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 130, "arrival": 130.05, "available": 130.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|130|2022-08-18 13:49:09|923.0"}
+{"status": "accepted", "station": "P3", "seq": 130, "arrival": 130.05, "available": 130.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|130|2022-08-18 13:49:09|11707.0"}
+{"status": "sent", "station": "P1", "seq": 131, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|131|2022-08-18 13:49:10|32.23266", "sent": 131}
+{"status": "sent", "station": "P2", "seq": 131, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|131|2022-08-18 13:49:10|923.0", "sent": 131}
+{"status": "sent", "station": "P3", "seq": 131, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|131|2022-08-18 13:49:10|11770.0", "sent": 131}
+{"status": "accepted", "station": "P1", "seq": 131, "arrival": 131.05, "available": 131.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|131|2022-08-18 13:49:10|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 131, "arrival": 131.05, "available": 131.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|131|2022-08-18 13:49:10|923.0"}
+{"status": "accepted", "station": "P3", "seq": 131, "arrival": 131.05, "available": 131.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|131|2022-08-18 13:49:10|11770.0"}
+{"status": "sent", "station": "P1", "seq": 132, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|132|2022-08-18 13:49:11|32.21741", "sent": 132}
+{"status": "sent", "station": "P2", "seq": 132, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|132|2022-08-18 13:49:11|922.0", "sent": 132}
+{"status": "sent", "station": "P3", "seq": 132, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|132|2022-08-18 13:49:11|11721.0", "sent": 132}
+{"status": "accepted", "station": "P1", "seq": 132, "arrival": 132.05, "available": 132.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|132|2022-08-18 13:49:11|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 132, "arrival": 132.05, "available": 132.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|132|2022-08-18 13:49:11|922.0"}
+{"status": "accepted", "station": "P3", "seq": 132, "arrival": 132.05, "available": 132.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|132|2022-08-18 13:49:11|11721.0"}
+{"status": "sent", "station": "P1", "seq": 133, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|133|2022-08-18 13:49:12|32.23266", "sent": 133}
+{"status": "sent", "station": "P2", "seq": 133, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|133|2022-08-18 13:49:12|922.0", "sent": 133}
+{"status": "sent", "station": "P3", "seq": 133, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|133|2022-08-18 13:49:12|11635.0", "sent": 133}
+{"status": "accepted", "station": "P1", "seq": 133, "arrival": 133.05, "available": 133.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|133|2022-08-18 13:49:12|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 133, "arrival": 133.05, "available": 133.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|133|2022-08-18 13:49:12|922.0"}
+{"status": "accepted", "station": "P3", "seq": 133, "arrival": 133.05, "available": 133.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|133|2022-08-18 13:49:12|11635.0"}
+{"status": "sent", "station": "P1", "seq": 134, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|134|2022-08-18 13:49:13|32.21741", "sent": 134}
+{"status": "sent", "station": "P2", "seq": 134, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|134|2022-08-18 13:49:13|920.0", "sent": 134}
+{"status": "sent", "station": "P3", "seq": 134, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|134|2022-08-18 13:49:13|11585.0", "sent": 134}
+{"status": "accepted", "station": "P1", "seq": 134, "arrival": 134.05, "available": 134.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|134|2022-08-18 13:49:13|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 134, "arrival": 134.05, "available": 134.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|134|2022-08-18 13:49:13|920.0"}
+{"status": "accepted", "station": "P3", "seq": 134, "arrival": 134.05, "available": 134.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|134|2022-08-18 13:49:13|11585.0"}
+{"status": "sent", "station": "P1", "seq": 135, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|135|2022-08-18 13:49:14|32.23266", "sent": 135}
+{"status": "sent", "station": "P2", "seq": 135, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|135|2022-08-18 13:49:14|918.0", "sent": 135}
+{"status": "sent", "station": "P3", "seq": 135, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|135|2022-08-18 13:49:14|11548.0", "sent": 135}
+{"status": "accepted", "station": "P1", "seq": 135, "arrival": 135.05, "available": 135.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|135|2022-08-18 13:49:14|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 135, "arrival": 135.05, "available": 135.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|135|2022-08-18 13:49:14|918.0"}
+{"status": "accepted", "station": "P3", "seq": 135, "arrival": 135.05, "available": 135.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|135|2022-08-18 13:49:14|11548.0"}
+{"status": "sent", "station": "P1", "seq": 136, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|136|2022-08-18 13:49:15|32.21741", "sent": 136}
+{"status": "sent", "station": "P2", "seq": 136, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|136|2022-08-18 13:49:15|921.0", "sent": 136}
+{"status": "sent", "station": "P3", "seq": 136, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|136|2022-08-18 13:49:15|11514.0", "sent": 136}
+{"status": "accepted", "station": "P1", "seq": 136, "arrival": 136.05, "available": 136.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|136|2022-08-18 13:49:15|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 136, "arrival": 136.05, "available": 136.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|136|2022-08-18 13:49:15|921.0"}
+{"status": "accepted", "station": "P3", "seq": 136, "arrival": 136.05, "available": 136.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|136|2022-08-18 13:49:15|11514.0"}
+{"status": "sent", "station": "P1", "seq": 137, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|137|2022-08-18 13:49:16|32.21741", "sent": 137}
+{"status": "sent", "station": "P2", "seq": 137, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|137|2022-08-18 13:49:16|920.0", "sent": 137}
+{"status": "sent", "station": "P3", "seq": 137, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|137|2022-08-18 13:49:16|11522.0", "sent": 137}
+{"status": "accepted", "station": "P1", "seq": 137, "arrival": 137.05, "available": 137.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|137|2022-08-18 13:49:16|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 137, "arrival": 137.05, "available": 137.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|137|2022-08-18 13:49:16|920.0"}
+{"status": "accepted", "station": "P3", "seq": 137, "arrival": 137.05, "available": 137.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|137|2022-08-18 13:49:16|11522.0"}
+{"status": "sent", "station": "P1", "seq": 138, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|138|2022-08-18 13:49:17|32.21741", "sent": 138}
+{"status": "sent", "station": "P2", "seq": 138, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|138|2022-08-18 13:49:17|920.0", "sent": 138}
+{"status": "sent", "station": "P3", "seq": 138, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|138|2022-08-18 13:49:17|11586.0", "sent": 138}
+{"status": "accepted", "station": "P1", "seq": 138, "arrival": 138.05, "available": 138.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|138|2022-08-18 13:49:17|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 138, "arrival": 138.05, "available": 138.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|138|2022-08-18 13:49:17|920.0"}
+{"status": "accepted", "station": "P3", "seq": 138, "arrival": 138.05, "available": 138.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|138|2022-08-18 13:49:17|11586.0"}
+{"status": "sent", "station": "P1", "seq": 139, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|139|2022-08-18 13:49:18|32.21741", "sent": 139}
+{"status": "sent", "station": "P2", "seq": 139, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|139|2022-08-18 13:49:18|919.0", "sent": 139}
+{"status": "sent", "station": "P3", "seq": 139, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|139|2022-08-18 13:49:18|11681.0", "sent": 139}
+{"status": "accepted", "station": "P1", "seq": 139, "arrival": 139.05, "available": 139.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|139|2022-08-18 13:49:18|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 139, "arrival": 139.05, "available": 139.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|139|2022-08-18 13:49:18|919.0"}
+{"status": "accepted", "station": "P3", "seq": 139, "arrival": 139.05, "available": 139.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|139|2022-08-18 13:49:18|11681.0"}
+{"status": "sent", "station": "P1", "seq": 140, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|140|2022-08-18 13:49:19|32.20215", "sent": 140}
+{"status": "sent", "station": "P2", "seq": 140, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|140|2022-08-18 13:49:19|919.0", "sent": 140}
+{"status": "sent", "station": "P3", "seq": 140, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|140|2022-08-18 13:49:19|11751.0", "sent": 140}
+{"status": "accepted", "station": "P1", "seq": 140, "arrival": 140.05, "available": 140.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|140|2022-08-18 13:49:19|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 140, "arrival": 140.05, "available": 140.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|140|2022-08-18 13:49:19|919.0"}
+{"status": "accepted", "station": "P3", "seq": 140, "arrival": 140.05, "available": 140.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|140|2022-08-18 13:49:19|11751.0"}
+{"status": "sent", "station": "P1", "seq": 141, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|141|2022-08-18 13:49:20|32.21741", "sent": 141}
+{"status": "sent", "station": "P2", "seq": 141, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|141|2022-08-18 13:49:20|920.0", "sent": 141}
+{"status": "sent", "station": "P3", "seq": 141, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|141|2022-08-18 13:49:20|11864.0", "sent": 141}
+{"status": "accepted", "station": "P1", "seq": 141, "arrival": 141.05, "available": 141.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|141|2022-08-18 13:49:20|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 141, "arrival": 141.05, "available": 141.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|141|2022-08-18 13:49:20|920.0"}
+{"status": "accepted", "station": "P3", "seq": 141, "arrival": 141.05, "available": 141.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|141|2022-08-18 13:49:20|11864.0"}
+{"status": "sent", "station": "P1", "seq": 142, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|142|2022-08-18 13:49:21|32.21741", "sent": 142}
+{"status": "sent", "station": "P2", "seq": 142, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|142|2022-08-18 13:49:21|920.0", "sent": 142}
+{"status": "sent", "station": "P3", "seq": 142, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|142|2022-08-18 13:49:21|11870.0", "sent": 142}
+{"status": "accepted", "station": "P1", "seq": 142, "arrival": 142.05, "available": 142.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|142|2022-08-18 13:49:21|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 142, "arrival": 142.05, "available": 142.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|142|2022-08-18 13:49:21|920.0"}
+{"status": "accepted", "station": "P3", "seq": 142, "arrival": 142.05, "available": 142.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|142|2022-08-18 13:49:21|11870.0"}
+{"status": "sent", "station": "P1", "seq": 143, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|143|2022-08-18 13:49:22|32.23266", "sent": 143}
+{"status": "sent", "station": "P2", "seq": 143, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|143|2022-08-18 13:49:22|918.0", "sent": 143}
+{"status": "sent", "station": "P3", "seq": 143, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|143|2022-08-18 13:49:22|11867.0", "sent": 143}
+{"status": "accepted", "station": "P1", "seq": 143, "arrival": 143.05, "available": 143.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|143|2022-08-18 13:49:22|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 143, "arrival": 143.05, "available": 143.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|143|2022-08-18 13:49:22|918.0"}
+{"status": "accepted", "station": "P3", "seq": 143, "arrival": 143.05, "available": 143.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|143|2022-08-18 13:49:22|11867.0"}
+{"status": "sent", "station": "P1", "seq": 144, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|144|2022-08-18 13:49:23|32.21741", "sent": 144}
+{"status": "sent", "station": "P2", "seq": 144, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|144|2022-08-18 13:49:23|917.0", "sent": 144}
+{"status": "sent", "station": "P3", "seq": 144, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|144|2022-08-18 13:49:23|11848.0", "sent": 144}
+{"status": "accepted", "station": "P1", "seq": 144, "arrival": 144.05, "available": 144.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|144|2022-08-18 13:49:23|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 144, "arrival": 144.05, "available": 144.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|144|2022-08-18 13:49:23|917.0"}
+{"status": "accepted", "station": "P3", "seq": 144, "arrival": 144.05, "available": 144.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|144|2022-08-18 13:49:23|11848.0"}
+{"status": "sent", "station": "P1", "seq": 145, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|145|2022-08-18 13:49:24|32.23266", "sent": 145}
+{"status": "sent", "station": "P2", "seq": 145, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|145|2022-08-18 13:49:24|916.0", "sent": 145}
+{"status": "sent", "station": "P3", "seq": 145, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|145|2022-08-18 13:49:24|11806.0", "sent": 145}
+{"status": "accepted", "station": "P1", "seq": 145, "arrival": 145.05, "available": 145.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|145|2022-08-18 13:49:24|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 145, "arrival": 145.05, "available": 145.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|145|2022-08-18 13:49:24|916.0"}
+{"status": "accepted", "station": "P3", "seq": 145, "arrival": 145.05, "available": 145.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|145|2022-08-18 13:49:24|11806.0"}
+{"status": "sent", "station": "P1", "seq": 146, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|146|2022-08-18 13:49:25|32.23266", "sent": 146}
+{"status": "sent", "station": "P2", "seq": 146, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|146|2022-08-18 13:49:25|922.0", "sent": 146}
+{"status": "sent", "station": "P3", "seq": 146, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|146|2022-08-18 13:49:25|11726.0", "sent": 146}
+{"status": "accepted", "station": "P1", "seq": 146, "arrival": 146.05, "available": 146.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|146|2022-08-18 13:49:25|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 146, "arrival": 146.05, "available": 146.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|146|2022-08-18 13:49:25|922.0"}
+{"status": "accepted", "station": "P3", "seq": 146, "arrival": 146.05, "available": 146.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|146|2022-08-18 13:49:25|11726.0"}
+{"status": "sent", "station": "P1", "seq": 147, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|147|2022-08-18 13:49:26|32.23266", "sent": 147}
+{"status": "sent", "station": "P2", "seq": 147, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|147|2022-08-18 13:49:26|922.0", "sent": 147}
+{"status": "sent", "station": "P3", "seq": 147, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|147|2022-08-18 13:49:26|11699.0", "sent": 147}
+{"status": "accepted", "station": "P1", "seq": 147, "arrival": 147.05, "available": 147.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|147|2022-08-18 13:49:26|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 147, "arrival": 147.05, "available": 147.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|147|2022-08-18 13:49:26|922.0"}
+{"status": "accepted", "station": "P3", "seq": 147, "arrival": 147.05, "available": 147.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|147|2022-08-18 13:49:26|11699.0"}
+{"status": "sent", "station": "P1", "seq": 148, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|148|2022-08-18 13:49:27|32.21741", "sent": 148}
+{"status": "sent", "station": "P2", "seq": 148, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|148|2022-08-18 13:49:27|919.0", "sent": 148}
+{"status": "sent", "station": "P3", "seq": 148, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|148|2022-08-18 13:49:27|11592.0", "sent": 148}
+{"status": "accepted", "station": "P1", "seq": 148, "arrival": 148.05, "available": 148.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|148|2022-08-18 13:49:27|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 148, "arrival": 148.05, "available": 148.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|148|2022-08-18 13:49:27|919.0"}
+{"status": "accepted", "station": "P3", "seq": 148, "arrival": 148.05, "available": 148.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|148|2022-08-18 13:49:27|11592.0"}
+{"status": "sent", "station": "P1", "seq": 149, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|149|2022-08-18 13:49:28|32.21741", "sent": 149}
+{"status": "sent", "station": "P2", "seq": 149, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|149|2022-08-18 13:49:28|918.0", "sent": 149}
+{"status": "sent", "station": "P3", "seq": 149, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|149|2022-08-18 13:49:28|11573.0", "sent": 149}
+{"status": "accepted", "station": "P1", "seq": 149, "arrival": 149.05, "available": 149.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|149|2022-08-18 13:49:28|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 149, "arrival": 149.05, "available": 149.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|149|2022-08-18 13:49:28|918.0"}
+{"status": "accepted", "station": "P3", "seq": 149, "arrival": 149.05, "available": 149.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|149|2022-08-18 13:49:28|11573.0"}
+{"status": "sent", "station": "P1", "seq": 150, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|150|2022-08-18 13:49:29|32.23266", "sent": 150}
+{"status": "sent", "station": "P2", "seq": 150, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|150|2022-08-18 13:49:29|918.0", "sent": 150}
+{"status": "sent", "station": "P3", "seq": 150, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|150|2022-08-18 13:49:29|11475.0", "sent": 150}
+{"status": "accepted", "station": "P1", "seq": 150, "arrival": 150.05, "available": 150.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|150|2022-08-18 13:49:29|32.23266"}
+{"status": "accepted", "station": "P2", "seq": 150, "arrival": 150.05, "available": 150.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|150|2022-08-18 13:49:29|918.0"}
+{"status": "accepted", "station": "P3", "seq": 150, "arrival": 150.05, "available": 150.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|150|2022-08-18 13:49:29|11475.0"}
+{"status": "sent", "station": "P1", "seq": 151, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|151|2022-08-18 13:49:30|32.20215", "sent": 151}
+{"status": "sent", "station": "P2", "seq": 151, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|151|2022-08-18 13:49:30|918.0", "sent": 151}
+{"status": "sent", "station": "P3", "seq": 151, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|151|2022-08-18 13:49:30|11507.0", "sent": 151}
+{"status": "accepted", "station": "P1", "seq": 151, "arrival": 151.05, "available": 151.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|151|2022-08-18 13:49:30|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 151, "arrival": 151.05, "available": 151.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|151|2022-08-18 13:49:30|918.0"}
+{"status": "accepted", "station": "P3", "seq": 151, "arrival": 151.05, "available": 151.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|151|2022-08-18 13:49:30|11507.0"}
+{"status": "sent", "station": "P1", "seq": 152, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|152|2022-08-18 13:49:31|32.21741", "sent": 152}
+{"status": "sent", "station": "P2", "seq": 152, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|152|2022-08-18 13:49:31|918.0", "sent": 152}
+{"status": "sent", "station": "P3", "seq": 152, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|152|2022-08-18 13:49:31|11369.0", "sent": 152}
+{"status": "accepted", "station": "P1", "seq": 152, "arrival": 152.05, "available": 152.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|152|2022-08-18 13:49:31|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 152, "arrival": 152.05, "available": 152.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|152|2022-08-18 13:49:31|918.0"}
+{"status": "accepted", "station": "P3", "seq": 152, "arrival": 152.05, "available": 152.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|152|2022-08-18 13:49:31|11369.0"}
+{"status": "sent", "station": "P1", "seq": 153, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|153|2022-08-18 13:49:32|32.21741", "sent": 153}
+{"status": "sent", "station": "P2", "seq": 153, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|153|2022-08-18 13:49:32|918.0", "sent": 153}
+{"status": "sent", "station": "P3", "seq": 153, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|153|2022-08-18 13:49:32|11221.0", "sent": 153}
+{"status": "accepted", "station": "P1", "seq": 153, "arrival": 153.05, "available": 153.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|153|2022-08-18 13:49:32|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 153, "arrival": 153.05, "available": 153.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|153|2022-08-18 13:49:32|918.0"}
+{"status": "accepted", "station": "P3", "seq": 153, "arrival": 153.05, "available": 153.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|153|2022-08-18 13:49:32|11221.0"}
+{"status": "sent", "station": "P1", "seq": 154, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|154|2022-08-18 13:49:33|32.21741", "sent": 154}
+{"status": "sent", "station": "P2", "seq": 154, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|154|2022-08-18 13:49:33|919.0", "sent": 154}
+{"status": "sent", "station": "P3", "seq": 154, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|154|2022-08-18 13:49:33|11271.0", "sent": 154}
+{"status": "accepted", "station": "P1", "seq": 154, "arrival": 154.05, "available": 154.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|154|2022-08-18 13:49:33|32.21741"}
+{"status": "accepted", "station": "P2", "seq": 154, "arrival": 154.05, "available": 154.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|154|2022-08-18 13:49:33|919.0"}
+{"status": "accepted", "station": "P3", "seq": 154, "arrival": 154.05, "available": 154.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|154|2022-08-18 13:49:33|11271.0"}
+{"status": "sent", "station": "P1", "seq": 155, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|155|2022-08-18 13:49:34|32.20215", "sent": 155}
+{"status": "sent", "station": "P2", "seq": 155, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|155|2022-08-18 13:49:34|917.0", "sent": 155}
+{"status": "sent", "station": "P3", "seq": 155, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|155|2022-08-18 13:49:34|11171.0", "sent": 155}
+{"status": "accepted", "station": "P1", "seq": 155, "arrival": 155.05, "available": 155.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|155|2022-08-18 13:49:34|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 155, "arrival": 155.05, "available": 155.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|155|2022-08-18 13:49:34|917.0"}
+{"status": "accepted", "station": "P3", "seq": 155, "arrival": 155.05, "available": 155.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|155|2022-08-18 13:49:34|11171.0"}
+{"status": "sent", "station": "P1", "seq": 156, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|156|2022-08-18 13:49:35|32.20215", "sent": 156}
+{"status": "sent", "station": "P2", "seq": 156, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|156|2022-08-18 13:49:35|917.0", "sent": 156}
+{"status": "sent", "station": "P3", "seq": 156, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|156|2022-08-18 13:49:35|11197.0", "sent": 156}
+{"status": "accepted", "station": "P1", "seq": 156, "arrival": 156.05, "available": 156.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|156|2022-08-18 13:49:35|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 156, "arrival": 156.05, "available": 156.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|156|2022-08-18 13:49:35|917.0"}
+{"status": "accepted", "station": "P3", "seq": 156, "arrival": 156.05, "available": 156.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|156|2022-08-18 13:49:35|11197.0"}
+{"status": "sent", "station": "P1", "seq": 157, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|157|2022-08-18 13:49:36|32.20215", "sent": 157}
+{"status": "sent", "station": "P2", "seq": 157, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|157|2022-08-18 13:49:36|918.0", "sent": 157}
+{"status": "sent", "station": "P3", "seq": 157, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|157|2022-08-18 13:49:36|11097.0", "sent": 157}
+{"status": "accepted", "station": "P1", "seq": 157, "arrival": 157.05, "available": 157.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|157|2022-08-18 13:49:36|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 157, "arrival": 157.05, "available": 157.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|157|2022-08-18 13:49:36|918.0"}
+{"status": "accepted", "station": "P3", "seq": 157, "arrival": 157.05, "available": 157.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|157|2022-08-18 13:49:36|11097.0"}
+{"status": "sent", "station": "P1", "seq": 158, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|158|2022-08-18 13:49:37|32.20215", "sent": 158}
+{"status": "sent", "station": "P2", "seq": 158, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|158|2022-08-18 13:49:37|918.0", "sent": 158}
+{"status": "sent", "station": "P3", "seq": 158, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|158|2022-08-18 13:49:37|11095.0", "sent": 158}
+{"status": "accepted", "station": "P1", "seq": 158, "arrival": 158.05, "available": 158.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|158|2022-08-18 13:49:37|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 158, "arrival": 158.05, "available": 158.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|158|2022-08-18 13:49:37|918.0"}
+{"status": "accepted", "station": "P3", "seq": 158, "arrival": 158.05, "available": 158.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|158|2022-08-18 13:49:37|11095.0"}
+{"status": "sent", "station": "P1", "seq": 159, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|159|2022-08-18 13:49:38|32.20215", "sent": 159}
+{"status": "sent", "station": "P2", "seq": 159, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|159|2022-08-18 13:49:38|917.0", "sent": 159}
+{"status": "sent", "station": "P3", "seq": 159, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|159|2022-08-18 13:49:38|11095.0", "sent": 159}
+{"status": "accepted", "station": "P1", "seq": 159, "arrival": 159.05, "available": 159.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|159|2022-08-18 13:49:38|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 159, "arrival": 159.05, "available": 159.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|159|2022-08-18 13:49:38|917.0"}
+{"status": "accepted", "station": "P3", "seq": 159, "arrival": 159.05, "available": 159.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|159|2022-08-18 13:49:38|11095.0"}
+{"status": "sent", "station": "P1", "seq": 160, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|160|2022-08-18 13:49:39|32.20215", "sent": 160}
+{"status": "sent", "station": "P2", "seq": 160, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|160|2022-08-18 13:49:39|917.0", "sent": 160}
+{"status": "sent", "station": "P3", "seq": 160, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|160|2022-08-18 13:49:39|11059.0", "sent": 160}
+{"status": "accepted", "station": "P1", "seq": 160, "arrival": 160.05, "available": 160.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|160|2022-08-18 13:49:39|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 160, "arrival": 160.05, "available": 160.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|160|2022-08-18 13:49:39|917.0"}
+{"status": "accepted", "station": "P3", "seq": 160, "arrival": 160.05, "available": 160.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|160|2022-08-18 13:49:39|11059.0"}
+{"status": "sent", "station": "P1", "seq": 161, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|161|2022-08-18 13:49:40|32.20215", "sent": 161}
+{"status": "sent", "station": "P2", "seq": 161, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|161|2022-08-18 13:49:40|918.0", "sent": 161}
+{"status": "sent", "station": "P3", "seq": 161, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|161|2022-08-18 13:49:40|11041.0", "sent": 161}
+{"status": "accepted", "station": "P1", "seq": 161, "arrival": 161.05, "available": 161.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|161|2022-08-18 13:49:40|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 161, "arrival": 161.05, "available": 161.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|161|2022-08-18 13:49:40|918.0"}
+{"status": "accepted", "station": "P3", "seq": 161, "arrival": 161.05, "available": 161.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|161|2022-08-18 13:49:40|11041.0"}
+{"status": "sent", "station": "P1", "seq": 162, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|162|2022-08-18 13:49:41|32.18689", "sent": 162}
+{"status": "sent", "station": "P2", "seq": 162, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|162|2022-08-18 13:49:41|918.0", "sent": 162}
+{"status": "sent", "station": "P3", "seq": 162, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|162|2022-08-18 13:49:41|11022.0", "sent": 162}
+{"status": "accepted", "station": "P1", "seq": 162, "arrival": 162.05, "available": 162.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|162|2022-08-18 13:49:41|32.18689"}
+{"status": "accepted", "station": "P2", "seq": 162, "arrival": 162.05, "available": 162.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|162|2022-08-18 13:49:41|918.0"}
+{"status": "accepted", "station": "P3", "seq": 162, "arrival": 162.05, "available": 162.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|162|2022-08-18 13:49:41|11022.0"}
+{"status": "sent", "station": "P1", "seq": 163, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|163|2022-08-18 13:49:42|32.20215", "sent": 163}
+{"status": "sent", "station": "P2", "seq": 163, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|163|2022-08-18 13:49:42|918.0", "sent": 163}
+{"status": "sent", "station": "P3", "seq": 163, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|163|2022-08-18 13:49:42|11007.0", "sent": 163}
+{"status": "accepted", "station": "P1", "seq": 163, "arrival": 163.05, "available": 163.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|163|2022-08-18 13:49:42|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 163, "arrival": 163.05, "available": 163.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|163|2022-08-18 13:49:42|918.0"}
+{"status": "accepted", "station": "P3", "seq": 163, "arrival": 163.05, "available": 163.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|163|2022-08-18 13:49:42|11007.0"}
+{"status": "sent", "station": "P1", "seq": 164, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|164|2022-08-18 13:49:43|32.20215", "sent": 164}
+{"status": "sent", "station": "P2", "seq": 164, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|164|2022-08-18 13:49:43|919.0", "sent": 164}
+{"status": "sent", "station": "P3", "seq": 164, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|164|2022-08-18 13:49:43|10988.0", "sent": 164}
+{"status": "accepted", "station": "P1", "seq": 164, "arrival": 164.05, "available": 164.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|164|2022-08-18 13:49:43|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 164, "arrival": 164.05, "available": 164.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|164|2022-08-18 13:49:43|919.0"}
+{"status": "accepted", "station": "P3", "seq": 164, "arrival": 164.05, "available": 164.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|164|2022-08-18 13:49:43|10988.0"}
+{"status": "sent", "station": "P1", "seq": 165, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|165|2022-08-18 13:49:44|32.17162", "sent": 165}
+{"status": "sent", "station": "P2", "seq": 165, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|165|2022-08-18 13:49:44|919.0", "sent": 165}
+{"status": "sent", "station": "P3", "seq": 165, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|165|2022-08-18 13:49:44|10952.0", "sent": 165}
+{"status": "accepted", "station": "P1", "seq": 165, "arrival": 165.05, "available": 165.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|165|2022-08-18 13:49:44|32.17162"}
+{"status": "accepted", "station": "P2", "seq": 165, "arrival": 165.05, "available": 165.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|165|2022-08-18 13:49:44|919.0"}
+{"status": "accepted", "station": "P3", "seq": 165, "arrival": 165.05, "available": 165.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|165|2022-08-18 13:49:44|10952.0"}
+{"status": "sent", "station": "P1", "seq": 166, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|166|2022-08-18 13:49:45|32.18689", "sent": 166}
+{"status": "sent", "station": "P2", "seq": 166, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|166|2022-08-18 13:49:45|918.0", "sent": 166}
+{"status": "sent", "station": "P3", "seq": 166, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|166|2022-08-18 13:49:45|10953.0", "sent": 166}
+{"status": "accepted", "station": "P1", "seq": 166, "arrival": 166.05, "available": 166.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|166|2022-08-18 13:49:45|32.18689"}
+{"status": "accepted", "station": "P2", "seq": 166, "arrival": 166.05, "available": 166.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|166|2022-08-18 13:49:45|918.0"}
+{"status": "accepted", "station": "P3", "seq": 166, "arrival": 166.05, "available": 166.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|166|2022-08-18 13:49:45|10953.0"}
+{"status": "sent", "station": "P1", "seq": 167, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|167|2022-08-18 13:49:46|32.18689", "sent": 167}
+{"status": "sent", "station": "P2", "seq": 167, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|167|2022-08-18 13:49:46|917.0", "sent": 167}
+{"status": "sent", "station": "P3", "seq": 167, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|167|2022-08-18 13:49:46|10959.0", "sent": 167}
+{"status": "accepted", "station": "P1", "seq": 167, "arrival": 167.05, "available": 167.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|167|2022-08-18 13:49:46|32.18689"}
+{"status": "accepted", "station": "P2", "seq": 167, "arrival": 167.05, "available": 167.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|167|2022-08-18 13:49:46|917.0"}
+{"status": "accepted", "station": "P3", "seq": 167, "arrival": 167.05, "available": 167.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|167|2022-08-18 13:49:46|10959.0"}
+{"status": "sent", "station": "P1", "seq": 168, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|168|2022-08-18 13:49:47|32.18689", "sent": 168}
+{"status": "sent", "station": "P2", "seq": 168, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|168|2022-08-18 13:49:47|918.0", "sent": 168}
+{"status": "sent", "station": "P3", "seq": 168, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|168|2022-08-18 13:49:47|10942.0", "sent": 168}
+{"status": "accepted", "station": "P1", "seq": 168, "arrival": 168.05, "available": 168.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|168|2022-08-18 13:49:47|32.18689"}
+{"status": "accepted", "station": "P2", "seq": 168, "arrival": 168.05, "available": 168.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|168|2022-08-18 13:49:47|918.0"}
+{"status": "accepted", "station": "P3", "seq": 168, "arrival": 168.05, "available": 168.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|168|2022-08-18 13:49:47|10942.0"}
+{"status": "sent", "station": "P1", "seq": 169, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|169|2022-08-18 13:49:48|32.18689", "sent": 169}
+{"status": "sent", "station": "P2", "seq": 169, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|169|2022-08-18 13:49:48|919.0", "sent": 169}
+{"status": "sent", "station": "P3", "seq": 169, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|169|2022-08-18 13:49:48|10935.0", "sent": 169}
+{"status": "accepted", "station": "P1", "seq": 169, "arrival": 169.05, "available": 169.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|169|2022-08-18 13:49:48|32.18689"}
+{"status": "accepted", "station": "P2", "seq": 169, "arrival": 169.05, "available": 169.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|169|2022-08-18 13:49:48|919.0"}
+{"status": "accepted", "station": "P3", "seq": 169, "arrival": 169.05, "available": 169.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|169|2022-08-18 13:49:48|10935.0"}
+{"status": "sent", "station": "P1", "seq": 170, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|170|2022-08-18 13:49:49|32.18689", "sent": 170}
+{"status": "sent", "station": "P2", "seq": 170, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|170|2022-08-18 13:49:49|919.0", "sent": 170}
+{"status": "sent", "station": "P3", "seq": 170, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|170|2022-08-18 13:49:49|10948.0", "sent": 170}
+{"status": "accepted", "station": "P1", "seq": 170, "arrival": 170.05, "available": 170.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|170|2022-08-18 13:49:49|32.18689"}
+{"status": "accepted", "station": "P2", "seq": 170, "arrival": 170.05, "available": 170.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|170|2022-08-18 13:49:49|919.0"}
+{"status": "accepted", "station": "P3", "seq": 170, "arrival": 170.05, "available": 170.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|170|2022-08-18 13:49:49|10948.0"}
+{"status": "sent", "station": "P1", "seq": 171, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|171|2022-08-18 13:49:50|32.18689", "sent": 171}
+{"status": "sent", "station": "P2", "seq": 171, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|171|2022-08-18 13:49:50|918.0", "sent": 171}
+{"status": "sent", "station": "P3", "seq": 171, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|171|2022-08-18 13:49:50|10913.0", "sent": 171}
+{"status": "accepted", "station": "P1", "seq": 171, "arrival": 171.05, "available": 171.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|171|2022-08-18 13:49:50|32.18689"}
+{"status": "accepted", "station": "P2", "seq": 171, "arrival": 171.05, "available": 171.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|171|2022-08-18 13:49:50|918.0"}
+{"status": "accepted", "station": "P3", "seq": 171, "arrival": 171.05, "available": 171.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|171|2022-08-18 13:49:50|10913.0"}
+{"status": "sent", "station": "P1", "seq": 172, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|172|2022-08-18 13:49:51|32.18689", "sent": 172}
+{"status": "sent", "station": "P2", "seq": 172, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|172|2022-08-18 13:49:51|917.0", "sent": 172}
+{"status": "sent", "station": "P3", "seq": 172, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|172|2022-08-18 13:49:51|10897.0", "sent": 172}
+{"status": "accepted", "station": "P1", "seq": 172, "arrival": 172.05, "available": 172.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|172|2022-08-18 13:49:51|32.18689"}
+{"status": "accepted", "station": "P2", "seq": 172, "arrival": 172.05, "available": 172.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|172|2022-08-18 13:49:51|917.0"}
+{"status": "accepted", "station": "P3", "seq": 172, "arrival": 172.05, "available": 172.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|172|2022-08-18 13:49:51|10897.0"}
+{"status": "sent", "station": "P1", "seq": 173, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|173|2022-08-18 13:49:52|32.20215", "sent": 173}
+{"status": "sent", "station": "P2", "seq": 173, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|173|2022-08-18 13:49:52|918.0", "sent": 173}
+{"status": "sent", "station": "P3", "seq": 173, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|173|2022-08-18 13:49:52|10946.0", "sent": 173}
+{"status": "accepted", "station": "P1", "seq": 173, "arrival": 173.05, "available": 173.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|173|2022-08-18 13:49:52|32.20215"}
+{"status": "accepted", "station": "P2", "seq": 173, "arrival": 173.05, "available": 173.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|173|2022-08-18 13:49:52|918.0"}
+{"status": "accepted", "station": "P3", "seq": 173, "arrival": 173.05, "available": 173.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|173|2022-08-18 13:49:52|10946.0"}
+{"status": "sent", "station": "P1", "seq": 174, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|174|2022-08-18 13:49:53|32.17162", "sent": 174}
+{"status": "sent", "station": "P2", "seq": 174, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|174|2022-08-18 13:49:53|918.0", "sent": 174}
+{"status": "sent", "station": "P3", "seq": 174, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|174|2022-08-18 13:49:53|10907.0", "sent": 174}
+{"status": "accepted", "station": "P1", "seq": 174, "arrival": 174.05, "available": 174.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|174|2022-08-18 13:49:53|32.17162"}
+{"status": "accepted", "station": "P2", "seq": 174, "arrival": 174.05, "available": 174.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|174|2022-08-18 13:49:53|918.0"}
+{"status": "accepted", "station": "P3", "seq": 174, "arrival": 174.05, "available": 174.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|174|2022-08-18 13:49:53|10907.0"}
+{"status": "sent", "station": "P1", "seq": 175, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|175|2022-08-18 13:49:54|32.17162", "sent": 175}
+{"status": "sent", "station": "P2", "seq": 175, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|175|2022-08-18 13:49:54|918.0", "sent": 175}
+{"status": "sent", "station": "P3", "seq": 175, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|175|2022-08-18 13:49:54|10909.0", "sent": 175}
+{"status": "accepted", "station": "P1", "seq": 175, "arrival": 175.05, "available": 175.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|175|2022-08-18 13:49:54|32.17162"}
+{"status": "accepted", "station": "P2", "seq": 175, "arrival": 175.05, "available": 175.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|175|2022-08-18 13:49:54|918.0"}
+{"status": "accepted", "station": "P3", "seq": 175, "arrival": 175.05, "available": 175.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|175|2022-08-18 13:49:54|10909.0"}
+{"status": "sent", "station": "P1", "seq": 176, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|176|2022-08-18 13:49:55|32.17162", "sent": 176}
+{"status": "sent", "station": "P2", "seq": 176, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|176|2022-08-18 13:49:55|918.0", "sent": 176}
+{"status": "sent", "station": "P3", "seq": 176, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|176|2022-08-18 13:49:55|10906.0", "sent": 176}
+{"status": "accepted", "station": "P1", "seq": 176, "arrival": 176.05, "available": 176.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|176|2022-08-18 13:49:55|32.17162"}
+{"status": "accepted", "station": "P2", "seq": 176, "arrival": 176.05, "available": 176.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|176|2022-08-18 13:49:55|918.0"}
+{"status": "accepted", "station": "P3", "seq": 176, "arrival": 176.05, "available": 176.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|176|2022-08-18 13:49:55|10906.0"}
+{"status": "sent", "station": "P1", "seq": 177, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|177|2022-08-18 13:49:56|32.17162", "sent": 177}
+{"status": "sent", "station": "P2", "seq": 177, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|177|2022-08-18 13:49:56|917.0", "sent": 177}
+{"status": "sent", "station": "P3", "seq": 177, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|177|2022-08-18 13:49:56|10903.0", "sent": 177}
+{"status": "accepted", "station": "P1", "seq": 177, "arrival": 177.05, "available": 177.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|177|2022-08-18 13:49:56|32.17162"}
+{"status": "accepted", "station": "P2", "seq": 177, "arrival": 177.05, "available": 177.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|177|2022-08-18 13:49:56|917.0"}
+{"status": "accepted", "station": "P3", "seq": 177, "arrival": 177.05, "available": 177.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|177|2022-08-18 13:49:56|10903.0"}
+{"status": "sent", "station": "P1", "seq": 178, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|178|2022-08-18 13:49:57|32.15637", "sent": 178}
+{"status": "sent", "station": "P2", "seq": 178, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|178|2022-08-18 13:49:57|918.0", "sent": 178}
+{"status": "sent", "station": "P3", "seq": 178, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|178|2022-08-18 13:49:57|10880.0", "sent": 178}
+{"status": "accepted", "station": "P1", "seq": 178, "arrival": 178.05, "available": 178.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|178|2022-08-18 13:49:57|32.15637"}
+{"status": "accepted", "station": "P2", "seq": 178, "arrival": 178.05, "available": 178.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|178|2022-08-18 13:49:57|918.0"}
+{"status": "accepted", "station": "P3", "seq": 178, "arrival": 178.05, "available": 178.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|178|2022-08-18 13:49:57|10880.0"}
+{"status": "sent", "station": "P1", "seq": 179, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|179|2022-08-18 13:49:58|32.17162", "sent": 179}
+{"status": "sent", "station": "P2", "seq": 179, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|179|2022-08-18 13:49:58|918.0", "sent": 179}
+{"status": "sent", "station": "P3", "seq": 179, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|179|2022-08-18 13:49:58|10894.0", "sent": 179}
+{"status": "accepted", "station": "P1", "seq": 179, "arrival": 179.05, "available": 179.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|179|2022-08-18 13:49:58|32.17162"}
+{"status": "accepted", "station": "P2", "seq": 179, "arrival": 179.05, "available": 179.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|179|2022-08-18 13:49:58|918.0"}
+{"status": "accepted", "station": "P3", "seq": 179, "arrival": 179.05, "available": 179.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|179|2022-08-18 13:49:58|10894.0"}
+{"status": "sent", "station": "P1", "seq": 180, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|180|2022-08-18 13:49:59|32.18689", "sent": 180}
+{"status": "sent", "station": "P2", "seq": 180, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|180|2022-08-18 13:49:59|920.0", "sent": 180}
+{"status": "sent", "station": "P3", "seq": 180, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|180|2022-08-18 13:49:59|10890.0", "sent": 180}
+{"status": "accepted", "station": "P1", "seq": 180, "arrival": 180.05, "available": 180.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|180|2022-08-18 13:49:59|32.18689"}
+{"status": "accepted", "station": "P2", "seq": 180, "arrival": 180.05, "available": 180.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|180|2022-08-18 13:49:59|920.0"}
+{"status": "accepted", "station": "P3", "seq": 180, "arrival": 180.05, "available": 180.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|180|2022-08-18 13:49:59|10890.0"}
+{"status": "sent", "station": "P1", "seq": 181, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|181|2022-08-18 13:50:00|32.15637", "sent": 181}
+{"status": "sent", "station": "P2", "seq": 181, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|181|2022-08-18 13:50:00|919.0", "sent": 181}
+{"status": "sent", "station": "P3", "seq": 181, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|181|2022-08-18 13:50:00|10872.0", "sent": 181}
+{"status": "accepted", "station": "P1", "seq": 181, "arrival": 181.05, "available": 181.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|181|2022-08-18 13:50:00|32.15637"}
+{"status": "accepted", "station": "P2", "seq": 181, "arrival": 181.05, "available": 181.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|181|2022-08-18 13:50:00|919.0"}
+{"status": "accepted", "station": "P3", "seq": 181, "arrival": 181.05, "available": 181.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|181|2022-08-18 13:50:00|10872.0"}
+{"status": "sent", "station": "P1", "seq": 182, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|182|2022-08-18 13:50:01|32.17162", "sent": 182}
+{"status": "sent", "station": "P2", "seq": 182, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|182|2022-08-18 13:50:01|916.0", "sent": 182}
+{"status": "sent", "station": "P3", "seq": 182, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|182|2022-08-18 13:50:01|10877.0", "sent": 182}
+{"status": "accepted", "station": "P1", "seq": 182, "arrival": 182.05, "available": 182.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|182|2022-08-18 13:50:01|32.17162"}
+{"status": "accepted", "station": "P2", "seq": 182, "arrival": 182.05, "available": 182.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|182|2022-08-18 13:50:01|916.0"}
+{"status": "accepted", "station": "P3", "seq": 182, "arrival": 182.05, "available": 182.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|182|2022-08-18 13:50:01|10877.0"}
+{"status": "sent", "station": "P1", "seq": 183, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|183|2022-08-18 13:50:02|32.15637", "sent": 183}
+{"status": "sent", "station": "P2", "seq": 183, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|183|2022-08-18 13:50:02|916.0", "sent": 183}
+{"status": "sent", "station": "P3", "seq": 183, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|183|2022-08-18 13:50:02|10883.0", "sent": 183}
+{"status": "accepted", "station": "P1", "seq": 183, "arrival": 183.05, "available": 183.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|183|2022-08-18 13:50:02|32.15637"}
+{"status": "accepted", "station": "P2", "seq": 183, "arrival": 183.05, "available": 183.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|183|2022-08-18 13:50:02|916.0"}
+{"status": "accepted", "station": "P3", "seq": 183, "arrival": 183.05, "available": 183.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|183|2022-08-18 13:50:02|10883.0"}
+{"status": "sent", "station": "P1", "seq": 184, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|184|2022-08-18 13:50:03|32.17162", "sent": 184}
+{"status": "sent", "station": "P2", "seq": 184, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|184|2022-08-18 13:50:03|917.0", "sent": 184}
+{"status": "sent", "station": "P3", "seq": 184, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|184|2022-08-18 13:50:03|10876.0", "sent": 184}
+{"status": "accepted", "station": "P1", "seq": 184, "arrival": 184.05, "available": 184.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|184|2022-08-18 13:50:03|32.17162"}
+{"status": "accepted", "station": "P2", "seq": 184, "arrival": 184.05, "available": 184.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|184|2022-08-18 13:50:03|917.0"}
+{"status": "accepted", "station": "P3", "seq": 184, "arrival": 184.05, "available": 184.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|184|2022-08-18 13:50:03|10876.0"}
+{"status": "sent", "station": "P1", "seq": 185, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|185|2022-08-18 13:50:04|32.17162", "sent": 185}
+{"status": "sent", "station": "P2", "seq": 185, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|185|2022-08-18 13:50:04|918.0", "sent": 185}
+{"status": "sent", "station": "P3", "seq": 185, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|185|2022-08-18 13:50:04|10883.0", "sent": 185}
+{"status": "accepted", "station": "P1", "seq": 185, "arrival": 185.05, "available": 185.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|185|2022-08-18 13:50:04|32.17162"}
+{"status": "accepted", "station": "P2", "seq": 185, "arrival": 185.05, "available": 185.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|185|2022-08-18 13:50:04|918.0"}
+{"status": "accepted", "station": "P3", "seq": 185, "arrival": 185.05, "available": 185.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|185|2022-08-18 13:50:04|10883.0"}
+{"status": "sent", "station": "P1", "seq": 186, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|186|2022-08-18 13:50:05|32.15637", "sent": 186}
+{"status": "sent", "station": "P2", "seq": 186, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|186|2022-08-18 13:50:05|918.0", "sent": 186}
+{"status": "sent", "station": "P3", "seq": 186, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|186|2022-08-18 13:50:05|10863.0", "sent": 186}
+{"status": "accepted", "station": "P1", "seq": 186, "arrival": 186.05, "available": 186.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|186|2022-08-18 13:50:05|32.15637"}
+{"status": "accepted", "station": "P2", "seq": 186, "arrival": 186.05, "available": 186.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|186|2022-08-18 13:50:05|918.0"}
+{"status": "accepted", "station": "P3", "seq": 186, "arrival": 186.05, "available": 186.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|186|2022-08-18 13:50:05|10863.0"}
+{"status": "sent", "station": "P1", "seq": 187, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|187|2022-08-18 13:50:06|32.15637", "sent": 187}
+{"status": "sent", "station": "P2", "seq": 187, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|187|2022-08-18 13:50:06|918.0", "sent": 187}
+{"status": "sent", "station": "P3", "seq": 187, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|187|2022-08-18 13:50:06|10850.0", "sent": 187}
+{"status": "accepted", "station": "P1", "seq": 187, "arrival": 187.05, "available": 187.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|187|2022-08-18 13:50:06|32.15637"}
+{"status": "accepted", "station": "P2", "seq": 187, "arrival": 187.05, "available": 187.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|187|2022-08-18 13:50:06|918.0"}
+{"status": "accepted", "station": "P3", "seq": 187, "arrival": 187.05, "available": 187.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|187|2022-08-18 13:50:06|10850.0"}
+{"status": "sent", "station": "P1", "seq": 188, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|188|2022-08-18 13:50:07|32.17162", "sent": 188}
+{"status": "sent", "station": "P2", "seq": 188, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|188|2022-08-18 13:50:07|918.0", "sent": 188}
+{"status": "sent", "station": "P3", "seq": 188, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|188|2022-08-18 13:50:07|10857.0", "sent": 188}
+{"status": "accepted", "station": "P1", "seq": 188, "arrival": 188.05, "available": 188.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|188|2022-08-18 13:50:07|32.17162"}
+{"status": "accepted", "station": "P2", "seq": 188, "arrival": 188.05, "available": 188.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|188|2022-08-18 13:50:07|918.0"}
+{"status": "accepted", "station": "P3", "seq": 188, "arrival": 188.05, "available": 188.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|188|2022-08-18 13:50:07|10857.0"}
+{"status": "sent", "station": "P1", "seq": 189, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|189|2022-08-18 13:50:08|32.15637", "sent": 189}
+{"status": "sent", "station": "P2", "seq": 189, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|189|2022-08-18 13:50:08|917.0", "sent": 189}
+{"status": "sent", "station": "P3", "seq": 189, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|189|2022-08-18 13:50:08|10857.0", "sent": 189}
+{"status": "accepted", "station": "P1", "seq": 189, "arrival": 189.05, "available": 189.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|189|2022-08-18 13:50:08|32.15637"}
+{"status": "accepted", "station": "P2", "seq": 189, "arrival": 189.05, "available": 189.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|189|2022-08-18 13:50:08|917.0"}
+{"status": "accepted", "station": "P3", "seq": 189, "arrival": 189.05, "available": 189.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|189|2022-08-18 13:50:08|10857.0"}
+{"status": "sent", "station": "P1", "seq": 190, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|190|2022-08-18 13:50:09|32.15637", "sent": 190}
+{"status": "sent", "station": "P2", "seq": 190, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|190|2022-08-18 13:50:09|919.0", "sent": 190}
+{"status": "sent", "station": "P3", "seq": 190, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|190|2022-08-18 13:50:09|10852.0", "sent": 190}
+{"status": "accepted", "station": "P1", "seq": 190, "arrival": 190.05, "available": 190.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|190|2022-08-18 13:50:09|32.15637"}
+{"status": "accepted", "station": "P2", "seq": 190, "arrival": 190.05, "available": 190.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|190|2022-08-18 13:50:09|919.0"}
+{"status": "accepted", "station": "P3", "seq": 190, "arrival": 190.05, "available": 190.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|190|2022-08-18 13:50:09|10852.0"}
+{"status": "sent", "station": "P1", "seq": 191, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|191|2022-08-18 13:50:10|32.15637", "sent": 191}
+{"status": "sent", "station": "P2", "seq": 191, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|191|2022-08-18 13:50:10|919.0", "sent": 191}
+{"status": "sent", "station": "P3", "seq": 191, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|191|2022-08-18 13:50:10|10835.0", "sent": 191}
+{"status": "accepted", "station": "P1", "seq": 191, "arrival": 191.05, "available": 191.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|191|2022-08-18 13:50:10|32.15637"}
+{"status": "accepted", "station": "P2", "seq": 191, "arrival": 191.05, "available": 191.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|191|2022-08-18 13:50:10|919.0"}
+{"status": "accepted", "station": "P3", "seq": 191, "arrival": 191.05, "available": 191.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|191|2022-08-18 13:50:10|10835.0"}
+{"status": "sent", "station": "P1", "seq": 192, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|192|2022-08-18 13:50:11|32.14111", "sent": 192}
+{"status": "sent", "station": "P2", "seq": 192, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|192|2022-08-18 13:50:11|919.0", "sent": 192}
+{"status": "sent", "station": "P3", "seq": 192, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|192|2022-08-18 13:50:11|10823.0", "sent": 192}
+{"status": "accepted", "station": "P1", "seq": 192, "arrival": 192.05, "available": 192.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|192|2022-08-18 13:50:11|32.14111"}
+{"status": "accepted", "station": "P2", "seq": 192, "arrival": 192.05, "available": 192.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|192|2022-08-18 13:50:11|919.0"}
+{"status": "accepted", "station": "P3", "seq": 192, "arrival": 192.05, "available": 192.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|192|2022-08-18 13:50:11|10823.0"}
+{"status": "sent", "station": "P1", "seq": 193, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|193|2022-08-18 13:50:12|32.15637", "sent": 193}
+{"status": "sent", "station": "P2", "seq": 193, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|193|2022-08-18 13:50:12|916.0", "sent": 193}
+{"status": "sent", "station": "P3", "seq": 193, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|193|2022-08-18 13:50:12|10805.0", "sent": 193}
+{"status": "accepted", "station": "P1", "seq": 193, "arrival": 193.05, "available": 193.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|193|2022-08-18 13:50:12|32.15637"}
+{"status": "accepted", "station": "P2", "seq": 193, "arrival": 193.05, "available": 193.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|193|2022-08-18 13:50:12|916.0"}
+{"status": "accepted", "station": "P3", "seq": 193, "arrival": 193.05, "available": 193.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|193|2022-08-18 13:50:12|10805.0"}
+{"status": "sent", "station": "P1", "seq": 194, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|194|2022-08-18 13:50:13|32.14111", "sent": 194}
+{"status": "sent", "station": "P2", "seq": 194, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|194|2022-08-18 13:50:13|918.0", "sent": 194}
+{"status": "sent", "station": "P3", "seq": 194, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|194|2022-08-18 13:50:13|10781.0", "sent": 194}
+{"status": "accepted", "station": "P1", "seq": 194, "arrival": 194.05, "available": 194.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|194|2022-08-18 13:50:13|32.14111"}
+{"status": "accepted", "station": "P2", "seq": 194, "arrival": 194.05, "available": 194.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|194|2022-08-18 13:50:13|918.0"}
+{"status": "accepted", "station": "P3", "seq": 194, "arrival": 194.05, "available": 194.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|194|2022-08-18 13:50:13|10781.0"}
+{"status": "sent", "station": "P1", "seq": 195, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|195|2022-08-18 13:50:14|32.14111", "sent": 195}
+{"status": "sent", "station": "P2", "seq": 195, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|195|2022-08-18 13:50:14|917.0", "sent": 195}
+{"status": "sent", "station": "P3", "seq": 195, "packet": "09a4e1b9ee4b4e5cbb606a38a6f1d165|195|2022-08-18 13:50:14|10767.0", "sent": 195}
+{"status": "accepted", "station": "P1", "seq": 195, "arrival": 195.05, "available": 195.06, "late": false, "packet": "fakeP1|09a4e1b9ee4b4e5cbb606a38a6f1d165|195|2022-08-18 13:50:14|32.14111"}
+{"status": "accepted", "station": "P2", "seq": 195, "arrival": 195.05, "available": 195.06, "late": false, "packet": "fakeP2|09a4e1b9ee4b4e5cbb606a38a6f1d165|195|2022-08-18 13:50:14|917.0"}
+{"status": "accepted", "station": "P3", "seq": 195, "arrival": 195.05, "available": 195.06, "late": false, "packet": "fakeP3|09a4e1b9ee4b4e5cbb606a38a6f1d165|195|2022-08-18 13:50:14|10767.0"}

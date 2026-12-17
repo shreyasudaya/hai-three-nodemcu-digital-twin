@@ -1,0 +1,62 @@
+/home/sepac-ubuntu/Documents/Codex/2026-12-16/new-chat/outputs/.tools/data/packages/esp8266/hardware/esp8266/3.1.2/tools/elf2bin.py:54: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+  words = re.split('\s+', line)
+/home/sepac-ubuntu/Documents/Codex/2026-12-16/new-chat/outputs/.tools/data/packages/esp8266/hardware/esp8266/3.1.2/tools/elf2bin.py:73: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+  words = re.split('\s+', line)
+. Variables and constants in RAM (global, static), used 31048 / 80192 bytes (38%)
+║   SEGMENT  BYTES    DESCRIPTION
+╠══ DATA     1496     initialized variables
+╠══ RODATA   1120     constants       
+╚══ BSS      28432    zeroed variables
+. Instruction RAM (IRAM_ATTR, ICACHE_RAM_ATTR), used 59747 / 65536 bytes (91%)
+║   SEGMENT  BYTES    DESCRIPTION
+╠══ ICACHE   32768    reserved space for flash instruction cache
+╚══ IRAM     26979    code in IRAM    
+. Code in flash (default, ICACHE_FLASH_ATTR), used 250744 / 1048576 bytes (23%)
+║   SEGMENT  BYTES    DESCRIPTION
+╚══ IROM     250744   code in flash   
+esptool.py v3.0
+Serial port /dev/ttyUSB2
+Connecting....
+Chip is ESP8266EX
+Features: WiFi
+Crystal is 26MHz
+MAC: 8c:8c:29:ab:29:99
+Uploading stub...
+Running stub...
+Stub running...
+Configuring flash size...
+Auto-detected Flash size: 4MB
+Compressed 284496 bytes to 208774...
+Writing at 0x00000000... (7 %)
+Writing at 0x00004000... (15 %)
+Writing at 0x00008000... (23 %)
+Writing at 0x0000c000... (30 %)
+Writing at 0x00010000... (38 %)
+Writing at 0x00014000... (46 %)
+Writing at 0x00018000... (53 %)
+Writing at 0x0001c000... (61 %)
+Writing at 0x00020000... (69 %)
+Writing at 0x00024000... (76 %)
+Writing at 0x00028000... (84 %)
+Writing at 0x0002c000... (92 %)
+Writing at 0x00030000... (100 %)
+Wrote 284496 bytes (208774 compressed) at 0x00000000 in 18.4 seconds (effective 123.9 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
+New upload port: /dev/ttyUSB2 (serial)
+esptool.py v3.0
+Serial port /dev/ttyUSB2
+Connecting....
+Chip is ESP8266EX
+Features: WiFi
+Crystal is 26MHz
+MAC: 8c:8c:29:ab:29:99
+Uploading stub...
+Running stub...
+Stub running...
+Configuring flash size...
+Verifying 0x45750 (284496) bytes @ 0x00000000 in flash against /home/sepac-ubuntu/Documents/Codex/2026-12-16/new-chat/outputs/.tools/P3/build/P3.ino.bin...
+-- verify OK (digest matched)
+Hard resetting via RTS pin...

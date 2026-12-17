@@ -1,0 +1,81 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [
+        {
+          "start": "2022-08-12 21:36:01",
+          "end": "2022-08-12 21:39:18",
+          "delay_s": 16.667715111980215,
+          "no_attack": 188,
+          "insufficient": 2
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 198,
+      "unjustified_no_attack": 188,
+      "insufficient": 13,
+      "mae": [
+        0.06448771661352445,
+        2.354288330078125,
+        50.58873384161647
+      ]
+    },
+    "persistence": {
+      "windows": [
+        {
+          "start": "2022-08-12 21:36:01",
+          "end": "2022-08-12 21:39:18",
+          "delay_s": 84.59121987991966,
+          "no_attack": 193,
+          "insufficient": 2
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 198,
+      "unjustified_no_attack": 193,
+      "insufficient": 13,
+      "mae": [
+        0.009804618473895453,
+        0.796,
+        37.975903614457835
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9885057471264368,
+      "joint_satisfaction": 0.9885057471264368,
+      "observability": 0.9961832061068703,
+      "eligible_samples": 262,
+      "observable_samples": 261
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9923664122137404,
+      "joint_satisfaction": 0.9923664122137404,
+      "observability": 1.0,
+      "eligible_samples": 262,
+      "observable_samples": 262
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9885057471264368,
+      "joint_satisfaction": 0.9885057471264368,
+      "observability": 0.9961832061068703,
+      "eligible_samples": 262,
+      "observable_samples": 261
+    }
+  },
+  "packets": {
+    "accepted": 786,
+    "late": 10
+  }
+}

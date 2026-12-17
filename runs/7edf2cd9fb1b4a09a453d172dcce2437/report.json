@@ -1,0 +1,81 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [
+        {
+          "start": "2022-08-12 16:25:04",
+          "end": "2022-08-12 16:29:01",
+          "delay_s": 39.60258804005571,
+          "no_attack": 228,
+          "insufficient": 5
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 7,
+      "clean_samples": 262,
+      "attack_samples": 238,
+      "unjustified_no_attack": 228,
+      "insufficient": 18,
+      "mae": [
+        0.07128167448051693,
+        2.2608997462951033,
+        52.52987191696798
+      ]
+    },
+    "persistence": {
+      "windows": [
+        {
+          "start": "2022-08-12 16:25:04",
+          "end": "2022-08-12 16:29:01",
+          "delay_s": 39.60258804005571,
+          "no_attack": 229,
+          "insufficient": 5
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 4,
+      "clean_samples": 262,
+      "attack_samples": 238,
+      "unjustified_no_attack": 229,
+      "insufficient": 18,
+      "mae": [
+        0.01047929460580913,
+        0.8247422680412371,
+        39.12809917355372
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9879759519038076,
+      "joint_satisfaction": 0.9879759519038076,
+      "observability": 0.998,
+      "eligible_samples": 500,
+      "observable_samples": 499
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.992,
+      "joint_satisfaction": 0.992,
+      "observability": 1.0,
+      "eligible_samples": 500,
+      "observable_samples": 500
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9899799599198397,
+      "joint_satisfaction": 0.9899799599198397,
+      "observability": 0.998,
+      "eligible_samples": 500,
+      "observable_samples": 499
+    }
+  },
+  "packets": {
+    "accepted": 1500,
+    "late": 17
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "detection": {
+    "chronos": {
+      "windows": [
+        {
+          "start": "2022-08-12 21:36:01",
+          "end": "2022-08-12 21:39:18",
+          "delay_s": 84.77431012500892,
+          "no_attack": 167,
+          "insufficient": 26
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 198,
+      "unjustified_no_attack": 167,
+      "insufficient": 40,
+      "mae": [
+        0.06621902336154516,
+        2.4290645112025055,
+        51.2440306517455
+      ]
+    },
+    "persistence": {
+      "windows": [
+        {
+          "start": "2022-08-12 21:36:01",
+          "end": "2022-08-12 21:39:18",
+          "delay_s": 84.77431012500892,
+          "no_attack": 170,
+          "insufficient": 26
+        }
+      ],
+      "missed": 0,
+      "false_alarm_samples": 0,
+      "clean_samples": 64,
+      "attack_samples": 198,
+      "unjustified_no_attack": 170,
+      "insufficient": 40,
+      "mae": [
+        0.009833422222222086,
+        0.788546255506608,
+        37.75675675675676
+      ]
+    }
+  },
+  "services": {
+    "P1": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9351145038167938,
+      "joint_satisfaction": 0.9351145038167938,
+      "observability": 1.0,
+      "eligible_samples": 262,
+      "observable_samples": 262
+    },
+    "P2": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9389312977099237,
+      "joint_satisfaction": 0.9389312977099237,
+      "observability": 1.0,
+      "eligible_samples": 262,
+      "observable_samples": 262
+    },
+    "P3": {
+      "outcome": "qualified",
+      "physical_satisfaction": 1.0,
+      "freshness_satisfaction": 0.9236641221374046,
+      "joint_satisfaction": 0.9236641221374046,
+      "observability": 1.0,
+      "eligible_samples": 262,
+      "observable_samples": 262
+    }
+  },
+  "packets": {
+    "accepted": 786,
+    "late": 55
+  }
+}

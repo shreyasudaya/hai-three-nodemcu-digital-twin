@@ -1,0 +1,53 @@
+{
+  "run": "867e4ec8f98347b4b8f89c0046d80dcf",
+  "version": "HAI 23.05",
+  "sha256": {
+    ".data/hai-23.05/hai-test1.csv": "78c7f1d4de1f2ab9ccc2f8c719f80f831033543adb0c81d0d78f84f40838d4be",
+    ".data/hai-23.05/label-test1.csv": "eaf69edb9c5834bc393afd7bf658b5e408d34fd7bfc3261f80516765fb818fbc"
+  },
+  "code": {
+    "hardware.py": "94c55769abf52e6824c4e4f4e64de24485f5ff95637039b5b9dc9827de50aa77",
+    "summarize.py": "d580e9fbb09aff539a56af65c23b7710809598976d344ead3731769ce0c913f6",
+    "mqtt_link.py": "8efe212d8c77e9464bd4bc5380db8cb823b13426e5e2a969cad12c317169fe60",
+    "hardware_report.py": "761660ddd362e1f57668cf0f77522da2858b9c017898402cdfe72874a8f4a5bb",
+    "replay.py": "a107cd6b9ea163455f113db7157ff73096b27e02c0993f4943f9f8f49681b023",
+    "twin.py": "4d3e999528b4147bec06accf3be9b6324f5dbce509400175fc69bba5780cb5ff",
+    "evaluate.py": "5a4f0262deb858a4aed2f8f0b404888c67ac3bbb771e273dffb299e4e756f6a1",
+    "experiments.py": "d35bcf08a472c7d07f7553e74318df9024e1300ab17d415ee42ca4afd8ab7cc6",
+    "windows.py": "cfab01ecdf57ff37e1e9e0b4b05c34c9d95f75a4f6c6475917561f198e98d86f",
+    "test_mqtt_local.py": "0593ee907b261246bfb171707a0d7685892b5c4dfbfcd175f2d906e267102443",
+    "test_setup.py": "3d20c103f50005e9f70322b3966314d7ce00b3431892a64e9f2c6e614a945e24",
+    "verify_hardware.py": "ce7812de04140a128b2f656da4bfa79ffeac8ec7860f7cd9009b9c411713d5ab",
+    "gateway.py": "c21b4d03b1e6069ea4641107c12e2a3d55e1f0aa6e9ca22641cdc53fd14aeaa0",
+    "firmware/P1/P1.ino": "01385c44404076d5462fe140ae5a347a8e4ef299cf63d1a2f8c58e73e8b35fea",
+    "firmware/P2/P2.ino": "2d20034faee885b868f593a3e1a3552e0c26e8f2fc33b5af8d9b766e0dffaec0",
+    "firmware/P3/P3.ino": "a04fde5e89bbfe436f9d572cebc69a99a9fbd79b4fe4b91cf143783c49e03e6d",
+    "firmware/node.h": "b4243fd4c8c5f58e46fae9c69094d2f4f1696e1dd4c3162c57c92a2275834019",
+    "requirements.txt": "9382672878c08517990163d112614db1be42927c2342f49b20d6180a972fedc3"
+  },
+  "tags": {
+    "P1": "P1_TIT01",
+    "P2": "P2_SIT01",
+    "P3": "P3_LIT01"
+  },
+  "limits": [
+    0.25,
+    25,
+    200
+  ],
+  "checkpoint": "amazon/chronos-t5-tiny@29d808298f1a62493e7b9a5e08529d0d930fa189",
+  "chips": {
+    "P1": "ab274b",
+    "P2": "ab2927",
+    "P3": "ab2999"
+  },
+  "phase": 0.5,
+  "grace": 2,
+  "rows": 120,
+  "start_epoch_ns": 1797443095844908327,
+  "outputs": [
+    "packets.jsonl",
+    "states.jsonl",
+    "report.json"
+  ]
+}

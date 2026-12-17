@@ -1,0 +1,11 @@
+clean {'accepted': 1500, 'late': 9} [14, 14]
+complete {'accepted': 1500, 'late': 17} [18, 18]
+delay {'late': 514, 'accepted': 1500} [500, 500]
+drop {'accepted': 1000, 'late': 11, 'missing': 500} [500, 500]
+reorder {'accepted': 1251, 'late': 263, 'out_of_order': 249} [500, 500]
+duplicate {'accepted': 1500, 'duplicate': 1500, 'late': 28} [12, 12]
+chronos 52 43 40.59443321614526 {'missed': 9, 'false_alarm_samples': 44, 'clean_samples': 3328, 'unjustified_no_attack': 10837, 'attack_samples': 11384, 'insufficient': 799} 295
+persistence 52 41 45.59195948811248 {'missed': 11, 'false_alarm_samples': 34, 'clean_samples': 3328, 'unjustified_no_attack': 10909, 'attack_samples': 11384, 'insufficient': 799} 295
+P1 [1.0, 0.9866984993178718, 0.9866984993178718] 0.9964654703643284
+P2 [1.0, 0.9932028276237085, 0.9932028276237085] 1.0
+P3 [0.9998635743519781, 0.9866984993178718, 0.9866984993178718] 0.9964654703643284
