@@ -1,0 +1,2962 @@
+{
+  "source_sha256": {
+    "results/pi/study.json": "b7c2bde751b5d64c7ebcda3c253c9f40ed58b0f2e3148dd5927e2d00fb31e6ca",
+    ".data/hai-23.05/hai-train1.csv": "53007b0ba604fbf338e7ac2e08cd81d874b5d1388f3aecb213ddcba5bf2bec4a",
+    ".data/hai-23.05/hai-train2.csv": "0e520e82bf78a661ab19ce4967f3c766bd809820f457a9c90c365102d4534c56",
+    ".data/hai-23.05/hai-test1.csv": "78c7f1d4de1f2ab9ccc2f8c719f80f831033543adb0c81d0d78f84f40838d4be",
+    ".data/hai-23.05/hai-test2.csv": "b2b8dd295aefd87e39260fe43cb4c73ee86d6264b0ac4b0761e7efb0c2b545c3",
+    ".data/hai-23.05/label-test1.csv": "eaf69edb9c5834bc393afd7bf658b5e408d34fd7bfc3261f80516765fb818fbc",
+    ".data/hai-23.05/label-test2.csv": "8090c44981176e39b0f01a7126a80248ac0b93355c00f9db4d4e2f2106452b92",
+    "research/pilot.py": "de6a99cfd9bfbb01bbb8d408199d7f74dd7bad1096f2ddf994d96cd009aa5ae0"
+  },
+  "protocol": {
+    "scale_rows": "train1[0:20000]",
+    "calibration_rows": "train1[20000:40000]",
+    "clean_check": "train2[0:20000]",
+    "test": "52 independently saved Pi windows, each with up to 64 clean prefix rows",
+    "threshold_quantile": 0.99,
+    "score": "max_j |x_j(t)-x_j(t-1)| / scale_j",
+    "scale": "max(train1 first-20k 99th percentile absolute difference, 1e-6 max absolute value, 1e-9)",
+    "deadline": "Pi decisions at saved ~0.5 recorded-second queries; projection pilot uses ideal dataset timing",
+    "seed": "none; deterministic"
+  },
+  "thresholds": {
+    "three_tags": 1.4660679611650407,
+    "all_86_offline": 12.478163214374828
+  },
+  "clean_checks": {
+    "three_tags": {
+      "alarms": 214,
+      "samples": 19999,
+      "rate": 0.010700535026751338
+    },
+    "all_86_offline": {
+      "alarms": 183,
+      "samples": 19999,
+      "rate": 0.009150457522876144
+    }
+  },
+  "projection": {
+    "three_tags": {
+      "hits": 36,
+      "attack_alarms": 231,
+      "attack_samples": 11384,
+      "clean_alarms": 34,
+      "clean_samples": 3328
+    },
+    "all_86_offline": {
+      "hits": 40,
+      "attack_alarms": 1317,
+      "attack_samples": 11384,
+      "clean_alarms": 20,
+      "clean_samples": 3328
+    }
+  },
+  "pi_decisions": {
+    "chronos": {
+      "attack": 252,
+      "no_attack": 10837,
+      "insufficient": 295,
+      "false_alarm": 44,
+      "clean": 3328,
+      "attack_samples": 11384,
+      "hit": 43,
+      "hit_10s": 5,
+      "hit_30s": 15,
+      "hit_60s": 29,
+      "missed_despite_telemetry_qualified": 8
+    },
+    "persistence": {
+      "attack": 180,
+      "no_attack": 10909,
+      "insufficient": 295,
+      "false_alarm": 34,
+      "clean": 3328,
+      "attack_samples": 11384,
+      "hit": 41,
+      "hit_10s": 4,
+      "hit_30s": 13,
+      "hit_60s": 22,
+      "missed_despite_telemetry_qualified": 10
+    }
+  },
+  "faults": [
+    {
+      "case": "clean",
+      "packets": {
+        "accepted": 1500,
+        "late": 9
+      },
+      "services": {
+        "P1": {
+          "outcome": "qualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.994,
+          "joint_satisfaction": 0.994,
+          "observability": 1.0,
+          "eligible_samples": 500,
+          "observable_samples": 500
+        },
+        "P2": {
+          "outcome": "qualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.994,
+          "joint_satisfaction": 0.994,
+          "observability": 1.0,
+          "eligible_samples": 500,
+          "observable_samples": 500
+        },
+        "P3": {
+          "outcome": "qualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.994,
+          "joint_satisfaction": 0.994,
+          "observability": 1.0,
+          "eligible_samples": 500,
+          "observable_samples": 500
+        }
+      },
+      "methods": {
+        "chronos": {
+          "attack": 0,
+          "no_attack": 0,
+          "insufficient": 0,
+          "false_alarm": 8,
+          "clean": 500,
+          "attack_samples": 0
+        },
+        "persistence": {
+          "attack": 0,
+          "no_attack": 0,
+          "insufficient": 0,
+          "false_alarm": 6,
+          "clean": 500,
+          "attack_samples": 0
+        }
+      }
+    },
+    {
+      "case": "complete",
+      "packets": {
+        "accepted": 1500,
+        "late": 17
+      },
+      "services": {
+        "P1": {
+          "outcome": "qualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.9879759519038076,
+          "joint_satisfaction": 0.9879759519038076,
+          "observability": 0.998,
+          "eligible_samples": 500,
+          "observable_samples": 499
+        },
+        "P2": {
+          "outcome": "qualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.992,
+          "joint_satisfaction": 0.992,
+          "observability": 1.0,
+          "eligible_samples": 500,
+          "observable_samples": 500
+        },
+        "P3": {
+          "outcome": "qualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.9899799599198397,
+          "joint_satisfaction": 0.9899799599198397,
+          "observability": 0.998,
+          "eligible_samples": 500,
+          "observable_samples": 499
+        }
+      },
+      "methods": {
+        "chronos": {
+          "attack": 5,
+          "no_attack": 228,
+          "insufficient": 5,
+          "false_alarm": 7,
+          "clean": 262,
+          "attack_samples": 238
+        },
+        "persistence": {
+          "attack": 4,
+          "no_attack": 229,
+          "insufficient": 5,
+          "false_alarm": 4,
+          "clean": 262,
+          "attack_samples": 238
+        }
+      }
+    },
+    {
+      "case": "delay",
+      "packets": {
+        "late": 514,
+        "accepted": 1500
+      },
+      "services": {
+        "P1": {
+          "outcome": "qualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.9879759519038076,
+          "joint_satisfaction": 0.9879759519038076,
+          "observability": 0.998,
+          "eligible_samples": 500,
+          "observable_samples": 499
+        },
+        "P2": {
+          "outcome": "unqualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.0,
+          "joint_satisfaction": 0.0,
+          "observability": 0.996,
+          "eligible_samples": 500,
+          "observable_samples": 498
+        },
+        "P3": {
+          "outcome": "qualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.9899799599198397,
+          "joint_satisfaction": 0.9899799599198397,
+          "observability": 0.998,
+          "eligible_samples": 500,
+          "observable_samples": 499
+        }
+      },
+      "methods": {
+        "chronos": {
+          "attack": 0,
+          "no_attack": 0,
+          "insufficient": 238,
+          "false_alarm": 0,
+          "clean": 262,
+          "attack_samples": 238
+        },
+        "persistence": {
+          "attack": 0,
+          "no_attack": 0,
+          "insufficient": 238,
+          "false_alarm": 0,
+          "clean": 262,
+          "attack_samples": 238
+        }
+      }
+    },
+    {
+      "case": "drop",
+      "packets": {
+        "accepted": 1000,
+        "late": 11,
+        "missing": 500
+      },
+      "services": {
+        "P1": {
+          "outcome": "qualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.9879759519038076,
+          "joint_satisfaction": 0.9879759519038076,
+          "observability": 0.998,
+          "eligible_samples": 500,
+          "observable_samples": 499
+        },
+        "P2": {
+          "outcome": "qualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.992,
+          "joint_satisfaction": 0.992,
+          "observability": 1.0,
+          "eligible_samples": 500,
+          "observable_samples": 500
+        },
+        "P3": {
+          "outcome": "unobservable",
+          "physical_satisfaction": null,
+          "freshness_satisfaction": null,
+          "joint_satisfaction": null,
+          "observability": 0.0,
+          "eligible_samples": 500,
+          "observable_samples": 0
+        }
+      },
+      "methods": {
+        "chronos": {
+          "attack": 0,
+          "no_attack": 0,
+          "insufficient": 238,
+          "false_alarm": 0,
+          "clean": 262,
+          "attack_samples": 238
+        },
+        "persistence": {
+          "attack": 0,
+          "no_attack": 0,
+          "insufficient": 238,
+          "false_alarm": 0,
+          "clean": 262,
+          "attack_samples": 238
+        }
+      }
+    },
+    {
+      "case": "reorder",
+      "packets": {
+        "accepted": 1251,
+        "late": 263,
+        "out_of_order": 249
+      },
+      "services": {
+        "P1": {
+          "outcome": "unqualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.49498997995991983,
+          "joint_satisfaction": 0.49498997995991983,
+          "observability": 0.998,
+          "eligible_samples": 500,
+          "observable_samples": 499
+        },
+        "P2": {
+          "outcome": "qualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.992,
+          "joint_satisfaction": 0.992,
+          "observability": 1.0,
+          "eligible_samples": 500,
+          "observable_samples": 500
+        },
+        "P3": {
+          "outcome": "qualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.9899799599198397,
+          "joint_satisfaction": 0.9899799599198397,
+          "observability": 0.998,
+          "eligible_samples": 500,
+          "observable_samples": 499
+        }
+      },
+      "methods": {
+        "chronos": {
+          "attack": 0,
+          "no_attack": 0,
+          "insufficient": 238,
+          "false_alarm": 0,
+          "clean": 262,
+          "attack_samples": 238
+        },
+        "persistence": {
+          "attack": 0,
+          "no_attack": 0,
+          "insufficient": 238,
+          "false_alarm": 0,
+          "clean": 262,
+          "attack_samples": 238
+        }
+      }
+    },
+    {
+      "case": "duplicate",
+      "packets": {
+        "accepted": 1500,
+        "duplicate": 1500,
+        "late": 28
+      },
+      "services": {
+        "P1": {
+          "outcome": "qualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.9959919839679359,
+          "joint_satisfaction": 0.9959919839679359,
+          "observability": 0.998,
+          "eligible_samples": 500,
+          "observable_samples": 499
+        },
+        "P2": {
+          "outcome": "qualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.996,
+          "joint_satisfaction": 0.996,
+          "observability": 1.0,
+          "eligible_samples": 500,
+          "observable_samples": 500
+        },
+        "P3": {
+          "outcome": "qualified",
+          "physical_satisfaction": 1.0,
+          "freshness_satisfaction": 0.9959919839679359,
+          "joint_satisfaction": 0.9959919839679359,
+          "observability": 0.998,
+          "eligible_samples": 500,
+          "observable_samples": 499
+        }
+      },
+      "methods": {
+        "chronos": {
+          "attack": 5,
+          "no_attack": 229,
+          "insufficient": 4,
+          "false_alarm": 7,
+          "clean": 262,
+          "attack_samples": 238
+        },
+        "persistence": {
+          "attack": 4,
+          "no_attack": 230,
+          "insufficient": 4,
+          "false_alarm": 4,
+          "clean": 262,
+          "attack_samples": 238
+        }
+      }
+    }
+  ],
+  "windows": [
+    {
+      "file": "hai-test1.csv",
+      "start": "2022-08-12 16:25:04",
+      "run": "0e0a8d6522304ca8ac4f38257eb5c603",
+      "attack_samples": 238,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 4,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 73,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 3,
+        "P2_SIT01": 0,
+        "P3_LIT01": 1
+      },
+      "pi": {
+        "chronos": {
+          "attack": 5,
+          "no_attack": 224,
+          "insufficient": 9,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 238,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 4,
+          "no_attack": 225,
+          "insufficient": 9,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 238,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test1.csv",
+      "start": "2022-08-12 17:35:01",
+      "run": "77beaa0d6ab14542bd86b4a2c7ae3791",
+      "attack_samples": 199,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 1
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 4,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 1,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 0,
+          "no_attack": 199,
+          "insufficient": 0,
+          "false_alarm": 1,
+          "clean": 64,
+          "attack_samples": 199,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 2,
+          "no_attack": 197,
+          "insufficient": 0,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 199,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test1.csv",
+      "start": "2022-08-12 18:32:17",
+      "run": "21d70624b973498bb45a482403520932",
+      "attack_samples": 157,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 4,
+        "clean_alarms": 2
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 42,
+        "clean_alarms": 3
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 3,
+        "P2_SIT01": 0,
+        "P3_LIT01": 1
+      },
+      "pi": {
+        "chronos": {
+          "attack": 4,
+          "no_attack": 150,
+          "insufficient": 3,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 157,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 2,
+          "no_attack": 152,
+          "insufficient": 3,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 157,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test1.csv",
+      "start": "2022-08-12 19:21:04",
+      "run": "eeab5126669a4f91a0b82a812f96e266",
+      "attack_samples": 165,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 1
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 49,
+        "clean_alarms": 1
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 0,
+          "no_attack": 163,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 165,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 0,
+          "no_attack": 163,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 165,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test1.csv",
+      "start": "2022-08-12 20:43:01",
+      "run": "3e203e4d531249ca9216cd6d7caf7b4c",
+      "attack_samples": 162,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 8,
+        "clean_alarms": 1
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 25,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 7,
+        "P3_LIT01": 1
+      },
+      "pi": {
+        "chronos": {
+          "attack": 5,
+          "no_attack": 152,
+          "insufficient": 5,
+          "false_alarm": 2,
+          "clean": 64,
+          "attack_samples": 162,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 2,
+          "no_attack": 155,
+          "insufficient": 5,
+          "false_alarm": 1,
+          "clean": 64,
+          "attack_samples": 162,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test1.csv",
+      "start": "2022-08-12 21:36:01",
+      "run": "fa002a609093422aba7e79df0e754e09",
+      "attack_samples": 198,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 3,
+        "clean_alarms": 2
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 1
+      },
+      "pi": {
+        "chronos": {
+          "attack": 8,
+          "no_attack": 188,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 198,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 3,
+          "no_attack": 193,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 198,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test1.csv",
+      "start": "2022-08-12 22:47:01",
+      "run": "67191d529c5f442199ba6486c206b677",
+      "attack_samples": 605,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 9,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 3,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 5,
+        "P2_SIT01": 3,
+        "P3_LIT01": 1
+      },
+      "pi": {
+        "chronos": {
+          "attack": 16,
+          "no_attack": 570,
+          "insufficient": 19,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 605,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 7,
+          "no_attack": 579,
+          "insufficient": 19,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 605,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test1.csv",
+      "start": "2022-08-12 23:35:15",
+      "run": "76656d299fde447ea396485bfa2dfbcb",
+      "attack_samples": 97,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 3,
+          "no_attack": 92,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 97,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 1,
+          "no_attack": 94,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 97,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test1.csv",
+      "start": "2022-08-13 00:25:04",
+      "run": "129b620b318344b5879eefe8f50587b7",
+      "attack_samples": 131,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 2,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 6,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 1,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 1,
+          "no_attack": 124,
+          "insufficient": 6,
+          "false_alarm": 3,
+          "clean": 64,
+          "attack_samples": 131,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 0,
+          "no_attack": 125,
+          "insufficient": 6,
+          "false_alarm": 3,
+          "clean": 64,
+          "attack_samples": 131,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test1.csv",
+      "start": "2022-08-13 01:34:09",
+      "run": "afca23a55e31447eae3f982e3a991ff7",
+      "attack_samples": 56,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 1,
+          "no_attack": 55,
+          "insufficient": 0,
+          "false_alarm": 1,
+          "clean": 64,
+          "attack_samples": 56,
+          "hit": true,
+          "hit_10s": true,
+          "hit_30s": true,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 1,
+          "no_attack": 55,
+          "insufficient": 0,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 56,
+          "hit": true,
+          "hit_10s": true,
+          "hit_30s": true,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test1.csv",
+      "start": "2022-08-13 02:21:04",
+      "run": "5dc55c2fbe42467899e64dc705e19efe",
+      "attack_samples": 132,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 5,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 0,
+          "no_attack": 130,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 132,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 0,
+          "no_attack": 130,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 132,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test1.csv",
+      "start": "2022-08-13 03:26:03",
+      "run": "f0fac1594d6d4df59ebf91c29870d4d1",
+      "attack_samples": 79,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 2
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 2,
+          "no_attack": 73,
+          "insufficient": 4,
+          "false_alarm": 2,
+          "clean": 64,
+          "attack_samples": 79,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 2,
+          "no_attack": 73,
+          "insufficient": 4,
+          "false_alarm": 1,
+          "clean": 64,
+          "attack_samples": 79,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test1.csv",
+      "start": "2022-08-13 04:43:02",
+      "run": "40b9f81f2ba840088338f19ee340b676",
+      "attack_samples": 134,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 1
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 6,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 0,
+          "no_attack": 130,
+          "insufficient": 4,
+          "false_alarm": 4,
+          "clean": 64,
+          "attack_samples": 134,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 0,
+          "no_attack": 130,
+          "insufficient": 4,
+          "false_alarm": 3,
+          "clean": 64,
+          "attack_samples": 134,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test1.csv",
+      "start": "2022-08-13 05:40:08",
+      "run": "023aa03e274b4abcb6f3895244b97b9d",
+      "attack_samples": 628,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 2,
+        "clean_alarms": 3
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 5,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 0,
+        "P3_LIT01": 1
+      },
+      "pi": {
+        "chronos": {
+          "attack": 7,
+          "no_attack": 602,
+          "insufficient": 19,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 628,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 3,
+          "no_attack": 606,
+          "insufficient": 19,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 628,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 01:27:06",
+      "run": "2fced9d315fe41b39dee22ed022fc0fa",
+      "attack_samples": 133,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 24,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 3,
+          "no_attack": 130,
+          "insufficient": 0,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 133,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 3,
+          "no_attack": 130,
+          "insufficient": 0,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 133,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 03:37:02",
+      "run": "4c4c5136ad364d9c884f4fe3bd6f7af1",
+      "attack_samples": 132,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 64,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 1
+      },
+      "pi": {
+        "chronos": {
+          "attack": 13,
+          "no_attack": 117,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 132,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 7,
+          "no_attack": 123,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 132,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 04:21:03",
+      "run": "4fd639af8e264382b1489f34a86a458e",
+      "attack_samples": 69,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 1
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 1
+      },
+      "pi": {
+        "chronos": {
+          "attack": 1,
+          "no_attack": 68,
+          "insufficient": 0,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 69,
+          "hit": true,
+          "hit_10s": true,
+          "hit_30s": true,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 1,
+          "no_attack": 68,
+          "insufficient": 0,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 69,
+          "hit": true,
+          "hit_10s": true,
+          "hit_30s": true,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 05:46:02",
+      "run": "65b7f5413bec444c9ad01580035a3df4",
+      "attack_samples": 123,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 1
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 1,
+          "no_attack": 114,
+          "insufficient": 8,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 123,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 1,
+          "no_attack": 114,
+          "insufficient": 8,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 123,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 06:21:05",
+      "run": "ee05da3d03f04fb5a33ba3c2f2bde741",
+      "attack_samples": 86,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 2,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 18,
+        "clean_alarms": 1
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 0,
+        "P3_LIT01": 1
+      },
+      "pi": {
+        "chronos": {
+          "attack": 2,
+          "no_attack": 79,
+          "insufficient": 5,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 86,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 2,
+          "no_attack": 79,
+          "insufficient": 5,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 86,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 08:36:01",
+      "run": "1e6a1bc2df784ce9bb2b700976ef58b6",
+      "attack_samples": 197,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 2,
+        "clean_alarms": 1
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 8,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 0,
+        "P3_LIT01": 1
+      },
+      "pi": {
+        "chronos": {
+          "attack": 4,
+          "no_attack": 190,
+          "insufficient": 3,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 197,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 1,
+          "no_attack": 193,
+          "insufficient": 3,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 197,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 09:42:04",
+      "run": "200314ab15e84f5892e5f480627f6ccd",
+      "attack_samples": 615,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 6,
+        "clean_alarms": 1
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 5,
+        "clean_alarms": 1
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 3,
+        "P3_LIT01": 2
+      },
+      "pi": {
+        "chronos": {
+          "attack": 14,
+          "no_attack": 591,
+          "insufficient": 10,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 615,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 8,
+          "no_attack": 597,
+          "insufficient": 10,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 615,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 10:36:02",
+      "run": "3bad2ac5e75f4b0dae34d9ae54462594",
+      "attack_samples": 134,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 1
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 3,
+          "no_attack": 129,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 134,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 1,
+          "no_attack": 131,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 134,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 11:35:05",
+      "run": "21266e8f7b8b46168a1a9442c81cba37",
+      "attack_samples": 86,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 2,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 1,
+          "no_attack": 83,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 86,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 1,
+          "no_attack": 83,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 86,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 12:25:05",
+      "run": "d7167fc5a3eb4176bc081f6fc1bb8950",
+      "attack_samples": 89,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 1
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 2,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 2,
+          "no_attack": 85,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 89,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 1,
+          "no_attack": 86,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 89,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 13:47:05",
+      "run": "831011a3673741eb9fadd8aa45ca29a2",
+      "attack_samples": 205,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 3,
+        "clean_alarms": 1
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 4,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 2,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 3,
+          "no_attack": 198,
+          "insufficient": 4,
+          "false_alarm": 4,
+          "clean": 64,
+          "attack_samples": 205,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 2,
+          "no_attack": 199,
+          "insufficient": 4,
+          "false_alarm": 4,
+          "clean": 64,
+          "attack_samples": 205,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 14:25:04",
+      "run": "ab8de10ca6c34eb786fc0b3480427c1a",
+      "attack_samples": 128,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 30,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 2,
+          "no_attack": 122,
+          "insufficient": 4,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 128,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 3,
+          "no_attack": 121,
+          "insufficient": 4,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 128,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 15:13:01",
+      "run": "bf5aabf898994ccb8581fab96cfb210f",
+      "attack_samples": 540,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 5,
+        "clean_alarms": 1
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 2,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 4,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 12,
+          "no_attack": 517,
+          "insufficient": 11,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 540,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 9,
+          "no_attack": 520,
+          "insufficient": 11,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 540,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 17:34:04",
+      "run": "1baa19978dc243e7b2aeebcdd71ca7bb",
+      "attack_samples": 62,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 1
+      },
+      "all_86_offline": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 2
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 4,
+          "no_attack": 56,
+          "insufficient": 2,
+          "false_alarm": 2,
+          "clean": 64,
+          "attack_samples": 62,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 2,
+          "no_attack": 58,
+          "insufficient": 2,
+          "false_alarm": 3,
+          "clean": 64,
+          "attack_samples": 62,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 18:16:04",
+      "run": "6ff66c62eb254eefa6764332a2cb391e",
+      "attack_samples": 148,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 1
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 1,
+          "no_attack": 142,
+          "insufficient": 5,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 148,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 0,
+          "no_attack": 143,
+          "insufficient": 5,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 148,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 19:40:03",
+      "run": "5cd3ffbe5eac4975a5005db8731092c3",
+      "attack_samples": 96,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 1,
+          "no_attack": 91,
+          "insufficient": 4,
+          "false_alarm": 1,
+          "clean": 64,
+          "attack_samples": 96,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 0,
+          "no_attack": 92,
+          "insufficient": 4,
+          "false_alarm": 1,
+          "clean": 64,
+          "attack_samples": 96,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 20:12:03",
+      "run": "7f3c8a0eb84a49faa8d24c8acc4b817c",
+      "attack_samples": 506,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 2,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 2,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 0,
+        "P3_LIT01": 1
+      },
+      "pi": {
+        "chronos": {
+          "attack": 13,
+          "no_attack": 480,
+          "insufficient": 13,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 506,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 9,
+          "no_attack": 484,
+          "insufficient": 13,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 506,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 22:41:01",
+      "run": "cd158e78e390404c9132439c673d7672",
+      "attack_samples": 215,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 2,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 32,
+        "clean_alarms": 1
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 1,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 4,
+          "no_attack": 207,
+          "insufficient": 4,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 215,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 3,
+          "no_attack": 208,
+          "insufficient": 4,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 215,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-17 23:38:04",
+      "run": "c48a7358b9e64fb18f1541649e82bfc3",
+      "attack_samples": 132,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 1,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 2,
+          "no_attack": 128,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 132,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 2,
+          "no_attack": 128,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 132,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-18 13:48:03",
+      "run": "56ce50cfdcc24bbc9f03d537e6fa1167",
+      "attack_samples": 132,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 1,
+          "no_attack": 114,
+          "insufficient": 17,
+          "false_alarm": 1,
+          "clean": 64,
+          "attack_samples": 132,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 2,
+          "no_attack": 113,
+          "insufficient": 17,
+          "false_alarm": 1,
+          "clean": 64,
+          "attack_samples": 132,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": false
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-18 14:58:52",
+      "run": "e732abefd5944019a1127543e6a92e4a",
+      "attack_samples": 83,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 2,
+          "no_attack": 81,
+          "insufficient": 0,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 83,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 1,
+          "no_attack": 82,
+          "insufficient": 0,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 83,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-18 16:20:20",
+      "run": "ae5623a5f58743e59234a38eb6f85398",
+      "attack_samples": 212,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 4,
+        "clean_alarms": 1
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 2,
+        "P2_SIT01": 2,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 0,
+          "no_attack": 204,
+          "insufficient": 8,
+          "false_alarm": 2,
+          "clean": 64,
+          "attack_samples": 212,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 0,
+          "no_attack": 204,
+          "insufficient": 8,
+          "false_alarm": 1,
+          "clean": 64,
+          "attack_samples": 212,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-18 17:38:10",
+      "run": "4ab89ae6c675459d9d0fd54ef01fec50",
+      "attack_samples": 80,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 1
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 2,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 1,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 3,
+          "no_attack": 75,
+          "insufficient": 2,
+          "false_alarm": 1,
+          "clean": 64,
+          "attack_samples": 80,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 2,
+          "no_attack": 76,
+          "insufficient": 2,
+          "false_alarm": 1,
+          "clean": 64,
+          "attack_samples": 80,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-18 18:45:06",
+      "run": "802e8aeb45eb45fcb253b57e820eea67",
+      "attack_samples": 108,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 29,
+        "clean_alarms": 2
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 38,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 28,
+        "P3_LIT01": 2
+      },
+      "pi": {
+        "chronos": {
+          "attack": 4,
+          "no_attack": 100,
+          "insufficient": 4,
+          "false_alarm": 5,
+          "clean": 64,
+          "attack_samples": 108,
+          "hit": true,
+          "hit_10s": true,
+          "hit_30s": true,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 4,
+          "no_attack": 100,
+          "insufficient": 4,
+          "false_alarm": 4,
+          "clean": 64,
+          "attack_samples": 108,
+          "hit": true,
+          "hit_10s": true,
+          "hit_30s": true,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-18 19:21:01",
+      "run": "689da96ee5d1416ea8fbe4c84eb8c0d7",
+      "attack_samples": 61,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 7,
+        "clean_alarms": 1
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 11,
+        "clean_alarms": 1
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 7,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 6,
+          "no_attack": 53,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 61,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 7,
+          "no_attack": 52,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 61,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-18 20:32:09",
+      "run": "0929e6b6b17141d585e7a6a507ea8365",
+      "attack_samples": 119,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 3
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 6,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 0,
+          "no_attack": 115,
+          "insufficient": 4,
+          "false_alarm": 4,
+          "clean": 64,
+          "attack_samples": 119,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 0,
+          "no_attack": 115,
+          "insufficient": 4,
+          "false_alarm": 2,
+          "clean": 64,
+          "attack_samples": 119,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": false
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-18 21:41:02",
+      "run": "55a331bfc8244341868fb8e687bf08ad",
+      "attack_samples": 133,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 45,
+        "clean_alarms": 1
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 1,
+          "no_attack": 130,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 133,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 1,
+          "no_attack": 130,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 133,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-18 23:15:01",
+      "run": "ffbad191ee194c4dbbfd6cd858fb3b60",
+      "attack_samples": 156,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 2,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 8,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 2,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 0,
+          "no_attack": 154,
+          "insufficient": 2,
+          "false_alarm": 3,
+          "clean": 64,
+          "attack_samples": 156,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 0,
+          "no_attack": 154,
+          "insufficient": 2,
+          "false_alarm": 5,
+          "clean": 64,
+          "attack_samples": 156,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-19 01:23:04",
+      "run": "c0a416d090094274830c73f3b3e9fe21",
+      "attack_samples": 116,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 1
+      },
+      "all_86_offline": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 2,
+          "no_attack": 108,
+          "insufficient": 6,
+          "false_alarm": 1,
+          "clean": 64,
+          "attack_samples": 116,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 3,
+          "no_attack": 107,
+          "insufficient": 6,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 116,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-19 02:43:01",
+      "run": "e47bc650f8db4cfbb85e16340e88455e",
+      "attack_samples": 155,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 2,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 51,
+        "clean_alarms": 1
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 1,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 4,
+          "no_attack": 146,
+          "insufficient": 5,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 155,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 2,
+          "no_attack": 148,
+          "insufficient": 5,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 155,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-19 04:34:01",
+      "run": "b8a0fe6f3ae14048a1300c825c57621c",
+      "attack_samples": 96,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 9,
+          "no_attack": 87,
+          "insufficient": 0,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 96,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 7,
+          "no_attack": 89,
+          "insufficient": 0,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 96,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-19 05:14:02",
+      "run": "8d7ee130a7ab43fcb098667c247ee27e",
+      "attack_samples": 154,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 15,
+        "clean_alarms": 2
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 37,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 14,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 0,
+          "no_attack": 149,
+          "insufficient": 5,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 154,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 0,
+          "no_attack": 149,
+          "insufficient": 5,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 154,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-19 06:46:01",
+      "run": "e92578dcffca454ea393c4bccc20db38",
+      "attack_samples": 2052,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 101,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 680,
+        "clean_alarms": 1
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 44,
+        "P2_SIT01": 54,
+        "P3_LIT01": 3
+      },
+      "pi": {
+        "chronos": {
+          "attack": 66,
+          "no_attack": 1944,
+          "insufficient": 42,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 2052,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 60,
+          "no_attack": 1950,
+          "insufficient": 42,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 2052,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-19 08:24:01",
+      "run": "b1046ba1a7804ba3b7a6480a0696f460",
+      "attack_samples": 530,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 4,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 2,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 3,
+        "P2_SIT01": 1,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 9,
+          "no_attack": 498,
+          "insufficient": 23,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 530,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 4,
+          "no_attack": 503,
+          "insufficient": 23,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 530,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-19 09:27:33",
+      "run": "920564d5e64744f8a0390d26c9c428ed",
+      "attack_samples": 87,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 4
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 16,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 0,
+          "no_attack": 85,
+          "insufficient": 2,
+          "false_alarm": 1,
+          "clean": 64,
+          "attack_samples": 87,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        },
+        "persistence": {
+          "attack": 0,
+          "no_attack": 85,
+          "insufficient": 2,
+          "false_alarm": 1,
+          "clean": 64,
+          "attack_samples": 87,
+          "hit": false,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-19 10:34:00",
+      "run": "84d61392c1d84cfdbe1b65d04b601eab",
+      "attack_samples": 120,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 1
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 3,
+          "no_attack": 115,
+          "insufficient": 2,
+          "false_alarm": 2,
+          "clean": 64,
+          "attack_samples": 120,
+          "hit": true,
+          "hit_10s": true,
+          "hit_30s": true,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 1,
+          "no_attack": 117,
+          "insufficient": 2,
+          "false_alarm": 2,
+          "clean": 64,
+          "attack_samples": 120,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": false,
+          "hit_60s": false
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-19 14:18:00",
+      "run": "6d9bdbdab13544f2b75317a30487f22e",
+      "attack_samples": 190,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 2,
+        "clean_alarms": 1
+      },
+      "all_86_offline": {
+        "hit": true,
+        "attack_alarms": 2,
+        "clean_alarms": 0
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 0,
+        "P2_SIT01": 2,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 2,
+          "no_attack": 181,
+          "insufficient": 7,
+          "false_alarm": 2,
+          "clean": 64,
+          "attack_samples": 190,
+          "hit": true,
+          "hit_10s": true,
+          "hit_30s": true,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 1,
+          "no_attack": 182,
+          "insufficient": 7,
+          "false_alarm": 1,
+          "clean": 64,
+          "attack_samples": 190,
+          "hit": true,
+          "hit_10s": true,
+          "hit_30s": true,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    },
+    {
+      "file": "hai-test2.csv",
+      "start": "2022-08-19 14:51:00",
+      "run": "42eccdf0b8854be081c73dbcde66b278",
+      "attack_samples": 123,
+      "prefix_samples": 64,
+      "three_tags": {
+        "hit": true,
+        "attack_alarms": 1,
+        "clean_alarms": 0
+      },
+      "all_86_offline": {
+        "hit": false,
+        "attack_alarms": 0,
+        "clean_alarms": 1
+      },
+      "selected_tag_alarms": {
+        "P1_TIT01": 1,
+        "P2_SIT01": 0,
+        "P3_LIT01": 0
+      },
+      "pi": {
+        "chronos": {
+          "attack": 2,
+          "no_attack": 119,
+          "insufficient": 2,
+          "false_alarm": 2,
+          "clean": 64,
+          "attack_samples": 123,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        },
+        "persistence": {
+          "attack": 2,
+          "no_attack": 119,
+          "insufficient": 2,
+          "false_alarm": 0,
+          "clean": 64,
+          "attack_samples": 123,
+          "hit": true,
+          "hit_10s": false,
+          "hit_30s": true,
+          "hit_60s": true
+        }
+      },
+      "telemetry_qualified": true
+    }
+  ]
+}

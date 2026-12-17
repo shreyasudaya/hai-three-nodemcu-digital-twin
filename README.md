@@ -12,6 +12,7 @@ This repository contains the code, firmware, experiment configuration, saved pac
 |[Pi deployment](PI-DEPLOYMENT.md)|The tested network topology, services, and hardware operating commands|
 |[Pi results](PI-RESULTS.md)|Concise tables for the completed physical study|
 |[Detailed setup](docs/SETUP.md)|Ubuntu environment, dataset/model installation, flashing, and replay commands|
+|[Research problem audit and pilots](research/README.md)|Evidence audit, primary literature, candidate problems, reproducible pilots, and seven-week plan|
 |[Source](replay.py), [twin](twin.py), [firmware](firmware/), [gateway](gateway.py)|Replay and receiver, forecasting, board endpoint, and Pi logging code|
 |[Pi study](results/pi/study.json), [decisions](results/pi/decisions.csv), [services](results/pi/services.csv)|Machine-readable study summary and per-window measurements|
 |[Runs](runs/)|Configuration, metadata, packets, receiver states, and report for each selected experiment|
