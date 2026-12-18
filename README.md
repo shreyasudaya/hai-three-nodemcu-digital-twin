@@ -11,7 +11,9 @@ This repository contains the code, firmware, experiment configuration, saved pac
 |[Complete report](COMPLETE-REPORT.md)|Architecture, protocol, data mapping, methodology, results, and limitations|
 |[Pi deployment](PI-DEPLOYMENT.md)|The tested network topology, services, and hardware operating commands|
 |[Pi results](PI-RESULTS.md)|Concise tables for the completed physical study|
+|[C-Town closed-loop pilot](ctown/README.md)|Separate WNTR hydraulic extension, baseline policies, simulated outcomes, and three-board relay evidence|
 |[Detailed setup](docs/SETUP.md)|Ubuntu environment, dataset/model installation, flashing, and replay commands|
+|[Research problem audit and pilots](research/README.md)|Evidence audit, primary literature, candidate problems, reproducible pilots, and seven-week plan|
 |[Source](replay.py), [twin](twin.py), [firmware](firmware/), [gateway](gateway.py)|Replay and receiver, forecasting, board endpoint, and Pi logging code|
 |[Pi study](results/pi/study.json), [decisions](results/pi/decisions.csv), [services](results/pi/services.csv)|Machine-readable study summary and per-window measurements|
 |[Runs](runs/)|Configuration, metadata, packets, receiver states, and report for each selected experiment|
@@ -45,7 +47,7 @@ The Chronos residual rule raised at least one alarm in 43/52 attack windows; per
 4. Run `python -m unittest -v` in the installed virtual environment. For a real-board smoke test run `.venv/bin/python replay.py --mode real --file hai-train1.csv --count 60` from the repository root. Confirm accepted packet and Pi log counts; process completion alone is not a hardware check.
 5. Inspect `results/pi` and `runs/` to audit the published study. `PI_SSH_KEY=/path/to/key PI_SSH_DEST=user@Pi-address ./snapshot-pi.sh` compares a current Pi SQLite snapshot with the saved runs when the original Pi is reachable.
 
-The setup uses MQTT QoS 0 on a private lab network. The Pi study was tested with Raspberry Pi OS 64-bit, Mosquitto 2.0.21, ESP8266 core 3.1.2, and PubSubClient 2.8. The repository is a record of this research setup and does not include a physical industrial process or an active mitigation controller.
+The setup uses MQTT QoS 0 on a private lab network. The Pi study was tested with Raspberry Pi OS 64-bit, Mosquitto 2.0.21, ESP8266 core 3.1.2, and PubSubClient 2.8. The HAI study is a record of replay and detection, not a physical industrial process. The separate C-Town extension has an active **simulated** mitigation controller; no real water plant is connected.
 
 ## Repository layout
 
@@ -56,5 +58,6 @@ The setup uses MQTT QoS 0 on a private lab network. The Pi study was tested with
 - `results/`: aggregate studies, Pi gateway snapshot, case reports, and test/build logs.
 - `runs/`: selected saved run-level evidence. UUIDs identify independent executions.
 - `docs/SETUP.md` and root reports: setup detail, current deployment, and interpretation.
+- `ctown/`: official BATADAL C-Town sources, WNTR closed-loop pilot, per-hour results, and its standalone report.
 
 No license is granted by this repository for the separately obtained HAI dataset, pretrained model, or third-party packages. Their own terms apply.
